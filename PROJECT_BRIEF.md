@@ -200,3 +200,4 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-08 | Comments fetched through a browser on the user's laptop (unauthenticated GitHub API) | The cloud session can't reach the comments endpoint; issue bodies come from saved search responses |
 | 2026-12-08 | Skipped the Day 2 manual test for now and started building | User asked to start development |
 | 2026-12-08 | App uses only before-decision records; comments edited after the decision date are excluded | Stops later information leaking in |
+| 2026-12-08 | Post-launch complaints (Day 2 step 1) were written by Claude, not the owner, before any test output | Owner asked Claude to do the reading; limitation: the same assistant runs and scores the test and knows Excalidraw's history |
