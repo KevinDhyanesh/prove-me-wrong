@@ -196,3 +196,7 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-08 | Relevance judged by reading issue titles, keyword hits alone not counted | Keyword search is noisy (e.g. "frame" matches frame rate, iframe) |
 | 2026-12-08 | Elbow arrows, text wrapping, lasso selection and Mermaid import fail the "20 before" rule | At most 11-16 relevant records before the decision date |
 | 2026-12-08 | Checked four alternatives (font picker, canvas search, eraser, Mermaid import) | Only two of the five suggested candidates clearly qualified |
+| 2026-12-08 | Chose font picker, canvas search and image cropping | Strongest before-decision evidence; all shipped in 2024 |
+| 2026-12-08 | Comments fetched through a browser on the user's laptop (unauthenticated GitHub API) | The cloud session can't reach the comments endpoint; issue bodies come from saved search responses |
+| 2026-12-08 | Skipped the Day 2 manual test for now and started building | User asked to start development |
+| 2026-12-08 | App uses only before-decision records; comments edited after the decision date are excluded | Stops later information leaking in |

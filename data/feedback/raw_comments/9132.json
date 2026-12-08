@@ -1,0 +1,16 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9132/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2661622827,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-02-16T21:18:54Z",
+   "updated_at": "2025-02-16T21:18:54Z",
+   "body": ">  I can't tell if the interface is exposed to developers to inject their own fonts or not.\n\nNot yet, but should be there in the future!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9132#issuecomment-2661622827"
+  }
+ ]
+}

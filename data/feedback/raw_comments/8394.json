@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/8394/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2754502711,
+   "login": "asgmojtaba",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-03-26T13:59:02Z",
+   "updated_at": "2025-03-26T13:59:02Z",
+   "body": "I also suffer from that. apart from adding a better built-in font for Persian/Arabic,  is there any way (at plugin level) to extend available fonts ? ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8394#issuecomment-2754502711"
+  },
+  {
+   "id": 2833666519,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-04-27T22:19:57Z",
+   "updated_at": "2025-04-27T22:19:57Z",
+   "body": "@asgmojtaba not yet, but we might have that in the future! first we will need to establish a public API for loading custom fonts \n\nAnyway, feel free to suggest some Arabic fonts which would fit the Excalidraw handdrawn style.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8394#issuecomment-2833666519"
+  },
+  {
+   "id": 2834892829,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-04-28T11:09:46Z",
+   "updated_at": "2025-04-28T11:10:10Z",
+   "body": "Another suggestion: https://fonts.google.com/specimen/Aref+Ruqaa (#9447)\n\n<img src=https://github.com/user-attachments/assets/b46c95f5-6064-477f-a251-b5a7ce601979 height=\"400px\"/>",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8394#issuecomment-2834892829"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9503/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2868835541,
+   "login": "Brikaa",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2025-05-10T12:56:51Z",
+   "updated_at": "2025-05-10T12:56:51Z",
+   "body": "Aren't the results ordered by their position on the y-axis? So if the elements are rearranged vertically, it's expected that the results will reorder accordingly?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-2868835541"
+  },
+  {
+   "id": 2874780712,
+   "login": "ryan-di",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-05-13T01:42:58Z",
+   "updated_at": "2025-05-13T01:43:22Z",
+   "body": "@Brikaa yes, we do order by y-axis; might be worthwhile to maintain a list of features and their behaviors @dwelle ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-2874780712"
+  },
+  {
+   "id": 2879821830,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-05-14T11:23:44Z",
+   "updated_at": "2025-05-14T11:23:44Z",
+   "body": "Fair point. But after further discussion we now decided to maintain the results ordering constant so that the list of results doesn't change under your hands if someone does changes on canvas, or even if you do changes and wanna keep track of which search results you've processed and not.\n\nSo, reopening and leaving it for someone to take as it's not a priority.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-2879821830"
+  },
+  {
+   "id": 3591787492,
+   "login": "aparajitaks",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-11-29T16:28:54Z",
+   "updated_at": "2025-11-29T16:28:54Z",
+   "body": "Hi! 👋 I’d like to work on this issue.\n\nFrom the discussion, it looks like the search results currently reorder based on the elements’ y-axis, but the intended improvement is to keep the ordering stable even when elements move on the canvas.\n\nI’ll start by reviewing how the search results are generated and explore adding a stable key (likely the element’s id) so that dragging or repositioning items won’t affect the order. Once I confirm a clean approach, I’ll share an update here before opening a PR.\n\nIf there are edge cases or scenarios I should pay special attention to, please let me know!\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-3591787492"
+  },
+  {
+   "id": 3591787677,
+   "login": "RudraKo",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-11-29T16:29:14Z",
+   "updated_at": "2025-11-29T16:29:14Z",
+   "body": "Hi! I'd like to take this on.\n\nThe behavior seems to stem from search results being sorted by the y-axis, which updates whenever elements move. To keep results stable, I’ll explore switching the ordering to a deterministic key (e.g., element.id) so the list doesn’t re-render unexpectedly during drag events.\n\nI’ll prepare a small patch and share the behavior comparison before submitting a PR.  \nIf there's a preferred sorting strategy or constraints I should consider, I’m happy to follow them.\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-3591787677"
+  },
+  {
+   "id": 3694564042,
+   "login": "ChimdumebiNebolisa",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-12-28T08:23:29Z",
+   "updated_at": "2025-12-28T08:23:29Z",
+   "body": "Opened PR #10574 to address this.\n\n- Root cause: `SearchMenu.handleSearch` was sorting matches by y-position, so dragging an element changes its y and the results list reorders. :contentReference[oaicite:0]{index=0}\n- Fix: replace position-based sorting with deterministic sorting by `element.id`, keeping ordering stable while elements move. :contentReference[oaicite:1]{index=1}\n- Added a regression test: “should maintain stable search results order when dragging elements”. :contentReference[oaicite:2]{index=2}\n- Verified locally with `vitest packages/excalidraw/tests/search.test.tsx` and manual repro steps from this issue (create “test 1/test 2”, search “test”, drag → no reorder). :contentReference[oaicite:3]{index=3}\n\nIf maintainers prefer, this can supersede the earlier attempts referenced here (#9543 / #10383). :contentReference[oaicite:4]{index=4}\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-3694564042"
+  },
+  {
+   "id": 3756367401,
+   "login": "VedantMadane",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-01-15T18:50:37Z",
+   "updated_at": "2026-01-15T18:50:37Z",
+   "body": "I'd like to work on this. The issue is that search results are reordering when elements are dragged - will add stable sorting based on element ID.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-3756367401"
+  },
+  {
+   "id": 4493914248,
+   "login": "MD-Mushfiqur123",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-20T02:15:36Z",
+   "updated_at": "2026-05-20T02:15:36Z",
+   "body": "I'd like to work on this. The issue is likely a missing stable React \\key\\ prop in the search results list — when elements get re-indexed on drag, React sees different keys and reorders the DOM. The fix is to use a stable identifier (like element id) as the key.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-4493914248"
+  },
+  {
+   "id": 4633062532,
+   "login": "Chakit22",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-06-05T15:24:57Z",
+   "updated_at": "2026-06-05T15:24:57Z",
+   "body": "I would like to work on this issue.\nI think the simplest solution is to not even sort the \"texts\" array after it has matched the elements.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-4633062532"
+  },
+  {
+   "id": 4654600342,
+   "login": "ShubhamSoni09",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-06-08T23:53:04Z",
+   "updated_at": "2026-06-08T23:53:04Z",
+   "body": "Hi! I've opened a PR for this.\n\nFix: Search results were reordering because matches were sorted by y position. I changed the sort to use element id instead, so dragging elements on the canvas no longer changes the results list order.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-4654600342"
+  },
+  {
+   "id": 5699076038,
+   "login": "ibsii404",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-09-16T14:23:16Z",
+   "updated_at": "2026-09-16T14:23:16Z",
+   "body": "Hi team! This issue looks interesting. Is this still open for contribution? I'd love to take a look at the console search stability and work on a fix for this.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-5699076038"
+  },
+  {
+   "id": 7384147905,
+   "login": "valerie-zandoli",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-12-03T16:02:12Z",
+   "updated_at": "2026-12-03T16:02:12Z",
+   "body": "Hi!  I would like to help move this issue forward by reviewing the open pull requests rather than opening another one.\n\nFrom the 2025-05-14 comment, the expected behavior is that the results order stays constant while the canvas changes.  From reading the three newest pull requests that reference this issue:\n\n- #12504 and #11980 both remember the order of results for the current query and reuse it when only the canvas changes, which matches that behavior.\n- #12205 adds an id tiebreaker to the y sort.  That fixes ties at the same y, but from the diff, the list would still reorder when one element is dragged past another.\n\nMy plan:  check out #12504 and #11980 locally and run the repro from the issue (two \"test\" elements, search, drag one past the other).  I will also check a new query, a new matching element added mid-search, and undo, then post the results here.\n\nIs one of these two approaches preferred, so I can focus the review there?\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-7384147905"
+  },
+  {
+   "id": 7390610565,
+   "login": "valerie-zandoli",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-12-03T20:01:59Z",
+   "updated_at": "2026-12-03T20:01:59Z",
+   "body": "Here are the results of the review that I promised above.  Short version:  #12504 and #11980 both fix the reported reorder, but both add a bug where clicking or arrowing through the results focuses the wrong element once a frame match appears mid-search.  If you want the saved-order approach that both use, I would build on #12504 once that bug is fixed.  #12205 does not fix the issue.\n\n**What the fix should do** (the first row is the repro from this issue; the rows come from app tests that read the sidebar list, and the first row was also checked live)\n\n| | `master` | #12504 | #11980 | #12205 |\n|---|---|---|---|---|\n| A drag keeps the order (two texts; search \"test\"; drag one past the other) | no | yes | yes | no |\n| A collaborator's move keeps the order | no | yes | yes | no |\n| A new text match mid-search goes to the end, and the others keep their order | no | yes | yes | no |\n| Undo during a search keeps the order | no | yes | yes | no |\n| A first search lists results top to bottom | yes | yes | yes | yes |\n\n#12205 sorts by y with an id tiebreaker, so a drag still changes the order, and its own test passes without the fix.\n\n**New bug in both, which I would fix before merging:  the wrong element gets focus after a frame match appears mid-search** (#12504 and #11980; correct on `master`)\n\n1. In a window wider than 1229 px, add texts \"test 1\" and \"test 2\"; pin the sidebar open (the pin is on the Library tab:  \"Keep sidebar open\"); and search \"test\".\n2. Add a frame; rename it \"test frame\"; then move any element.  (The list picks up the rename only after a later change; `master` does the same.)\n3. Click \"test frame\":  the canvas focuses (highlights and scrolls to) \"test 1\".  Click \"test 1\":  \"test 2\" gets focus.  Click \"test 2\":  the frame gets focus.\n\nThe arrow keys show the same kind of mismatch:  the highlighted row and the focused element disagree.  I saw this in Chrome; Firefox 146; and WebKit 26.  Cause:  the sidebar draws frames first and maps a text row to `index + frameNameMatches.length`, but both pull requests append the new frame match to the end of the saved list (`preserveMatchOrder` in #12504; `applyStableOrder` in #11980), so each new frame shifts the focus by one row.  Inserting new frame matches after the existing frames (or tracking focus by element id) should fix it, and a test that clicks a row and checks `appState.searchMatches.focusedId` would cover it.\n\n**Recommendation**\n\nIf you prefer the saved-order approach that both pull requests use, then I would build on #12504:  it keeps a match in place when someone types earlier in the same text, while #11980 moves that match to the bottom.  I would ask for two changes:  (1) keep frames first when new matches are added; and (2) return a match that disappears and comes back to its old slot.\n\n<details>\n<summary>Other differences from <code>master</code> (not blocking, but worth a decision)</summary>\n\n- A match that disappears and returns (delete then undo; a typo and its fix) goes to the end of the list; `master` puts it back in place.\n- Closing the sidebar, or switching to the Library tab, forgets the saved order.  Unless the sidebar is pinned (possible only when the editor is wider than 1229 px), any canvas click closes it, so, for the searcher's own edits, the fix helps only with the sidebar pinned open.  A collaborator's changes do not close it.\n- #12504 only:  any keystroke in the search box, even a trailing space, resets the saved order.\n- #11980 only:  a match is keyed by element plus character offset, so typing earlier in the same text sends that match to the bottom and moves the highlight to another result; after a trailing space in the search box, the focus index is not remapped, so the view can jump to a different result.\n\n</details>\n\n<details>\n<summary>Older issues that I saw on <code>master</code> (separate from this issue)</summary>\n\n- Any canvas change clears the focused match.\n- Renaming a frame does not refresh the results until a later change, such as moving an element (see step 2 above).\n- Accessibility (checked live with VoiceOver in Chrome on macOS):  Tab from the search box reaches the next and previous buttons, which VoiceOver reads only as \"button\", then leaves the sidebar, because the result rows are `div`s with `tabIndex={-1}` and no role; Shift+Tab reaches a sidebar tab that VoiceOver reads only as \"selected tab, 1 of 4\"; the search box has no label, so VoiceOver reads its text and \"edit text\" and speaks the placeholder only in its delayed hint; moving between results with Enter or the arrow keys announces nothing, because the \"1 / 3 results\" count is not in a live region; and with the VoiceOver cursor each result row reads only as its text plus \"group\", and VO+Space on the \"test 2\" row did not choose it (afterward the panel showed \"3 results\" with no current result).\n\nI can open separate issues for each if they would help.\n\n</details>\n\n<details>\n<summary>How I tested</summary>\n\n- Merged #12504 and #11980 onto `master` (c2fe37986) locally:  typecheck; lint; Prettier; and the full test suite pass, and each pull request's own test fails on `master` and passes with its fix.  I merged #12205 the same way as a control:  its own test passes without the fix, and two Prettier warnings fail the zero-warning lint rule.\n- Wrote 15 scenario tests that read the sidebar list as a user sees it; the table above comes from them.  I can share them as a gist.\n- Repeated the key steps, with the search sidebar pinned open, on the Vercel previews of #12504 (8816b92) and #11980 (e85a0ff), with the current `master` preview (548eff0) as a control.  Chrome and Firefox 146 covered every step.  WebKit 26 covered three:  the drag; the frame rename; and the \"test frame\" row click.  Firefox and WebKit ran through Playwright.\n- Ran VoiceOver (macOS, Chrome) on the `master` preview, moved focus with Tab, Shift+Tab and the arrow keys, walked the results panel with the VoiceOver cursor, and logged each phrase that VoiceOver spoke.\n\n</details>\n\nNot tested:  other screen readers (NVDA; JAWS).\n\nI used Claude Code to help run these tests and to draft this comment; I read and checked each line and word.\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9503#issuecomment-7390610565"
+  }
+ ]
+}

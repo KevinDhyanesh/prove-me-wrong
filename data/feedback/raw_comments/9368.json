@@ -1,0 +1,16 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9368/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2794536156,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-04-10T16:54:41Z",
+   "updated_at": "2025-04-10T16:54:41Z",
+   "body": "Our goal is the simplicity, in order to remove the decision paralysis when choosing a font, so we won't be likely a lot of similarly looking fonts in the future.\n\nI.e. at the moment we have these categories \"hand-drawn\", \"normal\", \"code\" and \"display\". In this case both Poppins and Roboto fall into the \"normal\" category, for which we have Nunito already. Though, I agree Nunito looks a bit more handdrawn than both, so one of those might be more useful for \"professional\" looking diagrams (less handrawn).\n\nAdditionally, we are planning to support adding custom fonts in plus.excalidraw.com, no ETA yet.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9368#issuecomment-2794536156"
+  }
+ ]
+}

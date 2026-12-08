@@ -1,0 +1,16 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/8729/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2442741681,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-28T22:01:20Z",
+   "updated_at": "2024-10-28T22:01:20Z",
+   "body": "Will take a look tomorrow. But it doesn't seem related to #8710, rather the #8613 itself as it can be reproduced there already: https://excalidraw-gfa5xk5ry-excalidraw.vercel.app/#json=OgEtPh49zeqt6__0Zfsk7,QB_FZ3u4noVBAeLYa6MXSA",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8729#issuecomment-2442741681"
+  }
+ ]
+}

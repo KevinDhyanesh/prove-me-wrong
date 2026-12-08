@@ -1,0 +1,66 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/7998/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2101473635,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-05-08T21:08:18Z",
+   "updated_at": "2024-05-08T21:08:18Z",
+   "body": "Improvements coming!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2101473635"
+  },
+  {
+   "id": 2120984104,
+   "login": "kerimovok",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-20T18:30:28Z",
+   "updated_at": "2024-05-20T18:30:28Z",
+   "body": "It would be great to have support for Latin letters like  `ə` `ö` `ü` `ı` `ğ` `ş` `ç`",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2120984104"
+  },
+  {
+   "id": 2149730261,
+   "login": "jiweiyuan",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-05T12:34:56Z",
+   "updated_at": "2024-06-05T12:34:56Z",
+   "body": "> Improvements coming!\r\n\r\n@dwelle I'm very excited about this feature. Could you share with me if it supports CJK handwritten fonts?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2149730261"
+  },
+  {
+   "id": 2151268176,
+   "login": "davidgrilli",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-06T01:54:50Z",
+   "updated_at": "2024-06-06T01:54:50Z",
+   "body": "I landed on this issue because I thought there was only 1 font available on Excalidraw.\r\n\r\nHowever, soon after I realized there are 3 fonts available to choose from (`Font family` setting).\r\n\r\nThe fonts `Normal` and `Code` look very nice and readable:\r\n<img width=\"430\" alt=\"Screenshot 2024-06-06 at 10 51 06\" src=\"https://github.com/excalidraw/excalidraw/assets/296969/7bb837b4-b7e2-4a89-877d-f37038a10558\">\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2151268176"
+  },
+  {
+   "id": 2154290952,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-06-07T07:51:57Z",
+   "updated_at": "2024-06-07T07:53:38Z",
+   "body": "> It would be great to have support for Latin letters like `ə` `ö` `ü` `ı` `ğ` `ş` `ç`\r\n\r\n@kerimovok the built-in fonts already support extended latin characters, see https://excalidraw.com/#json=1-s5Ar8WKUnTp_kr6b9Vb,-4yahR1qrw5ssgs_6z3Y6w; the only isssue I see is missing `ə`glyph in the hand-drawn font. Please create a separate issue if you would like to add it.\r\n\r\n> Could you share with me if it supports CJK handwritten fonts?\r\n\r\n@jiweiyuan eventually it's on our radar to also support CJK fonts (or any custom font), but we need to go step by step to not degrade the quality (layout shifts, wrapping stability, incremental font loading etc.). In the first iteration we aim on shipping more alphabetic-based fonts (latin, cyrilic and possibly vietnamese with their extended versions), so there would be more options to choose from.\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2154290952"
+  },
+  {
+   "id": 2417821306,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:55:47Z",
+   "updated_at": "2024-10-16T19:55:47Z",
+   "body": "We've released a more readable version of Virgil named Excalifont!\n\nhttps://x.com/excalidraw/status/1846205807068627155\n\nRegarding CJK, the release will be soonish (https://github.com/excalidraw/excalidraw/pull/8530)!\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2417821306"
+  }
+ ]
+}

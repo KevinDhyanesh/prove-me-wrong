@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/8821/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2490776599,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-11-21T10:48:21Z",
+   "updated_at": "2024-11-21T10:48:21Z",
+   "body": "cc @ryan-di ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8821#issuecomment-2490776599"
+  },
+  {
+   "id": 2490785887,
+   "login": "ryan-di",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-11-21T10:53:06Z",
+   "updated_at": "2024-11-21T10:53:06Z",
+   "body": "Hey @imanzaker, it's a planned feature that, in crop mode, we'll use the stats panel to control the crop area, rather than the underlying image. Coming soon.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8821#issuecomment-2490785887"
+  }
+ ]
+}

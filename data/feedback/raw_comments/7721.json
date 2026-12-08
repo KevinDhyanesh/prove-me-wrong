@@ -1,0 +1,96 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/7721/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1982966270,
+   "login": "BonjourYY",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-07T08:42:10Z",
+   "updated_at": "2024-03-07T08:42:10Z",
+   "body": "i have same problem",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1982966270"
+  },
+  {
+   "id": 1983612111,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-03-07T14:23:29Z",
+   "updated_at": "2024-03-07T14:23:29Z",
+   "body": "As user, not possible at the moment. If asking as a developer, then you'd need to fork as well.\r\n\r\nBut we're looking into this.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1983612111"
+  },
+  {
+   "id": 2007580552,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:05:12Z",
+   "updated_at": "2024-03-19T16:13:29Z",
+   "body": "@Tahmasb @BonjourYY hey, you can try my fork version. [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-2007580552"
+  },
+  {
+   "id": 2153177513,
+   "login": "DawidWraga",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-06T18:46:06Z",
+   "updated_at": "2024-06-06T18:46:06Z",
+   "body": "Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\r\n\r\nI've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-2153177513"
+  },
+  {
+   "id": 2188406870,
+   "login": "JeckerWen",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-25T09:21:59Z",
+   "updated_at": "2024-06-25T09:21:59Z",
+   "body": "> @Tahmasb @BonjourYY hey, you can try my fork version. https://excalidraw-zh.com/\r\n\r\n你好，可以出一个怎么添加其他字体的教程么？ ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-2188406870"
+  },
+  {
+   "id": 2934455854,
+   "login": "i-am-the-slime",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-06-03T09:59:30Z",
+   "updated_at": "2025-06-03T09:59:30Z",
+   "body": "Maybe the horrible handwritten default font could also just be replaced with a good-looking one.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-2934455854"
+  },
+  {
+   "id": 3397992716,
+   "login": "mbpowers",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-10-13T15:28:17Z",
+   "updated_at": "2025-10-13T15:35:59Z",
+   "body": "@i-am-the-slime First off, I love Excalifont and it looks amazing c: but I could understand how it is divisive. That being said, there are other fonts you can use right now by default. In the text box you can choose the style between `Hand-drawn`, `Normal`, `Code` and `Font Picker`, the latter being less \"interesting\".\n\nSide note: would LOVE excalifont monospace so that I can copy text that is lined up with spaces while keeping the hand-drawn look",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-3397992716"
+  },
+  {
+   "id": 3417933561,
+   "login": "MahdiMirzadeh",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-10-18T07:21:24Z",
+   "updated_at": "2025-10-18T07:21:24Z",
+   "body": "I created excalocal as a solution to this problem. After seeing Dawid's excellent article on [how to use custom fonts with Excalidraw](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4), I realized we could take this concept further by creating a self-hosted local version that eliminates the need for browser extensions and script injections.\n\nWhat excalocal provides:\n\n- Built-in custom font support - No browser extensions or manual script injection needed\n- Offline-first - Works completely locally without internet dependency\n- Instance management - Run multiple named drawing sessions\n- Auto-save - Persistent storage using localStorage just like excalidraw.com\n- Privacy-focused - Everything stays on your machine\n\nMy script uses Dawid's font override technique but bakes it directly into a local Excalidraw server, making custom fonts \"just work\" out of the box.\n\nYou can read more at [this blog post](https://dev.to/mirzadeh/self-hosting-excalidraw-with-custom-fonts-no-extensions-no-cloud-2ell)\n\nThanks to @DawidWraga for the original solution\n\nSource code: https://github.com/MahdiMirzadeh/excalocal",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-3417933561"
+  },
+  {
+   "id": 3701266153,
+   "login": "nekoprog",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-12-31T02:14:24Z",
+   "updated_at": "2025-12-31T02:14:24Z",
+   "body": "> I created excalocal as a solution to this problem. After seeing Dawid's excellent article on [how to use custom fonts with Excalidraw](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4), I realized we could take this concept further by creating a self-hosted local version that eliminates the need for browser extensions and script injections.\n> \n> What excalocal provides:\n> \n> * Built-in custom font support - No browser extensions or manual script injection needed\n> * Offline-first - Works completely locally without internet dependency\n> * Instance management - Run multiple named drawing sessions\n> * Auto-save - Persistent storage using localStorage just like excalidraw.com\n> * Privacy-focused - Everything stays on your machine\n> \n> My script uses Dawid's font override technique but bakes it directly into a local Excalidraw server, making custom fonts \"just work\" out of the box.\n> \n> You can read more at [this blog post](https://dev.to/mirzadeh/self-hosting-excalidraw-with-custom-fonts-no-extensions-no-cloud-2ell)\n> \n> Thanks to [@DawidWraga](https://github.com/DawidWraga) for the original solution\n> \n> Source code: https://github.com/MahdiMirzadeh/excalocal\n\nHi, great work, can you make PR to excalidraw team? Later other dev can edit dockerfile to make ./font folder as volume, so that can load many custom fonts for docker users.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-3701266153"
+  }
+ ]
+}

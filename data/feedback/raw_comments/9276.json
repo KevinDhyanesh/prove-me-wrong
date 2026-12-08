@@ -1,0 +1,166 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9276/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2727608729,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-03-16T19:29:08Z",
+   "updated_at": "2025-03-16T19:29:08Z",
+   "body": "We should prevent canvas search if dialogs are open.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2727608729"
+  },
+  {
+   "id": 2751530270,
+   "login": "tech-dipesh",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-03-25T14:50:33Z",
+   "updated_at": "2025-03-25T14:50:33Z",
+   "body": "I think the issue is related to the dialog box. It's not affecting the entire page but rather just the dialog itself, which is causing the error. I'm still a beginner, but based on my approach, I believe there's something in the code preventing it from searching for any item. We should modify it so that this restriction is only applied when the help dialog box is open; otherwise, it shouldn't be enforced. \n\nI really appreciate your feedback! Does this approach seem correct to you",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2751530270"
+  },
+  {
+   "id": 2758766835,
+   "login": "CalebHenshaw",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-03-27T16:55:21Z",
+   "updated_at": "2025-03-27T16:55:21Z",
+   "body": "Same thing happens in the library sidebar now. \n\nIt used to let me use Ctrl + F to find specific library units based off of what text they had. This was happening with the Chrome's built in find functionality. \n\nFor example using the AWS serverless library I could open the side bar, Ctrl + F and search for \"lambda\" and it would highlight the icon for lambda. When you have hundreds of icons to sift through this search feature was a god send. \n\nCurrent functionality just closes the library sidebar when you press Ctrl + F and only searches for text on the canvas. \n\n---\n\n\\* I was able to find a work around while writing out this comment - if you click the URL bar in Chrome while in excalidraw then press Ctrl + F it uses the browsers find functionality and you can search the library sidebar again!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2758766835"
+  },
+  {
+   "id": 2925297299,
+   "login": "jai-dewani",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2025-05-31T14:56:17Z",
+   "updated_at": "2025-05-31T14:56:17Z",
+   "body": "Agree @CalebHenshaw. \nEven after this work around, I believe a search bar for library would be a good addition when you have hundreds of icons and no sections to easily sort or search through them",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2925297299"
+  },
+  {
+   "id": 2930083308,
+   "login": "mtolmacs",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2025-06-02T11:08:04Z",
+   "updated_at": "2025-06-02T11:08:04Z",
+   "body": "@dwelle I don't think disabling CtrCmd+F is a good solution here. Shouldn't it be a separate search panel for the help dialog is open and another search filter for Libraries?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2930083308"
+  },
+  {
+   "id": 2973796585,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-06-15T12:52:12Z",
+   "updated_at": "2025-06-15T12:52:12Z",
+   "body": "@mtolmacs yeah, we should have both. Search for libraries will come soon as part of the library redesign.\n\nThe help menu search should probably reuse the command palette search so we don't have to reinvent the keywords/alises and fuzzy search.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-2973796585"
+  },
+  {
+   "id": 4209581469,
+   "login": "FluxHarsh",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-04-08T20:53:13Z",
+   "updated_at": "2026-04-08T20:53:13Z",
+   "body": "Hi, I'd like to work on this. Any pointers on where to start?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-4209581469"
+  },
+  {
+   "id": 4385292785,
+   "login": "8rianhoang",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-06T05:10:38Z",
+   "updated_at": "2026-05-06T05:10:38Z",
+   "body": "Hey I would like to work on this. Where should i start? \n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-4385292785"
+  },
+  {
+   "id": 4410536904,
+   "login": "yugeshweb",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-08T23:19:42Z",
+   "updated_at": "2026-05-08T23:19:42Z",
+   "body": "**I would like to work on this issue.**",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-4410536904"
+  },
+  {
+   "id": 4708896001,
+   "login": "Sameer8851",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-06-15T14:21:05Z",
+   "updated_at": "2026-06-15T14:21:05Z",
+   "body": "Hi! Is this issue still available to work on?\nI'd be interested in taking it if no one is currently working on it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-4708896001"
+  },
+  {
+   "id": 5321958012,
+   "login": "mofazzal0413",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-18T00:36:23Z",
+   "updated_at": "2026-08-18T00:36:23Z",
+   "body": "“I’d like to work on this issue. Assigning myself now.”",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5321958012"
+  },
+  {
+   "id": 5322096632,
+   "login": "jimmyronin",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-18T00:57:20Z",
+   "updated_at": "2026-08-18T00:57:20Z",
+   "body": "Hi,\nI'm a new contributor and would love to work on this issue. Could you please assign it to me?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5322096632"
+  },
+  {
+   "id": 5335863515,
+   "login": "mofazzal0413",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-19T00:14:32Z",
+   "updated_at": "2026-08-19T00:14:32Z",
+   "body": "Hi, I’d like to work on this issue. I’ve reviewed the Help menu behavior and confirmed the Ctrl+F shortcut triggers the browser search instead of the internal search. I’m ready to begin working once assigned. Please assign this issue to me.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5335863515"
+  },
+  {
+   "id": 5381659476,
+   "login": "mofazzal0413",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-22T17:23:54Z",
+   "updated_at": "2026-08-22T17:23:54Z",
+   "body": "Hi, I’ve reproduced the issue and confirmed the behavior.\n\nWhen the Help dialog is open, both Cmd+F (Find on canvas) and Ctrl+F (browser search) are blocked. The Help modal traps keyboard events, so neither the browser search nor Excalidraw’s search is triggered.\n\nI’ve created a branch and implemented a fix that allows Cmd+F and Ctrl+F to pass through while the Help dialog is open.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5381659476"
+  },
+  {
+   "id": 5381816250,
+   "login": "mofazzal0413",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-22T18:00:47Z",
+   "updated_at": "2026-08-22T18:00:47Z",
+   "body": "Just a note that this is still reproducible, though the behavior has changed since #9279 was merged — the shortcut is now inert rather than fixed.\n\n`ActionManager.handleKeyDown` calls `event.preventDefault()` and `event.stopPropagation()` before invoking the matched action, and the `openDialog` guard that #9279 added to `actionToggleSearchMenu.perform` then returns `false`. So with the help dialog open, the browser's find bar is suppressed *and* the canvas search never opens: pressing Ctrl/Cmd+F does nothing at all.\n\nI've opened #11935, which takes the approach this report originally asked for rather than reverting to the old behavior. It adds a search field to the help dialog that filters the shortcut list, and has the dialog claim Ctrl/Cmd+F in the capture phase so the key focuses that field.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5381816250"
+  },
+  {
+   "id": 5451922732,
+   "login": "K4bain",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-08-28T11:23:48Z",
+   "updated_at": "2026-08-28T11:23:48Z",
+   "body": "﻿Coordination note for maintainers: there are two open PRs implementing shortcut search for the help dialog — #11935 and #11975. Both touch the same four files (`HelpDialog.tsx`, `HelpDialog.scss`, `locales/en.json`, `tests/helpDialog.test.tsx`).\n\nStatus of #11975: validated locally — search matches the rendered (localised) shortcut label text, Ctrl/Cmd+F is scoped to the dialog while it's open and doesn't leak to canvas search, and there's a regression test for the focus behaviour. Happy to consolidate/retire whichever branch you'd rather not keep — just let us know which you prefer to carry.\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9276#issuecomment-5451922732"
+  }
+ ]
+}

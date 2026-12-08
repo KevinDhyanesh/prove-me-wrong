@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/8724/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2468670003,
+   "login": "ritikpal1122",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-11-11T17:15:47Z",
+   "updated_at": "2024-11-11T17:15:57Z",
+   "body": "assign to me ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8724#issuecomment-2468670003"
+  },
+  {
+   "id": 2475878114,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-11-14T09:48:44Z",
+   "updated_at": "2024-11-14T09:48:44Z",
+   "body": "As of now, we don't want to list all possible google fonts in the font picker, but instead keeping it minimal. I see a possibly by extending excalidraw with a plugin / configuration to load google fonts, but listing all fonts is non trivial (i.e. due to the current need of harcoding font metrics per font).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8724#issuecomment-2475878114"
+  }
+ ]
+}

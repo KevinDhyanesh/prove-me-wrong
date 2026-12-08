@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/12394/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 6317442145,
+   "login": "shubhanshu2006",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-10-21T13:36:01Z",
+   "updated_at": "2026-10-21T13:36:01Z",
+   "body": "@dwelle can you please assign this issue to me, you can check my profile to see my previous work",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/12394#issuecomment-6317442145"
+  },
+  {
+   "id": 6317494056,
+   "login": "bruchy0548558789-arch",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-10-21T13:38:34Z",
+   "updated_at": "2026-10-21T13:38:34Z",
+   "body": "Hi! Thanks for your interest, but I'm already working on this issue. 😊\r\n\r\n‫בתאריך יום ד׳, 21 באוק׳ 2026 ב-16:36 מאת ‪Shubhanshu Singh‬‏ <‪\r\n***@***.***‬‏>:‬\r\n\r\n> *shubhanshu2006* left a comment (excalidraw/excalidraw#12394)\r\n> <https://github.com/excalidraw/excalidraw/issues/12394#issuecomment-6317442145>\r\n>\r\n> @dwelle <https://github.com/dwelle> can you please assign this issue to\r\n> me, you can check my profile to see my previous work\r\n>\r\n> —\r\n> Reply to this email directly, view it on GitHub\r\n> <https://github.com/excalidraw/excalidraw/issues/12394?email_source=notifications&email_token=B3BTNPAL7TOYC743PTD73XT5VC3VXA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMMZRG42DIMRRGQ22M4TFMFZW63VGMF2XI2DPOKSWK5TFNZ2KYZTPN52GK4S7MNWGSY3L#issuecomment-6317442145>,\r\n> or unsubscribe\r\n> <https://github.com/notifications/unsubscribe-auth/B3BTNPBORT4UBCAMJL3DUB35VC3VXAVCNFSNUABFKJSXA33TNF2G64TZHMZDGMJSHAZTINJSHNEXG43VMU5TKOJVGAZDEMZSGA4KC5QC>\r\n> .\r\n> Triage notifications, keep track of coding agent tasks and review pull\r\n> requests on the go with GitHub Mobile for iOS\r\n> <https://github.com/notifications/mobile/ios/B3BTNPD6PTWEUI56PTE4ACT5VC3VXA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMMZRG42DIMRRGQ22M4TFMFZW63VGMF2XI2DPOKSWK5TFNZ2KUZTPN52GK4S7NFXXG>\r\n> and Android\r\n> <https://github.com/notifications/mobile/android/B3BTNPHHUNB5GE4GX6CIO5D5VC3VXA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTMMZRG42DIMRRGQ22M4TFMFZW63VGMF2XI2DPOKSWK5TFNZ2K4ZTPN52GK4S7MFXGI4TPNFSA>.\r\n> Download it today!\r\n> You are receiving this because you authored the thread.Message ID:\r\n> <excalidraw/excalidraw/issues/12394/6317442145 ***@***.***\r\n> com>\r\n>\r\n\r\n\r\n-- \r\nLove your life.\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/12394#issuecomment-6317494056"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9610/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2938585873,
+   "login": "ryan-di",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-06-04T05:10:50Z",
+   "updated_at": "2025-06-04T05:10:50Z",
+   "body": "/cc @zsviczian ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9610#issuecomment-2938585873"
+  },
+  {
+   "id": 2938647578,
+   "login": "zsviczian",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2025-06-04T05:45:42Z",
+   "updated_at": "2025-06-04T05:45:42Z",
+   "body": "@tommybobberson, can I ask you to raise this in the Obsidian-Excalidraw github so your feature request does not get lost?https://github.com/zsviczian/obsidian-excalidraw-plugin/issues",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9610#issuecomment-2938647578"
+  },
+  {
+   "id": 2939052793,
+   "login": "tommybobberson",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-06-04T08:10:51Z",
+   "updated_at": "2025-06-04T08:10:51Z",
+   "body": "> [@tommybobberson](https://github.com/tommybobberson), can I ask you to raise this in the Obsidian-Excalidraw github so your feature request does not get lost?https://github.com/zsviczian/obsidian-excalidraw-plugin/issues\n\nWill do thanks!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9610#issuecomment-2939052793"
+  }
+ ]
+}

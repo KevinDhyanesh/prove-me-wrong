@@ -1,0 +1,46 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/11308/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 4411784373,
+   "login": "zaiyan-umer",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-09T06:54:52Z",
+   "updated_at": "2026-05-09T06:54:52Z",
+   "body": "Excalidraw doesn't have a dedicated square shape, a \"square\" is just a rectangle drawn with Shift held. So on resize, defaulting to free resize makes sense since the app treats it as a rectangle. For images however, there's a real aspect ratio to preserve, which is why crop defaults to constrained.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11308#issuecomment-4411784373"
+  },
+  {
+   "id": 4412965499,
+   "login": "decimecano",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-09T16:14:55Z",
+   "updated_at": "2026-05-09T16:14:55Z",
+   "body": "I understand, but it is confusing from a UX perspective. Just my two cents.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11308#issuecomment-4412965499"
+  },
+  {
+   "id": 4467272765,
+   "login": "feridsassi",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-16T15:30:08Z",
+   "updated_at": "2026-05-16T15:30:08Z",
+   "body": "Yeah it's a bit confusing — I had to try it a few times to figure out which way it worked. Consistent Shift behavior across all elements would make things much easier to learn.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11308#issuecomment-4467272765"
+  },
+  {
+   "id": 6109748123,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2026-10-11T13:53:53Z",
+   "updated_at": "2026-10-11T13:53:53Z",
+   "body": "Cropping already follows the shapes' convention: a crop handle crops freely, and Shift keeps the aspect ratio. #12260 also makes Shift and Alt act exactly as they do when resizing, including pressing them mid-drag. What keeps the aspect ratio by default is resizing an image outside the crop editor, which is intentional since images have a real aspect ratio (Shift frees it).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11308#issuecomment-6109748123"
+  }
+ ]
+}

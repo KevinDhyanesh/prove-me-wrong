@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/11256/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 4392245630,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2026-05-06T21:17:29Z",
+   "updated_at": "2026-05-06T21:17:29Z",
+   "body": "Hi. You *can* already export selected frame, which in many ways is more versatile (you can set its dimensions specifically, it's a persistent element etc.).\n\nThough I can see the allure of having a temporary way to export selected area (I wanted to do something similar, except with a box selection with a shortcut).\n\nWill think about this.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11256#issuecomment-4392245630"
+  },
+  {
+   "id": 4412972168,
+   "login": "decimecano",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-05-09T16:18:11Z",
+   "updated_at": "2026-05-09T16:18:11Z",
+   "body": "I've noticed you can lock elements, that way you won't have to delete or move the elements you don't want to export. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/11256#issuecomment-4412972168"
+  }
+ ]
+}

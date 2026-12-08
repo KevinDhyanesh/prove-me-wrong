@@ -1,0 +1,56 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/10172/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 3404400139,
+   "login": "Arnav-Agarwal-01",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-10-15T03:41:29Z",
+   "updated_at": "2025-10-15T03:41:29Z",
+   "body": "I would like to work on this issue ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/10172#issuecomment-3404400139"
+  },
+  {
+   "id": 3446988487,
+   "login": "NazmusSayad",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-10-25T18:05:42Z",
+   "updated_at": "2025-10-25T18:14:54Z",
+   "body": "Here is an example of how ocr reads those texts @joshkehn @Arnav-Agarwal-01 \n\n<img width=\"3840\" height=\"2160\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9325a9a2-9bea-460e-9e04-75c8a9eb09e8\" />\n\n\nBy another tool: https://github.com/ShareX/ShareX\n\n<img width=\"3840\" height=\"1907\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/064f8184-b42d-47e4-8359-4eb968201a17\" />",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/10172#issuecomment-3446988487"
+  },
+  {
+   "id": 4708955644,
+   "login": "piotrkornet",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-06-15T14:27:10Z",
+   "updated_at": "2026-06-15T14:27:10Z",
+   "body": "Hey, I tried to see what the hype with Excalidraw is, but that \"font\"... it is not \"awful\" as you wrote, it is disgusting(and unusable). Worst thing is: I need to write something so the pallet icon appears, so I can change it to normal font, I need to look at it to change it. \n\n I tried options, but there is like 50 positions with \"font\". Little steep for new user.  No \"default font\" that I can change. Sounds like humiliation ritual to me:). \nIs there option to set it to \"normal\" font?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/10172#issuecomment-4708955644"
+  },
+  {
+   "id": 4709591552,
+   "login": "NazmusSayad",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-06-15T15:35:33Z",
+   "updated_at": "2026-06-15T15:35:33Z",
+   "body": "You can do ^A and change the font globably. next time when you type it will use the normal font",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/10172#issuecomment-4709591552"
+  },
+  {
+   "id": 5077304515,
+   "login": "Arnav-Agarwal-01",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2026-07-25T06:26:21Z",
+   "updated_at": "2026-07-25T06:26:21Z",
+   "body": "Hi, is this issue still open and can I work on it ?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/10172#issuecomment-5077304515"
+  }
+ ]
+}

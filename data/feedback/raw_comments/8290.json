@@ -1,0 +1,46 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/8290/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2254464190,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-07-28T10:23:02Z",
+   "updated_at": "2024-07-28T10:23:02Z",
+   "body": "Most of the fonts are now hosted on our digital ocean CDN, there is a [PR](https://github.com/excalidraw/excalidraw/pull/8286) adding a fallback to our excaldraw.com domain which should solve issues to the selected code font (Comic Shanns) in the screenshot, as well as most of the other fonts (new Excalifont and old Virgil, Helvetica & Cascadia).\r\n\r\nCould you try https://excalidraw-git-mrazator-fonts-fallbacks-excalidraw.vercel.app/?\r\n\r\nAbout the Google fonts (Nunito and Lilita One), could you confirm these are still not loaded on the above domain?\r\n\r\n<img width=\"495\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d773c769-c9f9-4049-b3ec-333d93c15444\">\r\n\r\n\r\n\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8290#issuecomment-2254464190"
+  },
+  {
+   "id": 2257370686,
+   "login": "zadeviggers",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-07-30T03:06:58Z",
+   "updated_at": "2024-07-30T03:06:58Z",
+   "body": "Yep, everything except Nunito and Lilita One work on the linked site!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8290#issuecomment-2257370686"
+  },
+  {
+   "id": 2257762739,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-07-30T08:22:26Z",
+   "updated_at": "2024-07-30T08:22:26Z",
+   "body": "@zadeviggers hi, you're stating:\r\n\r\n> Browser: Firefox 128 (with uBlock origin configured to block requests to Google domains)\r\n\r\nDo you also block domains from DigitalOcean such digitaloceanspaces.com?\r\n\r\n> Yep, everything except Nunito and Lilita One work on the linked site!\r\n\r\nThese two fonts are served from Google fonts, and currently there isn't a fallback for them.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8290#issuecomment-2257762739"
+  },
+  {
+   "id": 2257941222,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-07-30T09:49:01Z",
+   "updated_at": "2024-07-30T09:49:01Z",
+   "body": "Reading https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-remote-fonts:\r\n\r\n> Keep in mind, though, that this rule blocks all first-party and third-party fonts. As a lighter alternative, you can also choose to allow first-party fonts and block only third-party fonts by adding the filter\r\n\r\nLooks like `uBlock` by default blocks also first-party fonts, so fallbacks won't help unless users have specific filters to allow requests within the same domain.\r\n\r\nAnyway, we've added the fallbacks for our self-hosted fonts (soon to be released), as it also solves other similar network-related issues.\r\n\r\nFor Google fonts, such as Nunito and Lilita One, we are not adding fallbacks for now. Although we will consider self-hosting them in the future.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/8290#issuecomment-2257941222"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/9016/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2596259581,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-01-16T17:04:39Z",
+   "updated_at": "2025-01-16T17:04:39Z",
+   "body": "Hi, image cropping is already supported! Hit enter with a selected image, or double click.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/9016#issuecomment-2596259581"
+  }
+ ]
+}

@@ -1,54 +1,24 @@
 {
  "missing_comment_files": [
-  7044,
-  7721,
-  7998,
-  8290,
-  8394,
-  8656,
-  8724,
-  9132,
-  9368,
-  9984,
-  10172,
-  10184,
-  11373,
-  12394,
-  8534,
-  8847,
-  8950,
-  9160,
-  9276,
-  9503,
-  11092,
-  12816,
-  7769,
-  7912,
-  8427,
-  8729,
-  8821,
-  9016,
-  9610,
-  11256,
-  11308
+  12816
  ],
  "font_picker": {
   "before": {
-   "records": 158,
-   "records_excl_maintainers": 119,
-   "people": 78
+   "records": 172,
+   "records_excl_maintainers": 130,
+   "people": 83
   },
   "between": {
-   "records": 12,
-   "records_excl_maintainers": 11,
-   "people": 6
+   "records": 18,
+   "records_excl_maintainers": 16,
+   "people": 11
   },
   "after": {
-   "records": 22,
-   "records_excl_maintainers": 8,
-   "people": 9
+   "records": 62,
+   "records_excl_maintainers": 38,
+   "people": 32
   },
-  "people_before_and_after": 86
+  "people_before_and_after": 113
  },
  "canvas_search": {
   "before": {
@@ -62,17 +32,17 @@
    "people": 0
   },
   "after": {
-   "records": 8,
-   "records_excl_maintainers": 4,
-   "people": 6
+   "records": 59,
+   "records_excl_maintainers": 42,
+   "people": 37
   },
-  "people_before_and_after": 29
+  "people_before_and_after": 59
  },
  "image_cropping": {
   "before": {
-   "records": 32,
-   "records_excl_maintainers": 29,
-   "people": 26
+   "records": 36,
+   "records_excl_maintainers": 32,
+   "people": 30
   },
   "between": {
    "records": 0,
@@ -80,10 +50,10 @@
    "people": 0
   },
   "after": {
-   "records": 7,
-   "records_excl_maintainers": 5,
-   "people": 6
+   "records": 28,
+   "records_excl_maintainers": 17,
+   "people": 15
   },
-  "people_before_and_after": 29
+  "people_before_and_after": 41
  }
 }
