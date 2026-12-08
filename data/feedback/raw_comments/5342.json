@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/5342/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1162653471,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2022-06-22T05:17:55Z",
+   "updated_at": "2022-06-22T05:17:55Z",
+   "body": "Hi @vwagen 👋🏻\r\nCurrently we don't have any such feature but this is definitely in the discussion . Closing this in favour of https://github.com/excalidraw/excalidraw/issues/3826",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5342#issuecomment-1162653471"
+  },
+  {
+   "id": 1162654405,
+   "login": "vwagen",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-06-22T05:19:38Z",
+   "updated_at": "2022-06-22T05:19:38Z",
+   "body": "> Hi @vwagen 👋🏻 Currently we don't have any such feature but this is definitely in the discussion . Closing this in favour of #3826\r\n\r\n\r\nGot it! Thanks so much.\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5342#issuecomment-1162654405"
+  }
+ ]
+}

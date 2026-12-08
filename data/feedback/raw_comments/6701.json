@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6701/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 3444921942,
+   "login": "amitSA",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-10-24T21:10:43Z",
+   "updated_at": "2025-10-24T21:10:43Z",
+   "body": "+1 I would like to underline fonts, bold fonts etc. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6701#issuecomment-3444921942"
+  },
+  {
+   "id": 5859576016,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2026-09-27T20:31:33Z",
+   "updated_at": "2026-09-27T20:31:33Z",
+   "body": "Duplicate of #1126: bold/italic/underline/strikethrough and other per-word styling are tracked there as part of rich text support. The font picker (with previews) covers choosing the font family.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6701#issuecomment-5859576016"
+  }
+ ]
+}

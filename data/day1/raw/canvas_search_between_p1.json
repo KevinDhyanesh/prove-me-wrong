@@ -1,0 +1,10 @@
+{
+ "query": "repo:excalidraw/excalidraw is:issue created:2024-08-28..2024-09-09 \"find on canvas\" OR \"search text\" OR \"search for text\" OR \"ctrl+f\" OR \"find text\" OR \"search canvas\"",
+ "page": 1,
+ "response": {
+  "total_count": 0,
+  "incomplete_results": false,
+  "items": [],
+  "search_type": "lexical"
+ }
+}

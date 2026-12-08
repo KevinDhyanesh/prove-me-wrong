@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6982/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1719623847,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T14:58:34Z",
+   "updated_at": "2023-09-14T14:58:34Z",
+   "body": "See https://github.com/excalidraw/excalidraw/issues/3826",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6982#issuecomment-1719623847"
+  },
+  {
+   "id": 5854896159,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2026-09-27T10:05:17Z",
+   "updated_at": "2026-09-27T10:05:17Z",
+   "body": "Implemented in #8438: you can search text on the canvas with Ctrl/Cmd+F.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6982#issuecomment-5854896159"
+  }
+ ]
+}

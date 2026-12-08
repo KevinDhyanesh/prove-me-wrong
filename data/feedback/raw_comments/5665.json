@@ -1,0 +1,66 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/5665/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1470291673,
+   "login": "anhoder",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-03-15T15:50:13Z",
+   "updated_at": "2023-03-15T15:50:13Z",
+   "body": "Try my [site](https://anhoder.github.io/media/excalidraw/).😄",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1470291673"
+  },
+  {
+   "id": 1474023774,
+   "login": "beiming-org",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-03-17T15:35:26Z",
+   "updated_at": "2023-03-17T15:35:26Z",
+   "body": "Very cool, but not the latest version.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1474023774"
+  },
+  {
+   "id": 1488169562,
+   "login": "pptfz",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-03-29T08:37:40Z",
+   "updated_at": "2023-03-29T08:37:40Z",
+   "body": "> \r\n\r\n请问下你这个效果怎么实现的呢",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1488169562"
+  },
+  {
+   "id": 1488176047,
+   "login": "beiming-org",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-03-29T08:42:14Z",
+   "updated_at": "2023-03-29T08:42:14Z",
+   "body": "下载源码，自己找字体替换",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1488176047"
+  },
+  {
+   "id": 1538371018,
+   "login": "jcyh0120",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-05-08T13:33:29Z",
+   "updated_at": "2023-05-08T13:33:29Z",
+   "body": "我做了一個 Chrome extension 可以更換自己想要的字體\r\nhttps://github.com/jcyh0120/excalidraw-custom-font",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1538371018"
+  },
+  {
+   "id": 1592570426,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-06-15T08:09:18Z",
+   "updated_at": "2023-06-15T08:09:18Z",
+   "body": "closing this in favour of #5259 ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1592570426"
+  }
+ ]
+}

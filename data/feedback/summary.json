@@ -1,0 +1,89 @@
+{
+ "missing_comment_files": [
+  7044,
+  7721,
+  7998,
+  8290,
+  8394,
+  8656,
+  8724,
+  9132,
+  9368,
+  9984,
+  10172,
+  10184,
+  11373,
+  12394,
+  8534,
+  8847,
+  8950,
+  9160,
+  9276,
+  9503,
+  11092,
+  12816,
+  7769,
+  7912,
+  8427,
+  8729,
+  8821,
+  9016,
+  9610,
+  11256,
+  11308
+ ],
+ "font_picker": {
+  "before": {
+   "records": 158,
+   "records_excl_maintainers": 119,
+   "people": 78
+  },
+  "between": {
+   "records": 12,
+   "records_excl_maintainers": 11,
+   "people": 6
+  },
+  "after": {
+   "records": 22,
+   "records_excl_maintainers": 8,
+   "people": 9
+  },
+  "people_before_and_after": 86
+ },
+ "canvas_search": {
+  "before": {
+   "records": 53,
+   "records_excl_maintainers": 42,
+   "people": 24
+  },
+  "between": {
+   "records": 0,
+   "records_excl_maintainers": 0,
+   "people": 0
+  },
+  "after": {
+   "records": 8,
+   "records_excl_maintainers": 4,
+   "people": 6
+  },
+  "people_before_and_after": 29
+ },
+ "image_cropping": {
+  "before": {
+   "records": 32,
+   "records_excl_maintainers": 29,
+   "people": 26
+  },
+  "between": {
+   "records": 0,
+   "records_excl_maintainers": 0,
+   "people": 0
+  },
+  "after": {
+   "records": 7,
+   "records_excl_maintainers": 5,
+   "people": 6
+  },
+  "people_before_and_after": 29
+ }
+}

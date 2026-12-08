@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6758/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1641454506,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-07-19T05:47:15Z",
+   "updated_at": "2023-07-19T05:47:15Z",
+   "body": "@chris-bor do you mean searching text on the canvas similar to https://github.com/excalidraw/excalidraw/issues/3826 ?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6758#issuecomment-1641454506"
+  },
+  {
+   "id": 1641514192,
+   "login": "chris-bor",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-07-19T06:49:29Z",
+   "updated_at": "2023-07-19T06:49:29Z",
+   "body": "@ad1992 Yes, that's exactly what I mean :+1: ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6758#issuecomment-1641514192"
+  },
+  {
+   "id": 1641544890,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-07-19T07:13:57Z",
+   "updated_at": "2023-07-19T07:13:57Z",
+   "body": "Alright closing this issue in favour of #3826 ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6758#issuecomment-1641544890"
+  }
+ ]
+}

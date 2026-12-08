@@ -1,0 +1,96 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/3510/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 829800939,
+   "login": "zsviczian",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2021-04-30T04:40:06Z",
+   "updated_at": "2021-04-30T04:40:06Z",
+   "body": "I would recommend allowing the user to provide a link to a custom font and add that font as the 4th font, or as an override of one of the 3 fonts. That way not only Chinese fonts would be supported, but any font the user desires.\r\n\r\nI have a bit of a conversation on the subject here in the Obsidian-Excalidraw plugin issue log: https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/14\r\n\r\nAs a first step allowing an override of a font via the API would serve my use case well.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-829800939"
+  },
+  {
+   "id": 878744416,
+   "login": "BobDu",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-07-13T03:13:37Z",
+   "updated_at": "2021-07-13T03:13:37Z",
+   "body": "> I would recommend allowing the user to provide a link to a custom font and add that font as the 4th font, or as an override of one of the 3 fonts. That way not only Chinese fonts would be supported, but any font the user desires.\r\n> \r\n> I have a bit of a conversation on the subject here in the Obsidian-Excalidraw plugin issue log: [zsviczian/obsidian-excalidraw-plugin#14](https://github.com/zsviczian/obsidian-excalidraw-plugin/issues/14)\r\n> \r\n> As a first step allowing an override of a font via the API would serve my use case well.\r\n\r\nIt's a good idea. Can give user more choose.\r\nBut, now chinese handwritten fonts not a realy handwritten fonts.\r\nSo, can you change a default font when chinese handwritten?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-878744416"
+  },
+  {
+   "id": 886290563,
+   "login": "lancelotly",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-07-26T00:44:49Z",
+   "updated_at": "2021-07-26T00:45:23Z",
+   "body": "How about embedding this one as the default Chinese font? https://github.com/jasonhandwriting/JasonHandwriting\r\nJasonHandwriting is under the [SIL Open Font License](https://en.wikipedia.org/wiki/SIL_Open_Font_License)\r\n@excalidraw ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-886290563"
+  },
+  {
+   "id": 886380561,
+   "login": "zsviczian",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2021-07-26T05:10:30Z",
+   "updated_at": "2021-07-26T05:10:30Z",
+   "body": "@dwelle  This is a returning request I get… based on [this](https://blog.magicdu.cn/744.html) a solution seems pretty straight forward. It would be super nice if as part of props I could supply a link to a custom font (or base64 encoded data). This would provide a universal solution far beyond just Chinese font support. Saving and loading drawings between Excalidraw instances… if font 4 is not supplied, Excalidraw could default back to normal font family.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-886380561"
+  },
+  {
+   "id": 998976849,
+   "login": "zhiqiang-dev",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-12-21T17:48:59Z",
+   "updated_at": "2021-12-21T17:48:59Z",
+   "body": "When can Chinese handwritten fonts be supported ?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-998976849"
+  },
+  {
+   "id": 998982294,
+   "login": "zsviczian",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2021-12-21T17:57:56Z",
+   "updated_at": "2021-12-21T17:57:56Z",
+   "body": "@ChestnutQiang, in Obsidian, with the Markdown Embeds you can use Chinese handwritten fonts in Excalidraw. I recognize this is not perfect, but at least it is a way...\r\n\r\nhttps://youtu.be/tsecSfnTMow\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-998982294"
+  },
+  {
+   "id": 2007597157,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:12:41Z",
+   "updated_at": "2024-03-19T16:12:41Z",
+   "body": "@wongchenv hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-2007597157"
+  },
+  {
+   "id": 2153180312,
+   "login": "DawidWraga",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-06T18:47:53Z",
+   "updated_at": "2024-06-06T18:47:53Z",
+   "body": "Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\r\n\r\nI've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-2153180312"
+  },
+  {
+   "id": 2417831809,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T20:00:36Z",
+   "updated_at": "2024-10-16T20:00:36Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-2417831809"
+  }
+ ]
+}

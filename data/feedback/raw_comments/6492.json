@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6492/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1537368809,
+   "login": "siddhant1",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-05-07T09:26:42Z",
+   "updated_at": "2023-05-07T09:26:42Z",
+   "body": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels, there is a workaround of setting elements off screen and searching, but would def impact performance!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6492#issuecomment-1537368809"
+  },
+  {
+   "id": 1538070466,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-05-08T09:43:34Z",
+   "updated_at": "2023-05-08T09:43:34Z",
+   "body": "The search would be going through all text elements `text` attribute and depending on whether we want to allow fuzzy search (for which we can use a library). However we will need to highlight the search results in some way for which we can use element's position and scroll to that element in canvas.\r\n\r\nclosing this as duplicate of https://github.com/excalidraw/excalidraw/issues/3826 and there were multiple draft PRs for the same, one of them - https://github.com/excalidraw/excalidraw/pull/4570 so we can pick it up from there",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6492#issuecomment-1538070466"
+  }
+ ]
+}

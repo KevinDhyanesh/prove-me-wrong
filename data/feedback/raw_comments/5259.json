@@ -1,0 +1,56 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/5259/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2007595303,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:11:46Z",
+   "updated_at": "2024-03-19T16:11:46Z",
+   "body": "@mining-id hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2007595303"
+  },
+  {
+   "id": 2104127361,
+   "login": "hausen1012",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-10T07:57:47Z",
+   "updated_at": "2024-05-10T07:57:47Z",
+   "body": "> 嗨，你可以试试我的分叉版本：https://excalidraw-zh.com/\r\n\r\n请问你这个仓库打包docker怎么报错呢",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2104127361"
+  },
+  {
+   "id": 2117873815,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-17T15:41:42Z",
+   "updated_at": "2024-05-17T15:41:42Z",
+   "body": "> > 嗨，你可以试试我的分叉版本：https://excalidraw-zh.com/\r\n> \r\n> 请问你这个仓库打包docker怎么报错呢\r\n\r\n哈喽，打包脚本是怎样的？可以贴出来我来看看哈",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2117873815"
+  },
+  {
+   "id": 2118805126,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-05-18T12:16:22Z",
+   "updated_at": "2024-05-18T12:16:22Z",
+   "body": "We are looking into extending fonts, part of which would be support for CJK fonts. But there are many things to figure out, so will take some time.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2118805126"
+  },
+  {
+   "id": 2417799739,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:46:47Z",
+   "updated_at": "2024-10-16T20:20:10Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2417799739"
+  }
+ ]
+}

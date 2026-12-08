@@ -1,0 +1,116 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/5370/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1181272316,
+   "login": "shiqimei",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-07-12T03:27:02Z",
+   "updated_at": "2022-07-12T06:26:28Z",
+   "body": "Checkout out this [tutorial](https://blog.magicdu.cn/744.html) to customize your own self-hosted version that supports Chinese handwritten fonts. \r\n\r\n<img width=\"539\" alt=\"image\" src=\"https://user-images.githubusercontent.com/32427260/178421302-dabf13dc-aa46-4f77-8902-86dece028d60.png\">\r\n\r\nBelow is the font file I patched with [FontForge](https://fontforge.org/en-US/), which applies [Virgil](https://virgil.excalidraw.com/) as the default handwritten font and uses [XiaoLai](https://github.com/lxgw/kose-font) as the fallback for presenting Simplified Chinese (SC) handwritten fonts.\r\n\r\n**Download**: [Virgil3_with_Xiaolai_as_fallback.ttf.zip](https://github.com/excalidraw/excalidraw/files/9090039/Virgil3_with_Xiaolai_as_fallback.ttf.zip)\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1181272316"
+  },
+  {
+   "id": 1185068943,
+   "login": "danielesk",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-07-15T01:07:24Z",
+   "updated_at": "2022-07-15T01:07:24Z",
+   "body": "@lolimay Thank you",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1185068943"
+  },
+  {
+   "id": 1434443811,
+   "login": "soliviantar",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-02-17T10:31:40Z",
+   "updated_at": "2023-02-17T10:31:40Z",
+   "body": "> Checkout out this [tutorial](https://blog.magicdu.cn/744.html) to customize your own self-hosted version that supports Chinese handwritten fonts.\r\n> \r\n> <img alt=\"image\" width=\"539\" src=\"https://user-images.githubusercontent.com/32427260/178421302-dabf13dc-aa46-4f77-8902-86dece028d60.png\">\r\n> \r\n> Below is the font file I patched with [FontForge](https://fontforge.org/en-US/), which applies [Virgil](https://virgil.excalidraw.com/) as the default handwritten font and uses [XiaoLai](https://github.com/lxgw/kose-font) as the fallback for presenting Simplified Chinese (SC) handwritten fonts.\r\n> \r\n> **Download**: [Virgil3_with_Xiaolai_as_fallback.ttf.zip](https://github.com/excalidraw/excalidraw/files/9090039/Virgil3_with_Xiaolai_as_fallback.ttf.zip)\r\n\r\nHi, I'm trying to implement this but I must be doing something wrong because it crashes every time I try to open the writing panel on my build. \r\n\r\nI followed the tutorial you mentioned and used the font you provided, since I prefer it to the one on the tutorial. I have zero programming knowledge and just going through trial and error. Would you mind explaining a bit more how to set up the font you provided?\r\n\r\nThis is what I modified:\r\n\r\n\"[user]\\excalidraw\\public\\index.html\"\r\n`  <link\r\n    rel=\"preload\"\r\n    href=\"Virgil3_with_Xiaolai_as_fallback.ttf\"\r\n    as=\"font\"\r\n    type=\"font/ttf\"\r\n    crossorigin=\"anonymous\"\r\n  />`\r\n\r\n\"[user]\\excalidraw\\public\\fonts.css\"\r\n`@font-face {\r\n  font-family:\"XiaoLai\";\r\n  src: url(\"Virgil3_with_Xiaolai_as_fallback.ttf\");\r\n  font-display: swap;} `\r\n\r\n\"[user]\\excalidraw\\src\\constants.ts\"\r\n`export const FONT_FAMILY = {\r\n  1: \"Virgil\",\r\n  2: \"Helvetica\",\r\n  3: \"Cascadia\",\r\n  4: \"XiaoLai\"\r\n} as const;`\r\n\r\n\"[user]\\excalidraw\\src\\locales\\zh-CN.json\"\r\n`    \"handChinese\":\"中文手写\", `\r\n\r\n\"[user]\\excalidraw\\src\\actions\\actionProperties.tsx\"\r\n`      {\r\n        value: FONT_FAMILY.XiaoLai,\r\n        text: t(\"labels.handChinese\"),\r\n        icon: FreedrawIcon,\r\n      },`\r\n\r\nI'm getting several errors like this one:\r\nERROR in src/actions/actionProperties.tsx:664:28\r\n\r\nTS2339: Property 'Virgil' does not exist on type '{ readonly 1: \"Virgil\"; readonly 2: \"Helvetica\"; readonly 3: \"Cascadia\"; readonly 4: \"XiaoLai\"; }'.\r\n    662 |     }[] = [\r\n    663 |       {\r\n  > 664 |         value: FONT_FAMILY.Virgil,\r\n            |                                     ^^^^^^\r\n    665 |         text: t(\"labels.handDrawn\"),\r\n    666 |         icon: FreedrawIcon,\r\n    667 |       },\r\n\r\nMaybe @shiqimei or @alswl can give me a hand? ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1434443811"
+  },
+  {
+   "id": 1435474633,
+   "login": "alswl",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-02-18T03:31:53Z",
+   "updated_at": "2023-02-18T03:31:53Z",
+   "body": "@linguax-gc As I have mentioned in https://github.com/excalidraw/excalidraw/pull/5604#issue-1345533714 , I do not support using Chinese handwriting fonts with embedded font files.\r\n\r\nThe cost of embedding font files is very high. There are too many CJK fonts, it may take 5M-20M to store and transfer. This will slow down the loading speed of the website. So I choose the option of using a system that includes fonts.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435474633"
+  },
+  {
+   "id": 1435518653,
+   "login": "soliviantar",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-02-18T08:12:05Z",
+   "updated_at": "2023-02-18T08:12:05Z",
+   "body": "@alswl Yes, I read about that and I understand you're reasoning. I ended up compiling an offline version on Docker and simply replacing the Virgil ttf files with the one provided on this thread and it works just fine. But I understand it might not be the best option for the public website.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435518653"
+  },
+  {
+   "id": 2007594837,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:11:31Z",
+   "updated_at": "2024-03-19T16:11:31Z",
+   "body": "@danielesk  hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2007594837"
+  },
+  {
+   "id": 2153180472,
+   "login": "DawidWraga",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-06T18:47:59Z",
+   "updated_at": "2024-06-06T18:47:59Z",
+   "body": "Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\r\n\r\nI've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2153180472"
+  },
+  {
+   "id": 2156623890,
+   "login": "soliviantar",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-09T14:09:20Z",
+   "updated_at": "2024-06-09T14:09:20Z",
+   "body": "> Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\r\n> \r\n> I've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)\r\n\r\nThanks, @DawidWraga, this is working (when using the pastbin you provided). But how do I add the font to the `code` or `handdrawn` font, instead of `normal`. I tried changing it at the beginning of the script and it didn't work. I also tried it on the `font-style` section of the font-face definition with the same result. Looks like it only works on `normal`?\r\n\r\nAlso, is it possible to use a non-Google font? Thanks in any case!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2156623890"
+  },
+  {
+   "id": 2156636813,
+   "login": "DawidWraga",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-09T14:43:34Z",
+   "updated_at": "2024-06-09T14:43:34Z",
+   "body": "> > Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\n> > \n> > I've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)\n> \n> Thanks, @DawidWraga, this is working (when using the pastbin you provided). But how do I add the font to the `code` or `handdrawn` font, instead of `normal`. I tried changing it at the beginning of the script and it didn't work. I also tried it on the `font-style` section of the font-face definition with the same result. Looks like it only works on `normal`?\n> \n> Also, is it possible to use a non-Google font? Thanks in any case!\n\nHello @soliviantar \n\nSorry if I don't do a great job explaining it in the article I wrote it quickly.\n\nI tried to override the css variables or manually set the font face of the text but that didn't work.\n\nSo in the script provided, we're importing a new font and setting the name of this font so that it overrides the default one.\n\nPut another on way,\n\nThis didn't work:\nImport (new font as new font)\nHanddrawn Font family = new font\n\nThis did work:\nImport (new font as old font)\nHanddrawn font family = still the old font\n(but now the new font is overriding the old font)\n\nSo whether you get the import script from Google fonts or a different cdn it doesn't matter it just matters that you're overriding the correct font family name\n\nFor me overriding Helvetica and Virgil worked for normal and handdrawn respectively, but I couldn't get the code font to change (I gave up quite quick as I only wanted to change the normal)\n\nIf it's not working on your end it could be because you're in a different OS so there might be a more specific font that is taking presidence \n\nTo solve it id use developer tools and look at what font families are being applied in your browser. Experiment with setting the new fonts name to one of those and see whether it works.\n\nIn my attempts, trying to set the css to a new font didn't work so I think taking the route of changing the font definitions name inside the style import is more likely to work.\n\nLet me know if you find a solution for your system and I'll update the article :)\n\nBest of luck!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2156636813"
+  },
+  {
+   "id": 2156657138,
+   "login": "soliviantar",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-09T15:34:11Z",
+   "updated_at": "2024-06-09T15:34:46Z",
+   "body": "Thanks, @DawidWraga.\r\n\r\nNo problem about the article. I got it to work. I just had to change `app.excalidraw.com` into `excalidraw.com` and understand you had an override on the pastebin code. So I could use other fonts without problem. However, I could only change \"normal\". \r\n\r\nIn order to change \"handdrawn\", what should I do? Is it just a matter of changing `injectCustomFont(\"normal\");` in the script's first line with `injectCustomFont(\"handdrawn\");`? I tried that but it didn't work for me.\r\n\r\nI took a look into Developer tools and found Assistant, Cascadia, Circular and Virgil (I'm on Windows 11). So I'm guessing replacing Virgil using `handdrawn` in the script instead of `normal` should work? But it doesn't.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2156657138"
+  },
+  {
+   "id": 2417803132,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:47:54Z",
+   "updated_at": "2024-10-16T19:48:11Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2417803132"
+  }
+ ]
+}

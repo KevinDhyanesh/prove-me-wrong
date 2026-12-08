@@ -1,0 +1,66 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6095/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1404431156,
+   "login": "Harufuu",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-01-26T01:01:17Z",
+   "updated_at": "2023-01-26T01:01:17Z",
+   "body": "可以加第四种字体，在excalidraw设置页面的最后两项。",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1404431156"
+  },
+  {
+   "id": 1538371424,
+   "login": "jcyh0120",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-05-08T13:33:48Z",
+   "updated_at": "2023-05-08T13:33:48Z",
+   "body": "我做了一個 Chrome extension 可以更換自己想要的字體\r\nhttps://github.com/jcyh0120/excalidraw-custom-font",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1538371424"
+  },
+  {
+   "id": 1966010661,
+   "login": "Tahmasb",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-02-27T08:20:22Z",
+   "updated_at": "2024-02-27T08:20:22Z",
+   "body": "> 我做了一個 Chrome extension 可以更換自己想要的字體 https://github.com/jcyh0120/excalidraw-custom-font\r\n\r\nWhere can we find the link of these fonts?\r\nIf possible, send a link that contains a list of these fonts ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1966010661"
+  },
+  {
+   "id": 2007582442,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:06:03Z",
+   "updated_at": "2024-03-19T16:10:28Z",
+   "body": "@dragonTalon @Tahmasb  you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-2007582442"
+  },
+  {
+   "id": 2153179084,
+   "login": "DawidWraga",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-06T18:47:09Z",
+   "updated_at": "2024-06-06T18:47:09Z",
+   "body": "Incase anyone is wondering, I spent a while figuring this out but I've found a solution.\r\n\r\nI've written an article on how to use custom fonts on excalidraw [here](https://dev.to/dawidcodes/how-to-use-a-custom-font-on-excalidrawcom-4jl4)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-2153179084"
+  },
+  {
+   "id": 2417831192,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T20:00:16Z",
+   "updated_at": "2024-10-16T20:00:16Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408\n\n---\n\nCompletely custom fonts are on the roadmap, but will likely take some time to implement. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-2417831192"
+  }
+ ]
+}

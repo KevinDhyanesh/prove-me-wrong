@@ -1,0 +1,46 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/1678/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 636141890,
+   "login": "pranavpr",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-05-29T19:16:21Z",
+   "updated_at": "2020-05-29T19:16:21Z",
+   "body": "I did some investigation and found that this issue started happening after #1635. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636141890"
+  },
+  {
+   "id": 636147150,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-05-29T19:28:53Z",
+   "updated_at": "2020-05-29T19:28:53Z",
+   "body": "cc @dwelle ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636147150"
+  },
+  {
+   "id": 636164325,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-05-29T20:00:02Z",
+   "updated_at": "2020-05-29T20:00:02Z",
+   "body": "@pranavpr fixed, sorry for the inconvenience :).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636164325"
+  },
+  {
+   "id": 636299637,
+   "login": "pranavpr",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-05-30T08:37:30Z",
+   "updated_at": "2020-05-30T08:37:30Z",
+   "body": "@dwelle No inconvenience at all. Really appreciate the great work you guys are doing. 👍",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636299637"
+  }
+ ]
+}

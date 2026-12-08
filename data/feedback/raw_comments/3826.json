@@ -1,0 +1,216 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/3826/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 877849604,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-07-11T19:30:38Z",
+   "updated_at": "2021-07-11T19:30:38Z",
+   "body": "Not currently. Similar feature is planned for http://plus.excalidraw.com/, but we may as well start with the support here.\r\n\r\nI imagine we can hijack `cmd/ctrl-f` since there's not much keeping the native browser behavior.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-877849604"
+  },
+  {
+   "id": 878213357,
+   "login": "jaideeprana",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-07-12T11:49:43Z",
+   "updated_at": "2021-07-12T11:50:01Z",
+   "body": "Sure.\r\n\r\nNot sure how easy or difficult it is to search for a text on the canvas. But I am eagerly looking forward to this feature.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-878213357"
+  },
+  {
+   "id": 878237367,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-07-12T12:26:36Z",
+   "updated_at": "2021-07-12T12:39:38Z",
+   "body": "This feature would consist of 3 things:\r\n\r\n1. Search for match across elements' texts\r\n\r\n\tDifficulty: **easy** to **medium** depending on whether we want to lexemize the tokens so that e.g. searching for `catch` matches `caught` (if so, we'll likely want to use a search library for this).\r\n\r\n2. Build a search dialog\r\n\r\n\tDifficulty: **medium**\r\n\r\n3. Support highlighting matches on canvas and scrolling them into view\r\n\r\n\tDifficulty: **medium** (finding and scrolling to target text element position is easy. ~~Finding exact position and dimensions of matched word may not be easy~~ Actually, for highlighting we'll want to do it as a step during rendering of the text elements themselves, not as an additional pass on top. As such, it shouldn't be that hard).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-878237367"
+  },
+  {
+   "id": 878998206,
+   "login": "connor-pph",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-07-13T11:12:31Z",
+   "updated_at": "2021-07-13T11:12:31Z",
+   "body": "@dwelle can I take this one? ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-878998206"
+  },
+  {
+   "id": 879010705,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-07-13T11:33:13Z",
+   "updated_at": "2021-07-13T11:33:39Z",
+   "body": "Sure thing!\r\n\r\nLet's implement it in stages, even if we end up doing it in one PR.\r\n\r\nFor (1) I'd use something like https://github.com/bvaughn/js-search (he suggests using https://github.com/jedp/porter-stemmer for stemming). Both lightweight, but we can put them in conjunction with our implem code into a module that we dynamically import once user starts to search.\r\n\r\nOnce that's done we can discuss next steps. Thoughts?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-879010705"
+  },
+  {
+   "id": 879022961,
+   "login": "connor-pph",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-07-13T11:53:59Z",
+   "updated_at": "2021-07-13T11:53:59Z",
+   "body": "Sounds good! No questions right now - I'll reach out if something comes up ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-879022961"
+  },
+  {
+   "id": 1125445164,
+   "login": "tom-sherman",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2022-05-12T21:39:21Z",
+   "updated_at": "2022-05-12T21:39:21Z",
+   "body": "I'm not sure on the value of doing any fuzzy searching, sounds really hard to do in a localised way. What's the use case for that? I think exact text search (like the browser find) is 95% of the use case.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125445164"
+  },
+  {
+   "id": 1125472828,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2022-05-12T22:22:58Z",
+   "updated_at": "2022-05-12T22:22:58Z",
+   "body": "we can start with plain search and improve on later. But fuzzy/fulltext search shouldn't be hard either way, once we nail down the plumbing and UI stuff.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125472828"
+  },
+  {
+   "id": 1179551604,
+   "login": "dragonman225",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-07-09T14:13:38Z",
+   "updated_at": "2022-07-09T14:14:09Z",
+   "body": "As far as I know, fuzzy search is useful in two cases:\r\n\r\n1. to tolerate typos and capitalization, e.g. \"excaldraw\" would match \"Excalidraw\"\r\n2. to query with non-exact phrases, e.g. \"search text\" would match \"Ability to search for a text\"\r\n\r\nAnd these are helpful for people who are using Excalidraw not just for casual drawing, but also to jot down thoughts and drawings that they're going to revisit later. (I'm one.)\r\n\r\nI used a fuzzy search library called [Fuse.js](https://fusejs.io/) in a project before, it achieves the two cases I describe and it's easy to use.\r\n\r\nOf course, exact text search is still viable when fuzzy search is present.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1179551604"
+  },
+  {
+   "id": 1183515041,
+   "login": "dragonman225",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-07-13T17:54:11Z",
+   "updated_at": "2022-07-13T17:54:11Z",
+   "body": "@dwelle I was thinking about text search and came across this. I hacked together a prototype quickly (#5435) that includes\r\n\r\n- `Ctrl/Cmd+F` to bring up a dialog\r\n- type to search and scroll matched text element into view\r\n- navigate between matched text elements with `Enter` or buttons\r\n- fuzzy search\r\n\r\nI'd love to hear what you think of it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1183515041"
+  },
+  {
+   "id": 1595823260,
+   "login": "Thedineshk24",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-06-17T18:17:03Z",
+   "updated_at": "2023-06-17T18:20:29Z",
+   "body": "@dwelle @ad1992 I'm currently working on this sometimes it takes users to near by matched content and sometimes don't so I'm looking into it",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1595823260"
+  },
+  {
+   "id": 1719519009,
+   "login": "EswaraSatya",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T14:03:35Z",
+   "updated_at": "2023-09-14T14:03:35Z",
+   "body": "I am interested to contribute to integrate the search functionality as i had developed it already.\nCan I get an opportunity here.  ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719519009"
+  },
+  {
+   "id": 1719608484,
+   "login": "dragonman225",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T14:50:36Z",
+   "updated_at": "2023-09-14T14:50:36Z",
+   "body": "@EswaraSatya According to the [Contributing](https://docs.excalidraw.com/docs/introduction/contributing) documentation, you could to open a pull request for your implementation, and try to contact an Excalidraw developer to discuss how to merge it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719608484"
+  },
+  {
+   "id": 1719651724,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T15:14:25Z",
+   "updated_at": "2023-09-14T15:14:25Z",
+   "body": "> I am interested to contribute to integrate the search functionality as i had developed it already. Can I get an opportunity here.\r\n\r\n@EswaraSatya an additional feature could be an option to find text with colors used on the whiteboard to be able f.i. to search for red text.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719651724"
+  },
+  {
+   "id": 1719660720,
+   "login": "EswaraSatya",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T15:19:18Z",
+   "updated_at": "2023-09-14T15:19:18Z",
+   "body": "Hi,\r\n\r\nIt means user can able to search the text which is red in color on the\r\nwhite board if I am not wrong\r\n\r\nThanks,\r\nEswara Satya\r\n\r\nOn Thu, Sep 14, 2023, 8:44 PM sojusnik ***@***.***> wrote:\r\n\r\n> I am interested to contribute to integrate the search functionality as i\r\n> had developed it already. Can I get an opportunity here.\r\n>\r\n> @EswaraSatya <https://github.com/EswaraSatya> an additional feature could\r\n> be an option to find text with colors used on the whiteboard to be able\r\n> f.i. to search for red text.\r\n>\r\n> —\r\n> Reply to this email directly, view it on GitHub\r\n> <https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719651724>,\r\n> or unsubscribe\r\n> <https://github.com/notifications/unsubscribe-auth/AYFGKBSBS2B4KRIRFCHTGOTX2MNN3ANCNFSM5AFSNCQA>\r\n> .\r\n> You are receiving this because you were mentioned.Message ID:\r\n> ***@***.***>\r\n>\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719660720"
+  },
+  {
+   "id": 1719717088,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T15:51:44Z",
+   "updated_at": "2023-09-14T15:51:44Z",
+   "body": "> It means user can able to search the text which is red in color on the white board if I am not wrong\r\n\r\nThis is the idea :)\r\n\r\nThis would allow to not only search for text, but also for text written in a certain color, that is used on the whiteboard.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719717088"
+  },
+  {
+   "id": 1719743215,
+   "login": "EswaraSatya",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-09-14T16:08:14Z",
+   "updated_at": "2023-09-14T16:08:14Z",
+   "body": "Yes,\r\nThat's make sense to me now.\r\n\r\nWhere I can start with can you just help me out\r\n\r\nOn Thu, Sep 14, 2023, 9:21 PM sojusnik ***@***.***> wrote:\r\n\r\n> It means user can able to search the text which is red in color on the\r\n> white board if I am not wrong\r\n>\r\n> This is the idea :)\r\n>\r\n> This would allow to not only search for text, but also for text written in\r\n> a certain color, that is used on the whiteboard.\r\n>\r\n> —\r\n> Reply to this email directly, view it on GitHub\r\n> <https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719717088>,\r\n> or unsubscribe\r\n> <https://github.com/notifications/unsubscribe-auth/AYFGKBSWJIOJNFNWUDKEKILX2MRZXANCNFSM5AFSNCQA>\r\n> .\r\n> You are receiving this because you were mentioned.Message ID:\r\n> ***@***.***>\r\n>\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719743215"
+  },
+  {
+   "id": 1813856852,
+   "login": "liyu1981",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-11-16T06:22:48Z",
+   "updated_at": "2023-11-16T06:22:48Z",
+   "body": "Hi, \n\nI am wondering that whether someone is on this one? Seems to be an important feature but missing. \n\nI hacked it a bit, and below is the result\n![Image](https://github.com/excalidraw/excalidraw/assets/499599/db9bb808-fe77-489d-858b-fbb103d2c79c)\n\nIf this seems to be good enough, I can clean it up and create PRs. If so please just assign to me.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1813856852"
+  },
+  {
+   "id": 1813913755,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-11-16T07:24:10Z",
+   "updated_at": "2023-11-16T07:24:10Z",
+   "body": "@liyu1981 That looks A W E S O M E !!!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1813913755"
+  },
+  {
+   "id": 1815499414,
+   "login": "liyu1981",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-11-16T23:37:43Z",
+   "updated_at": "2023-11-16T23:37:43Z",
+   "body": "I have created my changes as a pull request at #7300. I do not mind either mine or @dragonman225 's effort to be merged, but if this needs me, just @ me. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1815499414"
+  },
+  {
+   "id": 2417759717,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:26:27Z",
+   "updated_at": "2024-10-16T19:26:27Z",
+   "body": "We've recently released the full-text search, championed by @ryan-di!\n\nhttps://twitter.com/excalidraw/status/1834254530025779450",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-2417759717"
+  }
+ ]
+}

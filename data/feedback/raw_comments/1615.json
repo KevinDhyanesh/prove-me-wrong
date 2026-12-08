@@ -1,0 +1,56 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/1615/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 774238933,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-05T19:24:26Z",
+   "updated_at": "2021-02-26T10:09:14Z",
+   "body": "We're looking for another handwritten font. If you could add suggestions for the fonts listed in this issue that'd be useful. Thanks! #2945",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-774238933"
+  },
+  {
+   "id": 774576738,
+   "login": "t6adev",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-07T02:08:00Z",
+   "updated_at": "2021-02-07T02:08:00Z",
+   "body": "I got good news that https://github.com/fontworks-fonts provides some free fonts on github.\r\nI recommend https://github.com/fontworks-fonts/RocknRoll if it's acceptable. #2945\r\n![RocknRoll](https://github.com/fontworks-fonts/RocknRoll/blob/master/image_RocknRoll.png?raw=true)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-774576738"
+  },
+  {
+   "id": 787497074,
+   "login": "thorn0",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-28T18:21:41Z",
+   "updated_at": "2021-02-28T18:43:53Z",
+   "body": "Hi @tell-y \r\n\r\n>  apply any handwritten Japanese font-family that is distinguished from Chinese\r\n\r\nAm I correct to understand that it's impossible to use one handwritten font for both Japanese and Chinese?\r\nThat would be very unfortunate.\r\n\r\nupd: I found the discussion in #2429, so it's indeed the case.\r\n\r\nNow that Virgil, the font Excalidraw uses, became open source (see https://github.com/excalidraw/virgil), the community can contribute support for more different scripts to it so that it could support not only Latin, Greek, and Cyrillic like now.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-787497074"
+  },
+  {
+   "id": 792224378,
+   "login": "t6adev",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-03-07T06:12:15Z",
+   "updated_at": "2021-03-07T06:12:15Z",
+   "body": "Hi @thorn0, Yes, you are right.\r\nIt's what dai-shi said [here](https://github.com/excalidraw/excalidraw/pull/2429#issuecomment-735798007).\r\nSo I agree [this](https://github.com/excalidraw/excalidraw/pull/2429#issuecomment-736947492).\r\n\r\nI fond good sample to show what happen by incomplete font-family settings.\r\nhttps://help.wrike.com/hc/ja/community/posts/360019266754-Chinese-characters-displayed-in-mixed-fonts\r\n![mixed-font-family-sample](https://user-images.githubusercontent.com/6883692/110230840-15d38c80-7f57-11eb-8a23-ec84bfe54451.png)\r\n\r\nAnyway, good to hear about excalidraw/virgil, thank you for considering about it!!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-792224378"
+  },
+  {
+   "id": 2417815612,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:53:44Z",
+   "updated_at": "2024-10-19T20:56:06Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408\n\n---\n\nThe lacking-double-codepoint issue between Japenese and Chinese will be resolved in the future, likely with a separate Japanese font. As described in #8675.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-2417815612"
+  }
+ ]
+}

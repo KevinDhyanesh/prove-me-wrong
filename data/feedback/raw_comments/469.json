@@ -1,0 +1,106 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/469/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 576297059,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-20T14:24:37Z",
+   "updated_at": "2020-01-20T14:25:30Z",
+   "body": "What's the suggestion here? That we should detect if user types non-latin characters and auto switch to regular font?\r\n\r\nFor now, you can change the font manually. We also should (in the near future) remember the font you selected so that you don't need to update it for subsequent texts.\r\n\r\n![excalidraw_russian](https://user-images.githubusercontent.com/5153846/72733819-ec13a680-3b98-11ea-907e-1ec855a0bb96.gif)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576297059"
+  },
+  {
+   "id": 576402112,
+   "login": "cloudever",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-01-20T19:22:35Z",
+   "updated_at": "2020-01-20T19:24:30Z",
+   "body": "I mean that it would be great to support cyrillic letters in hand-drawn text by replacing a font that support cyrillic ligatures",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576402112"
+  },
+  {
+   "id": 576402611,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-20T19:24:22Z",
+   "updated_at": "2020-01-20T19:24:22Z",
+   "body": "it's hard to find such font that supports Cyrillic, Greek, etc..",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576402611"
+  },
+  {
+   "id": 576403567,
+   "login": "cloudever",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-01-20T19:27:47Z",
+   "updated_at": "2020-01-20T19:27:47Z",
+   "body": "maybe https://fonts.google.com/specimen/Neucha?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576403567"
+  },
+  {
+   "id": 576407520,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-20T19:40:59Z",
+   "updated_at": "2020-01-20T19:40:59Z",
+   "body": "No Greek support.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576407520"
+  },
+  {
+   "id": 576423785,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-20T20:39:36Z",
+   "updated_at": "2020-01-20T23:19:58Z",
+   "body": "Looks like the font FG Virgil was done by Ellinor Rapp ( https://www.myfonts.com/foundry/Font_Garden/ ) in 2002 along with a bunch of other fonts with hand-written style. Let me reach out to her to see if she's still in the font creation business and see if she'd be interested in completing the rest of the character set.\r\n\r\nEdit: I reached out, we'll see if I get an answer",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576423785"
+  },
+  {
+   "id": 582636733,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-02-05T22:08:13Z",
+   "updated_at": "2020-02-05T22:08:28Z",
+   "body": "Ellinor went back to me and added the greek and cyrillic characters!!\r\n\r\n- [Virgil2YOFF.ttf](https://easyupload.io/vv4aas)\r\n- [Virgil2YOFF.otf](https://easyupload.io/grf66q)\r\n\r\nIf someone could verify that they indeed work and bring them to the codebase that would be awesome!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582636733"
+  },
+  {
+   "id": 582645073,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-02-05T22:31:09Z",
+   "updated_at": "2020-02-05T22:34:57Z",
+   "body": "Note that it does not support some/most/all [latin-extended](https://en.wikipedia.org/wiki/Latin_Extended-A) characters, used by e.g. Czech. (I personally don't care.) -- note that I haven't tested the font live, just checked the file on a test sentence.\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/73888920-d7a8fc80-486e-11ea-82c3-f4343922c79e.png)\r\n\r\n(This really doesn't matter since the latest font iteration just improves on whatever charset we're already supporting, so there's no reason to not go ahead, apart from size increase.)\r\n\r\n(Also note that we'll need to modify the font again to improve the [exclamation point](https://github.com/excalidraw/excalidraw/pull/394) /cc @jsjoeio.)\r\n\r\nAlso, cool. Haven't expected that she'd take the time to put in the extra chars :).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582645073"
+  },
+  {
+   "id": 582668545,
+   "login": "jsjoeio",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-02-05T23:50:14Z",
+   "updated_at": "2020-02-05T23:50:14Z",
+   "body": "> (Also note that we'll need to modify the font again to improve the exclamation point)\r\n\r\nArgh, bummer 😅\r\n\r\nOnce this gets updated and merged in, can someone tag me? I'll create a follow-up issue and update the exclamation point then.\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582668545"
+  },
+  {
+   "id": 582813617,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-02-06T09:29:47Z",
+   "updated_at": "2020-02-06T09:30:32Z",
+   "body": "@jsjoeio Yep. Btw, when you optimized the size in the 2nd PR (https://github.com/excalidraw/excalidraw/pull/400), it broke the font, so I needed to [revert](https://github.com/excalidraw/excalidraw/pull/422) that back then. Thus when you modify the font again, be sure to *not* optimize the size :D (or debug it if it works).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582813617"
+  }
+ ]
+}

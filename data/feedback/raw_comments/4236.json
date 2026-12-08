@@ -1,0 +1,346 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/4236/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1396880082,
+   "login": "dimateos",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-01-19T12:09:45Z",
+   "updated_at": "2023-01-19T12:09:45Z",
+   "body": "This would be really useful.\r\n\r\n* I usually paste a lot of screenshot clips or varied photos in quick succesion for reference.\r\n* Then procede to edit/note them and I wish I could just crop a bit better some borders.\r\n* Right know I have to screenshot and clip it again and it may lose some of the original quality.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1396880082"
+  },
+  {
+   "id": 1407579257,
+   "login": "jwdinkel",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-01-29T06:48:19Z",
+   "updated_at": "2023-01-29T07:34:31Z",
+   "body": "![CleanShot 2023-01-29 at 07 37 24](https://user-images.githubusercontent.com/7911734/215309605-ec2f2409-c936-45f0-b078-de0f9540633e.png)\r\n\r\nI'd like to understand if there's a way to make the images pasted into Excalidra crisp like on miro.com.\r\n\r\nI find the images rather fuzzy and the text is not crisp.\r\n\r\nFor the example above, I pasted the same image from my clipboard into miro on the left and Excalidraw on the right. This is inside Obsidian on a mac M1. New installation.\r\n\r\nThe difference is very vislble at this zoom level, but even at 1:1 it looks too fuzzy for my liking on Excalidraw.\r\n\r\nHope it's just a setting, if it's deeper, I hope it can be fixed.\r\n\r\nI saw the same issue on reddit without an answer: https://www.reddit.com/r/ObsidianMD/comments/xsedlz/excalidraw_imported_images_are_blurry/\r\n\r\nI have not read all the details here yet:\r\nhttps://github.com/excalidraw/excalidraw/pull/4011\r\n\r\nApologies, this is day 2 of my journey with Excalidraw and Obsidian. Never used either before...\r\nSo please bear with me while I learn and complain and repeat..\r\nThank you.\r\n\r\n\r\nAdded note: https://www.reddit.com/r/ObsidianMD/comments/orxipy/is_obsidian_good_for_imageheavy_usage/\r\n\r\nSeems Obsidian may not be a good image solution.\r\nI wonder why they can't just store images in full resolution like DEVONthink or Miro.\r\nThis will be a dead end endeavor for me if I can't paste a 4k image and make text annotations or draw on it.\r\n\r\n![PixelSnap 2023-01-29 at 08 19 20](https://user-images.githubusercontent.com/7911734/215311409-c2557848-5e4e-4464-b6d1-0f11472eeefb.png)\r\n\r\nA couple of experiments. In DEVONthink we can see the two tests.\r\n1) Tested with a clipboard copy. Paste to DEVONthink creates a TIFF, but to Obsidian/Excalidraw it's a resized and compressed PNG.\r\n2) Tested with a save to file. File shows correctly in Obsidian if I drag it there, but if I drag it into Excalidraw, it creates a PNG that is resized and compressed.\r\nDEVONthink even marks the files from Excalidraw as duplicates, and they do appear to be the same when I open the file in Finder.\r\n\r\nI put all the files into DEVONthink to compare and the sizes and dimensions of each image are clearly reduced when using Excalidraw.  So I'll leave my question here. Is there a setting I can change so that I can get the full resolution images, please?\r\n\r\nThank you.\r\n\r\n\r\n![Image from save to file system](https://user-images.githubusercontent.com/7911734/215312095-9b94ff9c-c8cf-402a-85ba-c6de94e2795b.png)\r\n\r\nHere's the original image attached so that you can see if you can find a way to make it save and display in Excalidraw properly. Thanks\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1407579257"
+  },
+  {
+   "id": 1474861420,
+   "login": "ctwhome",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-03-18T14:09:02Z",
+   "updated_at": "2023-03-18T14:09:02Z",
+   "body": "Cropping images would be the perfect addition, manipulating screenshots outside makes it cumbersome. Google slides or Figma convert the resizing points into lines when cropping is activated: \r\n<img width=\"627\" alt=\"image\" src=\"https://user-images.githubusercontent.com/4195550/226111156-597bfd29-b238-41e4-91df-df6070a53ad4.png\">\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1474861420"
+  },
+  {
+   "id": 1514711934,
+   "login": "karlhorky",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-04-19T13:12:13Z",
+   "updated_at": "2023-04-19T13:19:01Z",
+   "body": "> I'd like to understand if there's a way to make the images pasted into Excalidra crisp like on miro.com.\r\n> \r\n> I find the images rather fuzzy and the text is not crisp.\r\n\r\n@jwdinkel Would you copy your comment above and report this in a separate issue? (this issue is about cropping, not about general image quality problems). Feel free to use my image / words below as well.\r\n\r\n---\r\n\r\nI have also noticed this phenomenon of quality loss of images (and also color shift) when images are uploaded to Excalidraw. Eg. check out this PNG screenshot of GitHub:\r\n\r\n<img width=\"1440\" alt=\"Screenshot 2023-04-19 at 15 07 35\" src=\"https://user-images.githubusercontent.com/1935696/233087052-1a2ff074-c4a7-41d7-ac75-7618c267d77e.png\">\r\n\r\n\r\nand the same image when it is inserted into Excalidraw:\r\n\r\n![Screenshot 2023-04-19 at 15 09 11](https://user-images.githubusercontent.com/1935696/233086994-ecf8c438-f554-4a02-9c28-426695a00c75.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1514711934"
+  },
+  {
+   "id": 1516594659,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-04-20T16:07:21Z",
+   "updated_at": "2023-04-20T16:07:21Z",
+   "body": "The images are being compressed. We can try improve the compression, as well as increasing the size limits. But let's open a new issue for this and keep this one just to image cropping 🙏",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1516594659"
+  },
+  {
+   "id": 1518675726,
+   "login": "wbm1113",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-04-22T14:41:20Z",
+   "updated_at": "2023-04-22T14:41:20Z",
+   "body": "I have this crudely working:\r\n\r\n![image](https://user-images.githubusercontent.com/46951987/233766437-8e7889ba-73ab-4dcb-b9ca-fde4b35888b2.png)\r\n\r\nWhat would be the best way to access the feature?  My best thought was to hijack resizing; if you're holding ALT and you click the resize handles, it'll crop instead.  Something about that approach smells bad, but I don't know what.\r\n\r\nrenderElement.drawElementOnCanvas also needs the original dimensions of the canvas before the crop started, as well as the cropped ratios (i.e. what percentage of the image you have cropped).  I'd assume we would have to keep that in the ExcalidrawImageElement and mutate it in the crop event handler (similar to the resize functionality).  Unless there's a better solution?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1518675726"
+  },
+  {
+   "id": 1519183014,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2023-04-23T22:29:12Z",
+   "updated_at": "2023-04-23T22:30:04Z",
+   "body": "> My best thought was to hijack resizing; if you're holding ALT and you click the resize handles, it'll crop instead.\r\n\r\nNo, we shouldn't change the behavior of Alt. Besides it's not intuitive nor discoverable. We'll just put a button in the properties sidebar when the image is selected. It should enter a crop editor, similar to Figma's image crop editor.\r\n\r\n> renderElement.drawElementOnCanvas also needs the original dimensions of the canvas before the crop started, as well as the cropped ratios (i.e. what percentage of the image you have cropped). I'd assume we would have to keep that in the ExcalidrawImageElement and mutate it in the crop event handler (similar to the resize functionality). Unless there's a better solution?\r\n\r\nYes, we should keep the original image data intact, and probably use a clip mask for rendering. We can't modify or duplicate the imageData because a single image can be shared by multiple elements on scene using different crops.\r\n\r\nFor the `excalidrawImageElement` (in the `elements` array) itself, we'll store a `crop: [xOffset, yOffset, width, height]` or something like that. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1519183014"
+  },
+  {
+   "id": 1520500668,
+   "login": "karlhorky",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-04-24T16:41:34Z",
+   "updated_at": "2023-04-24T16:57:13Z",
+   "body": "> @karlhorky in [comment 1514711934](https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1514711934): I have also noticed this phenomenon of quality loss of images (and also color shift)\r\n\r\nAh it appears the color shift issue (with dark mode) also has some explanation over here (although the author @anatoliibakhtin is actually reporting a different issue):\r\n\r\n- https://github.com/excalidraw/excalidraw/issues/5312\r\n\r\nIt is apparently caused by the color inversion:\r\n\r\n> @dwelle in [comment 1157697888](https://github.com/excalidraw/excalidraw/issues/5312#issuecomment-1157697888): we invert the colors using CSS, and then individually apply a counter filter on image elements\r\n\r\nAlso mentioned in #4616:\r\n\r\n> @dwelle in [comment 1250112100](https://github.com/excalidraw/excalidraw/issues/4616#issuecomment-1250112100): Not something we do by choice, but due to how our dark mode works right now.\r\n> \r\n> I assume you're using Safari? On other browsers that support canvas filters we selectively invert the images back (the double invert isn't 100% accurate, but for now it seems serviceable).\r\n\r\nSo I opened 2 issues:\r\n\r\n- https://github.com/excalidraw/excalidraw/issues/6516\r\n- https://github.com/excalidraw/excalidraw/issues/6515",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1520500668"
+  },
+  {
+   "id": 1521116814,
+   "login": "wbm1113",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-04-25T03:45:45Z",
+   "updated_at": "2023-04-25T03:46:06Z",
+   "body": "I opened PR https://github.com/excalidraw/excalidraw/pull/6517 for this.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1521116814"
+  },
+  {
+   "id": 1525616878,
+   "login": "wbm1113",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-04-27T12:32:23Z",
+   "updated_at": "2023-04-27T12:32:23Z",
+   "body": "Pardon my inexperience, but I think the PR is ready for review.  I expected to see a button I could click to indicate that, or at least finish the testing steps, but I have no such option:\r\n\r\n![image](https://user-images.githubusercontent.com/46951987/234862719-b6aabf77-9214-4590-abeb-0d022f8db6a4.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1525616878"
+  },
+  {
+   "id": 2035364109,
+   "login": "namdao2000",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-04-03T18:58:36Z",
+   "updated_at": "2024-04-03T18:58:36Z",
+   "body": "Would love this feature 🙏🏻",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2035364109"
+  },
+  {
+   "id": 2079171810,
+   "login": "dhruv-anand-aintech",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-04-26T11:05:15Z",
+   "updated_at": "2024-04-26T11:05:15Z",
+   "body": "+1 for this feature",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2079171810"
+  },
+  {
+   "id": 2107399715,
+   "login": "accoumar12",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-13T12:06:09Z",
+   "updated_at": "2024-05-13T12:06:09Z",
+   "body": "+1, would be really nice\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2107399715"
+  },
+  {
+   "id": 2119184169,
+   "login": "pickaxe828",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-19T10:29:30Z",
+   "updated_at": "2024-05-19T10:29:30Z",
+   "body": "+1 for this feature",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2119184169"
+  },
+  {
+   "id": 2172745805,
+   "login": "mbrg",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-17T09:02:58Z",
+   "updated_at": "2024-06-17T09:02:58Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2172745805"
+  },
+  {
+   "id": 2185485730,
+   "login": "dempstert",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-06-24T02:47:03Z",
+   "updated_at": "2024-06-24T02:47:03Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2185485730"
+  },
+  {
+   "id": 2208622033,
+   "login": "farizazmip",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-07-04T10:17:00Z",
+   "updated_at": "2024-07-04T10:17:00Z",
+   "body": "+1, it's a nice-to-have feature!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2208622033"
+  },
+  {
+   "id": 2214998170,
+   "login": "somritabanerjee",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-07-08T19:21:47Z",
+   "updated_at": "2024-07-08T19:21:47Z",
+   "body": "+1 for the cropping image feature!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2214998170"
+  },
+  {
+   "id": 2227389927,
+   "login": "fourteen-1",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-07-14T15:39:30Z",
+   "updated_at": "2024-07-14T15:39:30Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2227389927"
+  },
+  {
+   "id": 2242511909,
+   "login": "AMTQ",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-07-22T09:32:11Z",
+   "updated_at": "2024-07-22T09:32:11Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2242511909"
+  },
+  {
+   "id": 2266793393,
+   "login": "quinn-p-mchugh",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-03T15:19:44Z",
+   "updated_at": "2024-08-03T15:19:44Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2266793393"
+  },
+  {
+   "id": 2282440088,
+   "login": "vjanandr",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-11T04:17:55Z",
+   "updated_at": "2024-08-11T04:17:55Z",
+   "body": "+1 is this feature available ?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2282440088"
+  },
+  {
+   "id": 2283527209,
+   "login": "oubaydos",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-12T09:45:35Z",
+   "updated_at": "2024-08-12T09:45:35Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2283527209"
+  },
+  {
+   "id": 2303812762,
+   "login": "kevinlinxc",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-22T05:26:23Z",
+   "updated_at": "2024-08-22T05:26:23Z",
+   "body": "Cropping is the only thing stopping me from using excalidraw for everything",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2303812762"
+  },
+  {
+   "id": 2316903194,
+   "login": "withkynam",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-29T07:29:38Z",
+   "updated_at": "2024-08-29T07:29:38Z",
+   "body": "Please!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2316903194"
+  },
+  {
+   "id": 2321204041,
+   "login": "niraj-khatiwada",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-30T13:08:41Z",
+   "updated_at": "2024-08-30T13:08:41Z",
+   "body": "I switched from tldraw and I found out today that Excalidraw does not have image cropping. Back to tldraw I guess.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2321204041"
+  },
+  {
+   "id": 2322924069,
+   "login": "ctwhome",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-31T14:57:15Z",
+   "updated_at": "2024-08-31T14:57:15Z",
+   "body": "I didn't know tldraw had that feature. In my opinion, they handle it the way it should be.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2322924069"
+  },
+  {
+   "id": 2351556100,
+   "login": "MFredX",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-09-15T11:50:59Z",
+   "updated_at": "2024-09-15T11:50:59Z",
+   "body": "This would be a great feature to have, hope the team can make this happen.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2351556100"
+  },
+  {
+   "id": 2386507476,
+   "login": "jeanineharb",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-01T16:51:20Z",
+   "updated_at": "2024-10-01T16:51:20Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2386507476"
+  },
+  {
+   "id": 2387777661,
+   "login": "MichaMican",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-02T07:12:11Z",
+   "updated_at": "2024-10-02T07:12:11Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2387777661"
+  },
+  {
+   "id": 2428820386,
+   "login": "726f6f6b",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-22T09:51:37Z",
+   "updated_at": "2024-10-22T09:51:37Z",
+   "body": "+1",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2428820386"
+  },
+  {
+   "id": 2443149715,
+   "login": "MFredX",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-29T03:57:35Z",
+   "updated_at": "2024-10-29T03:57:35Z",
+   "body": "I see that this feature has been released. We should be good to close this issue.\nTo see right click on a selected image and select 'Crop Image' for the options\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2443149715"
+  },
+  {
+   "id": 2497323769,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-11-25T09:00:00Z",
+   "updated_at": "2024-11-25T09:00:00Z",
+   "body": "fixed via https://github.com/excalidraw/excalidraw/pull/8613",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2497323769"
+  },
+  {
+   "id": 2498049318,
+   "login": "karlhorky",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2024-11-25T13:39:00Z",
+   "updated_at": "2024-11-25T13:40:10Z",
+   "body": "@ryan-di @dwelle thanks for the image cropper in #8613 🎉",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2498049318"
+  }
+ ]
+}

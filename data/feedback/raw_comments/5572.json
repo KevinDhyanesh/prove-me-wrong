@@ -1,0 +1,26 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/5572/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 2007593878,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:11:03Z",
+   "updated_at": "2024-03-19T16:11:03Z",
+   "body": "@imshenshen  hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5572#issuecomment-2007593878"
+  },
+  {
+   "id": 2014181156,
+   "login": "imshenshen",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-22T02:06:04Z",
+   "updated_at": "2024-03-22T02:06:04Z",
+   "body": "> @imshenshen hi, you can try my fork version: https://excalidraw-zh.com/\r\n已经在私服做部署修改了",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/5572#issuecomment-2014181156"
+  }
+ ]
+}

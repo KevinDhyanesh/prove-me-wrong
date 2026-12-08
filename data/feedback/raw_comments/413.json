@@ -1,0 +1,116 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/413/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 575426302,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-17T01:39:17Z",
+   "updated_at": "2020-01-17T01:39:17Z",
+   "body": "Sure, go for it!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575426302"
+  },
+  {
+   "id": 575427090,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-17T01:43:11Z",
+   "updated_at": "2020-01-17T01:43:11Z",
+   "body": "Out of gas for today.. it's late here in Europe :) 🌃 ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575427090"
+  },
+  {
+   "id": 575432685,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-17T02:10:07Z",
+   "updated_at": "2020-01-17T02:10:07Z",
+   "body": "![image](https://user-images.githubusercontent.com/125676/72578618-3538d180-38df-11ea-8fc8-f539d5fa0644.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575432685"
+  },
+  {
+   "id": 575501141,
+   "login": "wuweiweiwu",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-17T07:00:43Z",
+   "updated_at": "2020-01-17T07:00:43Z",
+   "body": "I'd love to pick this up if its not claimed!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575501141"
+  },
+  {
+   "id": 575528242,
+   "login": "giovannigiordano",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-17T08:32:36Z",
+   "updated_at": "2020-01-17T08:32:36Z",
+   "body": "@wuweiweiwu go for it!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575528242"
+  },
+  {
+   "id": 576029830,
+   "login": "fernandoalava",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-19T18:05:04Z",
+   "updated_at": "2020-01-19T21:56:42Z",
+   "body": "Hey! It would be nice to change the way that font is selected, perhaps using a select component thinking in the future there could be more cools fonts to add. If you think that could be a good feature I would be glad to help with that.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576029830"
+  },
+  {
+   "id": 576030431,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-19T18:12:04Z",
+   "updated_at": "2020-01-19T21:56:35Z",
+   "body": "@fernandoalava do you have concrete examples of which fonts you’d like to see supported and why?\r\n\r\nThe goal with excalidraw is to keep things with few options as possible to avoid the paradox of choice ( https://en.m.wikipedia.org/wiki/The_Paradox_of_Choice ). I want people to just draw rather than spending mental energy thinking what is the exact font they want to use",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+  },
+  {
+   "id": 576031013,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-19T18:18:08Z",
+   "updated_at": "2020-01-19T21:56:29Z",
+   "body": "What would be useful is to change the labels to why we are using those fonts rather than the font names.\r\n\r\n- Hand-drawn\r\n- Normal\r\n- Code\r\n\r\nOr something along those lines",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031013"
+  },
+  {
+   "id": 576031398,
+   "login": "fernandoalava",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-01-19T18:22:09Z",
+   "updated_at": "2020-01-19T21:56:21Z",
+   "body": "Hi @vjeux, No I don't have any useful example or real use cases to add more fonts. I saw this open issue and I thought that maybe could be good but yeah I understand your goal on this app. \r\nYes make more sense change that 👍",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031398"
+  },
+  {
+   "id": 576051022,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-19T21:47:37Z",
+   "updated_at": "2020-01-19T21:56:16Z",
+   "body": "Yes I also agree to keep it to 3 different fonts and changing the names.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051022"
+  },
+  {
+   "id": 576051710,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-01-19T21:56:10Z",
+   "updated_at": "2020-01-19T21:56:10Z",
+   "body": "I created a separate issue for that, to keep this PR strictly to changing the font: https://github.com/excalidraw/excalidraw/pull/462",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051710"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "_note": "Day 1 candidate check. Decision date = main PR opened. Launch date = main PR merged (excalidraw.com deploys from master; to be verified on Day 2). Queries run against GitHub search/issues with is:issue, so pull requests are excluded. GitHub search matches title, body and comments.",
+  "features": {
+    "elbow_arrows": {
+      "main_pr": 8299,
+      "pr_title": "feat: Orthogonal (elbow) arrows for diagramming",
+      "decision_date": "2024-07-30",
+      "launch_date": "2024-08-01",
+      "query": "elbow OR orthogonal OR \"right angle\" OR \"90 degree\" OR connector OR connectors"
+    },
+    "frames": {
+      "main_pr": 6123,
+      "pr_title": "feat: introduce frames",
+      "decision_date": "2023-01-16",
+      "launch_date": "2023-06-14",
+      "query": "frame OR frames OR artboard OR artboards"
+    },
+    "image_cropping": {
+      "main_pr": 8613,
+      "pr_title": "feat: image cropping",
+      "decision_date": "2024-10-08",
+      "launch_date": "2024-10-21",
+      "query": "crop OR cropping OR cropped"
+    },
+    "text_wrapping": {
+      "main_pr": 7999,
+      "pr_title": "feat: text wrapping",
+      "decision_date": "2024-05-09",
+      "launch_date": "2024-05-15",
+      "query": "\"text wrap\" OR \"text wrapping\" OR \"word wrap\" OR \"wrap text\" OR \"fixed width\""
+    },
+    "lasso_selection": {
+      "main_pr": 9169,
+      "pr_title": "feat: lasso selection",
+      "decision_date": "2025-02-21",
+      "launch_date": "2025-04-07",
+      "query": "lasso OR \"freeform selection\" OR \"free-form selection\" OR \"freehand selection\""
+    },
+    "font_picker": {
+      "main_pr": 8012,
+      "pr_title": "feat: introduce font picker",
+      "decision_date": "2024-05-12",
+      "launch_date": "2024-07-25",
+      "alternative": true,
+      "query": "\"font picker\" OR \"custom font\" OR \"custom fonts\" OR \"more fonts\" OR \"font family\" OR \"change font\""
+    },
+    "eraser": {
+      "main_pr": 4887,
+      "pr_title": "feat: Add Eraser",
+      "decision_date": "2022-03-07",
+      "launch_date": "2022-03-11",
+      "alternative": true,
+      "query": "eraser OR erase OR erasing"
+    },
+    "canvas_search": {
+      "main_pr": 8438,
+      "pr_title": "feat: canvas search",
+      "decision_date": "2024-08-28",
+      "launch_date": "2024-09-09",
+      "alternative": true,
+      "query": "\"find on canvas\" OR \"search text\" OR \"search for text\" OR \"ctrl+f\" OR \"find text\" OR \"search canvas\""
+    },
+    "mermaid_import": {
+      "main_pr": 6920,
+      "pr_title": "feat: Support mermaid flowchart and sequence diagrams to excalidraw diagrams",
+      "decision_date": "2023-08-21",
+      "launch_date": "2023-11-03",
+      "alternative": true,
+      "query": "mermaid"
+    }
+  }
+}

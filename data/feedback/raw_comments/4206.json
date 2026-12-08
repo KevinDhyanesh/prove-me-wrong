@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/4206/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1046202285,
+   "login": "aisbergde",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-02-20T09:59:27Z",
+   "updated_at": "2022-02-20T09:59:27Z",
+   "body": "I have no dyslexia, but the one and only font is very hard to read for me. For me it is even hard to read my own hand writing and it is always much harder to read hand writing of other people. And I really don't like any kinda hand written like fonts, because it is so terrible complicated to extract just the content.\r\n\r\nA few weeks ago the first time I was presented some collaboration process using excalidraw, and the first question which came in my mind was: \"Why do they use this terrible hard to read hand written font for a complicated technical documentation, where colum names should be monospace and other text should just be readable?\" Later I asked and I was told, there is no other font.\r\n\r\nIt's hard enough when you have to work together in a foreign language (English). Then you want to at least visually understand what it's all about. So I feel when reading such quasi handwritten diagrams like I feel when I have to talk on the phone with other people in English, whose native language is not that either. I have to concentrate extremely hard and still don't understand everything that I can easily understand in a written communication with legible fonts.\r\n\r\nWould it be possible to add more flexibility for the font? ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-1046202285"
+  },
+  {
+   "id": 1046214990,
+   "login": "aisbergde",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-02-20T11:18:39Z",
+   "updated_at": "2022-02-20T13:14:54Z",
+   "body": "I just have seen, it is possible to change the font to a normal font. So this was just a wrong information, that they told my, there is only handwriting font.\r\n\r\nIt looks like they didn't explore this.\r\n\r\nThen I have a question: is it possible to change the font from handwriting to normal for all text objects in the drawing at once?\r\n\r\n[updated] I found the context menu, when long pressing (I use the Android app), there is \"select all\", and a \"raster\".\r\nI have to say: I am very impressed about excalidraw. It looks like it is much easier to use than some other tools. And I should use it in meetings.\r\nThank you for this great software!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-1046214990"
+  },
+  {
+   "id": 2417863272,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T20:17:37Z",
+   "updated_at": "2024-10-16T21:04:44Z",
+   "body": "While probably not fully resolving your main issue, we've recently released a more readable version of the Virgil, called Excalifont - feel free to check it out https://x.com/excalidraw/status/1846205807068627155.\n\nThere are now also more fonts to choose from if one does not prefer the handwritten style https://x.com/excalidraw/status/1816545041973936587.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-2417863272"
+  }
+ ]
+}

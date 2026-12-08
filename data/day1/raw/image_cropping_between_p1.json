@@ -1,0 +1,10 @@
+{
+ "query": "repo:excalidraw/excalidraw is:issue created:2024-10-08..2024-10-21 crop OR cropping OR cropped",
+ "page": 1,
+ "response": {
+  "total_count": 0,
+  "incomplete_results": false,
+  "items": [],
+  "search_type": "lexical"
+ }
+}

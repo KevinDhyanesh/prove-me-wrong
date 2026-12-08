@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/1114/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 607739966,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-02T09:46:54Z",
+   "updated_at": "2020-04-02T09:46:54Z",
+   "body": "We are not planning to change or add a new font, but in the past we improved our support for other languages... https://github.com/excalidraw/excalidraw/pull/720 not sure how easy it is to add Korean support there :)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607739966"
+  },
+  {
+   "id": 607741043,
+   "login": "hmmhmmhm",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-04-02T09:49:07Z",
+   "updated_at": "2020-04-02T09:49:07Z",
+   "body": "OK, Thank you for letting me know.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607741043"
+  },
+  {
+   "id": 607801374,
+   "login": "j-f1",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-02T11:58:21Z",
+   "updated_at": "2020-04-02T11:58:21Z",
+   "body": "We could always add a fallback font in our font stack for the Korean characters.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607801374"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/4078/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1770170957,
+   "login": "srihari-sridharan-tw",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-10-19T06:50:57Z",
+   "updated_at": "2023-10-19T06:50:57Z",
+   "body": "Shall we add the ability to use system fonts?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4078#issuecomment-1770170957"
+  },
+  {
+   "id": 2007596249,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:12:15Z",
+   "updated_at": "2024-03-19T16:12:15Z",
+   "body": "@Shwetago hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4078#issuecomment-2007596249"
+  },
+  {
+   "id": 2417826661,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:57:49Z",
+   "updated_at": "2024-10-16T19:57:49Z",
+   "body": "We've recently introduced more fonts with https://github.com/excalidraw/excalidraw/pull/8012! Even more will be coming in the future.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/4078#issuecomment-2417826661"
+  }
+ ]
+}

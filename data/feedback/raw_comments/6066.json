@@ -1,0 +1,116 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6066/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1371808396,
+   "login": "gberlian",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-01-05T05:46:11Z",
+   "updated_at": "2023-01-05T05:46:11Z",
+   "body": "I have implemented temporary solution for myself by syncing all the elements from all my documents into local database, then using LyraSearch to find relevant elements and then loading chosen document at needed position from database into active canvas.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1371808396"
+  },
+  {
+   "id": 1372002084,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-01-05T09:54:42Z",
+   "updated_at": "2023-01-11T13:39:56Z",
+   "body": "@7flash Sounds interesting, but I'm afraid that your current workaround is too complicated for the use case of a normal Excalidraw user.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1372002084"
+  },
+  {
+   "id": 1500486048,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-04-07T17:24:58Z",
+   "updated_at": "2023-04-07T17:24:58Z",
+   "body": "@zsviczian from https://github.com/zsviczian/obsidian-excalidraw-plugin did an awesome work implementing basic search functionality by means of custom tools. Huge thanks for that!\r\n\r\nI wonder if this feature could be transferred to Excalidraw as well, since on large whiteboards you might easily forget where you've mentioned certain things and a search function would come very handy in such situations.\r\n\r\nThe current search implementation in the Obsidian plugin shows all results at once, which can be overwhelming on bigger whiteboards, because all the results are so zoomed out to fit on the whole screen, so you can't really see the search results in detail. This could be solved by having a button and/or keyboard shortcut to jump to the next search result, like \"ctrl+g\" (which is commonly used in other apps for that), which will show only one search result zoomed in (like \"shift+2\" does now when an object is selected). Another press of \"ctrl+g\" should jump to the next search result and so on, while \"shift+ctrl+g\" would jump to the previous search result.\r\n\r\nIdeally, a pop-up should show the count of all search results, and when jumping from one result to another this count should change, like from 1/8 to 2/8 and so on.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1500486048"
+  },
+  {
+   "id": 1500792780,
+   "login": "gberlian",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-04-08T05:03:44Z",
+   "updated_at": "2023-04-08T05:03:44Z",
+   "body": "Indeed, when switching in between search results, it should zoom into each one. Also particular result might be a very long text, and in this case it's important highlight the exact match line and column.\r\n\r\nIn my implementation, it's actually adding two temporary text elements \">\" and \"<\" at the position of match. What do you think could be better highlighing solution?\r\n\r\nAlso, in my case, search is triggered by selecting any text element and pressing search hotkey, that triggers search across elements content of selected element as a search phrase. Do you think it's viable alternative to normally entering search phrase to input field?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1500792780"
+  },
+  {
+   "id": 1500838183,
+   "login": "sojusnik",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-04-08T09:26:03Z",
+   "updated_at": "2023-04-08T09:26:03Z",
+   "body": "> In my implementation, it's actually adding two temporary text elements \">\" and \"<\" at the position of match. What do you think could be better highlighing solution?\r\n\r\nMaybe just a simple yellow overlay would be enough, something like:\r\n![grafik](https://user-images.githubusercontent.com/1245718/230713910-a45103eb-7efd-4aae-9baa-48be9f0c7c16.png)\r\n\r\n> Also, in my case, search is triggered by selecting any text element and pressing search hotkey, that triggers search across elements content of selected element as a search phrase. Do you think it's viable alternative to normally entering search phrase to input field?\r\n\r\nI think both are valid and useful ways to search, i.e. either press a hotkey and then type your search query or select one or several words in a text element and then press the hotkey to initiate the search (if I understood you correctly).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1500838183"
+  },
+  {
+   "id": 1500851577,
+   "login": "gberlian",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-04-08T10:02:47Z",
+   "updated_at": "2023-04-08T10:02:47Z",
+   "body": "Yeah that makes. In my implementation though there is no search text field at all. Just type a search query as a new text element, select it and press hotkey.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1500851577"
+  },
+  {
+   "id": 1500852046,
+   "login": "gberlian",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2023-04-08T10:05:02Z",
+   "updated_at": "2023-04-08T10:05:02Z",
+   "body": "> \r\n\r\nWhich makes sense in the context of another feature I was building,  - Command Palletes, inspired by AoE4 hotkeys. I found it convenient to apply different commands such as search or OpenAI query directly to selected elements with hotkeys.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1500852046"
+  },
+  {
+   "id": 1906062454,
+   "login": "gberlian",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2024-01-23T13:30:41Z",
+   "updated_at": "2024-01-23T13:30:41Z",
+   "body": "Currently, I am doing vector search over OCR texts of all images on the canvas, saved in sqlite-vss",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1906062454"
+  },
+  {
+   "id": 2417755918,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:24:27Z",
+   "updated_at": "2024-10-16T19:24:27Z",
+   "body": "We've recently released the full-text search, championed by @ryan-di!\n\nhttps://twitter.com/excalidraw/status/1834254530025779450",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-2417755918"
+  },
+  {
+   "id": 2571616418,
+   "login": "sethyuan",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-01-05T12:52:23Z",
+   "updated_at": "2025-01-05T12:52:23Z",
+   "body": "> We've recently released the full-text search, championed by [@ryan-di](https://github.com/ryan-di)!\n> \n> https://twitter.com/excalidraw/status/1834254530025779450\n\nHi @Mrazator , may I ask when will this search feature be available on the npm package?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-2571616418"
+  },
+  {
+   "id": 2571616939,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-01-05T12:54:00Z",
+   "updated_at": "2025-01-05T12:54:00Z",
+   "body": "@sethyuan currently available in the `@next` tag. Will be available in `@latest` sometime during January.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-2571616939"
+  }
+ ]
+}

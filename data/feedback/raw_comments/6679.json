@@ -1,0 +1,146 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/6679/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 1712579722,
+   "login": "DanielJGeiger",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2023-09-09T19:03:54Z",
+   "updated_at": "2023-09-09T19:03:54Z",
+   "body": "@ad1992 I think #6966 could work well here, easily covering the above languages and more.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1712579722"
+  },
+  {
+   "id": 1828889188,
+   "login": "hezhongfeng",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-11-28T00:55:04Z",
+   "updated_at": "2023-11-28T00:55:04Z",
+   "body": "Looking forward to the support of handwritten Chinese fonts",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1828889188"
+  },
+  {
+   "id": 1837243587,
+   "login": "DanielJGeiger",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2023-12-02T20:13:19Z",
+   "updated_at": "2023-12-02T20:13:19Z",
+   "body": "> Looking forward to the support of handwritten Chinese fonts\r\n\r\n@hezhongfeng I suggest opening a PR for this using the approach of #6966.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1837243587"
+  },
+  {
+   "id": 1837754740,
+   "login": "hezhongfeng",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-12-04T02:48:37Z",
+   "updated_at": "2023-12-04T02:48:37Z",
+   "body": "@DanielJGeiger thanks, I will do it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1837754740"
+  },
+  {
+   "id": 2007588582,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:08:31Z",
+   "updated_at": "2024-03-19T16:09:13Z",
+   "body": "@ad1992  hey, you can try my fork version. [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2007588582"
+  },
+  {
+   "id": 2099846159,
+   "login": "lwdsw",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-05-08T06:37:39Z",
+   "updated_at": "2024-05-08T06:37:39Z",
+   "body": "nice job",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2099846159"
+  },
+  {
+   "id": 2412423146,
+   "login": "mangteboy",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-14T22:13:19Z",
+   "updated_at": "2024-10-14T22:13:19Z",
+   "body": "I hope for the support of Korean handwritten fonts.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2412423146"
+  },
+  {
+   "id": 2416125776,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T08:45:47Z",
+   "updated_at": "2024-10-16T08:45:47Z",
+   "body": "@mangteboy Actually we will be releasing support for the whole CJK (https://github.com/excalidraw/excalidraw/pull/8530) soonish!\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2416125776"
+  },
+  {
+   "id": 2449276627,
+   "login": "jwson-automation",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-10-31T08:09:30Z",
+   "updated_at": "2024-10-31T08:09:30Z",
+   "body": "@Mrazator thank you for support korean font.. I love Excalidraw.. really happy",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2449276627"
+  },
+  {
+   "id": 2530596352,
+   "login": "dustookk",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-12-10T06:56:20Z",
+   "updated_at": "2024-12-10T06:56:20Z",
+   "body": "Hi there! I was wondering if there are any updates on this feature request from last year?  ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2530596352"
+  },
+  {
+   "id": 2531268058,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-12-10T11:11:11Z",
+   "updated_at": "2024-12-10T11:11:11Z",
+   "body": "@dustookk as mentioned in the previous comments, support for handwritten CJK was added recently, are you asking about something specific?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2531268058"
+  },
+  {
+   "id": 2531311092,
+   "login": "dustookk",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-12-10T11:31:29Z",
+   "updated_at": "2024-12-10T11:31:29Z",
+   "body": "@Mrazator Sorry, I didn't notice the previous reply, thank you for the reminder",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2531311092"
+  },
+  {
+   "id": 2803553501,
+   "login": "sambensim",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2025-04-15T02:07:38Z",
+   "updated_at": "2025-04-15T02:07:38Z",
+   "body": "It would also be nice for more unicode character support as handwritten characters!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2803553501"
+  },
+  {
+   "id": 2833665059,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2025-04-27T22:15:50Z",
+   "updated_at": "2025-04-27T22:15:50Z",
+   "body": "@sambensim what kind of characters are you missing? For Excalifont we are gathering some missing characters in https://github.com/excalidraw/excalidraw/issues/8838, at one point we will hopefully release new Excalifont version with the most requested missing characters.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2833665059"
+  }
+ ]
+}

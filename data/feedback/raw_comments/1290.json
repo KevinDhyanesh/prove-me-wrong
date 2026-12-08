@@ -1,0 +1,126 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/1290/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 610257551,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-07T08:40:23Z",
+   "updated_at": "2020-04-07T08:40:23Z",
+   "body": "Hello. Can you elaborate?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610257551"
+  },
+  {
+   "id": 610262268,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-07T08:50:25Z",
+   "updated_at": "2020-04-07T08:50:25Z",
+   "body": "Our hand writing font to support Chinese",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610262268"
+  },
+  {
+   "id": 610262999,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-07T08:51:59Z",
+   "updated_at": "2020-04-07T08:51:59Z",
+   "body": "Right, but that's not very tractable:\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/78649453-c2c40600-78bd-11ea-940a-8c0d8d460254.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610262999"
+  },
+  {
+   "id": 610267213,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-07T09:00:42Z",
+   "updated_at": "2020-04-07T09:01:17Z",
+   "body": "That said, I bet there are some existing Chinese fonts that look handwritten we could use. Though we'd have to detect Chinese is being written and swap fonts for given element.\r\n\r\nThe font would have to be lazyloaded (how big are these fonts?).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610267213"
+  },
+  {
+   "id": 610268914,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-04-07T09:04:17Z",
+   "updated_at": "2020-04-07T09:04:17Z",
+   "body": "As someone already mentioned, we could have a fall back font.. Maybe it's also a time to reconsider saving the type and the actual font name into the schema. Should be backwards compatible, but it will be easier to manage those things.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610268914"
+  },
+  {
+   "id": 774239213,
+   "login": "vjeux",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-05T19:24:59Z",
+   "updated_at": "2021-02-26T10:09:28Z",
+   "body": "We're looking for another handwritten font. If you could add suggestions for the fonts listed in this issue that'd be useful. Thanks! #2945",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-774239213"
+  },
+  {
+   "id": 829785678,
+   "login": "dreamkidd",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-04-30T03:49:32Z",
+   "updated_at": "2021-04-30T03:52:45Z",
+   "body": "\r\n![image](https://user-images.githubusercontent.com/11213228/116646242-2bd75980-a9aa-11eb-81c8-a84c04ca6615.png)\r\n\r\nI think this feature could change to user config ，just like libaries ，user could upload font what they want and use it \r\n\r\nthis way could slove not only cjk but also other Non-Roman font",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829785678"
+  },
+  {
+   "id": 829788097,
+   "login": "dai-shi",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-04-30T03:59:49Z",
+   "updated_at": "2021-04-30T03:59:49Z",
+   "body": "> I think this feature could change to user config\r\n\r\nRecently, I lean to this idea for personal use (meaning, non collaboration).\r\nThis would fix the font licensing issue (the font I want to use doesn't allow embedding in the app) and CJK code point overlapping issue.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829788097"
+  },
+  {
+   "id": 829805920,
+   "login": "dreamkidd",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-04-30T04:47:02Z",
+   "updated_at": "2021-04-30T04:47:02Z",
+   "body": "> > I think this feature could change to user config\r\n> \r\n> Recently, I lean to this idea for personal use (meaning, non collaboration).\r\n> This would fix the font licensing issue (the font I want to use doesn't allow embedding in the app) and CJK code point overlapping issue.\r\n\r\ni am using excalidraw in other embed app ，if the `@excalidraw/excalidraw` could add some api to change font , it will be great full ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829805920"
+  },
+  {
+   "id": 910114655,
+   "login": "Borber",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-09-01T09:39:53Z",
+   "updated_at": "2021-09-01T09:39:53Z",
+   "body": "Really need this feature",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-910114655"
+  },
+  {
+   "id": 2007597923,
+   "login": "hulkbig",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-03-19T16:13:03Z",
+   "updated_at": "2024-03-19T16:13:03Z",
+   "body": "@ParadiseWitch hi, you can try my fork version: [https://excalidraw-zh.com/](https://excalidraw-zh.com/)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-2007597923"
+  },
+  {
+   "id": 2417809740,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T19:50:32Z",
+   "updated_at": "2024-10-16T19:50:32Z",
+   "body": "We will be releasing support for the whole CJK soonish! (https://github.com/excalidraw/excalidraw/pull/8530)\n\nFeel free to give us early feedback, preview is available here:\nhttps://excalidraw-git-mrazator-first-class-support-chinese-excalidraw.vercel.app/\n\nClosing as duplicate of https://github.com/excalidraw/excalidraw/issues/8408",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-2417809740"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/2310/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 718174838,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-10-28T19:59:28Z",
+   "updated_at": "2020-10-28T19:59:28Z",
+   "body": "As a hidden feature on Cmd+F (or Ctrl+F) like GitHub does it.. but nothing visual to invoke it.\r\n\r\nI like the idea.. not sure how useful it is though",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+  },
+  {
+   "id": 718380234,
+   "login": "ghost",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-10-29T06:02:02Z",
+   "updated_at": "2020-10-29T06:02:02Z",
+   "body": "It's especially useful on my phone (therefore I would like a search icon) because I can then center the map/diagram I'm working on correctly to the right place. Another use case is that I can check if I have certain things in my map/diagram although I've a workaround for that (by doing a text search in the source file).\r\n\r\nNote: I use excalidraw for maps and diagrams which can be big and contains lot's of text labels.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+  },
+  {
+   "id": 718990010,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-10-29T20:04:30Z",
+   "updated_at": "2020-10-29T20:05:17Z",
+   "body": "While exposing this under `Cmd/Ctrl+F` is plausible, I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already (even if we had space for, we must be vigilant with introducing more UI controls).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718990010"
+  },
+  {
+   "id": 719914072,
+   "login": "AaronRobinson",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2020-10-31T10:21:43Z",
+   "updated_at": "2020-10-31T10:21:43Z",
+   "body": "+1\r\n\r\nI'm mapping lots of named entities - it isn't possible to see if I've added something already.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-719914072"
+  },
+  {
+   "id": 722538236,
+   "login": "nschnierer",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2020-11-05T17:53:03Z",
+   "updated_at": "2020-11-05T17:53:03Z",
+   "body": "The basic concept is not that complicated to implement.\r\nHowever the hardest point I see, is to highlight the searched text. Maybe it's enough to just center the text element and to give some border color to it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-722538236"
+  },
+  {
+   "id": 723490210,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2020-11-07T20:17:56Z",
+   "updated_at": "2020-11-07T20:17:56Z",
+   "body": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-723490210"
+  },
+  {
+   "id": 1121732144,
+   "login": "russellaugust",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-05-10T00:44:23Z",
+   "updated_at": "2022-05-10T00:44:23Z",
+   "body": "This is particularly useful for people working in a collaborative environment. I don't always know what's been added and it's much easier to do a fast search than to scroll around.  Our white boards get _massive_.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+  },
+  {
+   "id": 1230958626,
+   "login": "gastonlrossy",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2022-08-29T23:06:53Z",
+   "updated_at": "2022-08-29T23:06:53Z",
+   "body": "It would be very usefull, I always lose my diagrams in excalidraw and it's extremely difficult to find them...",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1230958626"
+  },
+  {
+   "id": 1849004855,
+   "login": "srgsanky",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-12-10T16:03:37Z",
+   "updated_at": "2023-12-10T16:03:37Z",
+   "body": "Search on excalidraw is needed especially for large text based illustrations of systems.\r\n\r\nAs a workaround, I have been exporting the image as SVG and using browser's search feature to search on SVG.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1849004855"
+  },
+  {
+   "id": 2306974364,
+   "login": "CuberL",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2024-08-23T12:18:06Z",
+   "updated_at": "2024-08-23T12:18:06Z",
+   "body": "https://gist.github.com/CuberL/1dce8600f0f7e59c8b7f5b8690a0997f\r\n\r\nAny who need search feature can use this Tampermonkey script.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-2306974364"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/3635/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 850859750,
+   "login": "ad1992",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-05-29T16:23:28Z",
+   "updated_at": "2021-05-29T16:23:28Z",
+   "body": "Yeah, this can be helpful when designing mockups/wireframes. Let's see what the team thinks about it.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3635#issuecomment-850859750"
+  },
+  {
+   "id": 923204310,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-09-20T19:12:09Z",
+   "updated_at": "2021-09-20T19:12:09Z",
+   "body": "adding more search keywords: placeholder text lorem ipsum squiggly lines",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3635#issuecomment-923204310"
+  },
+  {
+   "id": 2417884592,
+   "login": "Mrazator",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2024-10-16T20:27:04Z",
+   "updated_at": "2024-10-16T20:27:04Z",
+   "body": "Awesome idea, we shall def. revisit in the future!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/3635#issuecomment-2417884592"
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "source": "GET /repos/excalidraw/excalidraw/issues/2945/comments?per_page=100 (fetched via browser, fields trimmed: id, user login/type, author_association, created_at, updated_at, body, html_url)",
+ "fetched_at": "2026-12-08",
+ "comments": [
+  {
+   "id": 774244843,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-05T19:36:08Z",
+   "updated_at": "2021-02-05T19:51:28Z",
+   "body": "Let's kick it off with a few.\r\n\r\nAll should be free including commercial use. Would need to double check some of them if redistribution is allowed.\r\n\r\nAlso note that while some look good on export, in editor they tend to be pretty blurry (if this affects your browser/os/resolution).\r\n\r\n# [BLOKLETTERS](https://www.fontsquirrel.com/fonts/Blokletters-Potlood)\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/107081483-0d225600-67f3-11eb-8f4f-7bf47a5e15e2.png)\r\n\r\n# [GelPen](https://www.dafont.com/gelpen.font)\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/107081261-b6b51780-67f2-11eb-9704-c8385566be51.png)\r\n\r\n# [Swagger](http://fontpro.com/swagger-font-14653)\r\n\r\n(`Swagger.ttf`, medium)\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/107081560-2d521500-67f3-11eb-8ceb-6489ff4e9359.png)\r\n\r\n# [Just Another Hand Font](https://www.fontspace.com/just-another-hand-font-f12568)\r\n\r\n(doesn't look good in small font sizes)\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/107081633-4955b680-67f3-11eb-81a2-c09569a39b9f.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774244843"
+  },
+  {
+   "id": 774247969,
+   "login": "wietsevenema",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-05T19:42:57Z",
+   "updated_at": "2021-02-05T19:42:57Z",
+   "body": "I recognize the readability issues with FG Virgil (still love it for its quirkiness, don't make it go away!) \r\nMy vote goes to BLOKLETTERS. Like I learned it in school, very clear. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774247969"
+  },
+  {
+   "id": 774254104,
+   "login": "aqandrew",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-05T19:55:29Z",
+   "updated_at": "2021-02-05T19:55:29Z",
+   "body": "Architects Daughter might be good! It has a similar character to FG Virgil while being a little easier to read.\r\n\r\n![excalidraw-font-architects-daughter](https://user-images.githubusercontent.com/9038965/107082125-952f3e00-67a8-11eb-8ea8-91cfaaeb73b8.png)\r\n\r\nNo support for Greek/Cyrillic though 😕\r\n\r\nhttps://www.fontsquirrel.com/fonts/architects-daughter\r\nhttps://fonts.google.com/specimen/Architects+Daughter",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774254104"
+  },
+  {
+   "id": 774257881,
+   "login": "mrchief",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-05T20:02:23Z",
+   "updated_at": "2021-02-05T20:02:23Z",
+   "body": "My vote for BLOKLETTERS since it looks good in small sizes. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774257881"
+  },
+  {
+   "id": 774282984,
+   "login": "YouriTjang",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-05T20:53:43Z",
+   "updated_at": "2021-02-14T11:04:02Z",
+   "body": "edit: *removed xkcd-script because it doesn't match the requirements, and to keep the thread clean*\r\n\r\nAnd for the sake of comparison I'll add FG_Virgil here:\r\n![image](https://user-images.githubusercontent.com/1197663/107087760-37c4dc80-67fc-11eb-8343-958fe611744f.png)\r\n\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774282984"
+  },
+  {
+   "id": 774285433,
+   "login": "xixixao",
+   "utype": "User",
+   "author_association": "COLLABORATOR",
+   "created_at": "2021-02-05T20:59:10Z",
+   "updated_at": "2021-02-05T20:59:10Z",
+   "body": "# Recursive\r\n\r\nhttps://www.recursive.design/ https://github.com/arrowtype/recursive\r\n\r\nLicense and character set support look good. Quite regular looking though\r\n\r\n<img width=\"1239\" alt=\"Screen Shot 2020-07-23 at 21 09 36\" src=\"https://user-images.githubusercontent.com/1473433/88359873-20734580-cd29-11ea-84e1-73a3e1bc4054.png\">\r\n<img width=\"1015\" alt=\"Screen Shot 2020-07-23 at 21 10 23\" src=\"https://user-images.githubusercontent.com/1473433/88359878-236e3600-cd29-11ea-9398-8ea1da4953bf.png\">\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774285433"
+  },
+  {
+   "id": 774288893,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-05T21:06:58Z",
+   "updated_at": "2021-02-14T11:04:11Z",
+   "body": "@YouriTjang the XKCD has pretty strict license (doesn't allow commercial use and doesn't look like it can be purchased for that purpose), so it's likely out. I amended the description to list this requirement.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774288893"
+  },
+  {
+   "id": 774306582,
+   "login": "iamdyani",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-05T21:48:38Z",
+   "updated_at": "2021-02-05T21:49:13Z",
+   "body": "I found a few. All free and allow commercial use from what I can tell!\r\n\r\n### **[Fewriter](https://localfonts.eu/freefonts/handwritten-cyrillic-free-fonts/fewriter/)**\r\nReally like this one but could be seen as a little messy due to the moving baseline if the current font is already seen as too hard to read.\r\n![fewriter](https://user-images.githubusercontent.com/78622145/107091968-dd0d8f80-67bf-11eb-9ab9-7cfe1f573c73.jpg)\r\n\r\n### **[Xarrovv](https://localfonts.eu/shop/latin-script/xarrovv/)**\r\nEasier to read. Tidy yet handwritten! Lowercase Z is not what I am used to but not sure if it's uncommon to all or just me? Or is it no big deal and so could be a good choice?\r\n![xarrovv](https://user-images.githubusercontent.com/78622145/107091969-dda62600-67bf-11eb-9900-0899715da0c1.jpg)\r\n\r\n### **[Comic Relief](https://localfonts.eu/freefonts/traditional-cyrillic-free-fonts/comic-relief/)**\r\nVERY easy to read. Too simple? Really nice though!\r\n![comic relief](https://user-images.githubusercontent.com/78622145/107091966-dc74f900-67bf-11eb-826f-a4bd37f478ab.jpg)\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774306582"
+  },
+  {
+   "id": 774309167,
+   "login": "rkz",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-05T21:54:50Z",
+   "updated_at": "2021-02-05T21:54:50Z",
+   "body": "I'm personally in favor of a font that is narrower than FG_Virgil, and has no slant.\r\n\r\n=> Among the above: Blokletters, Swagger, XKCD-Script\r\n\r\nAlso, from a new user perspective, I don't see the point for proposing two handwritten fonts. FG_Virgil could be smoothly transitioned out (e.g. only show it when opening a drawing that already uses it).",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774309167"
+  },
+  {
+   "id": 774413900,
+   "login": "daoleno",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-06T06:55:16Z",
+   "updated_at": "2021-02-06T06:55:55Z",
+   "body": "Chinese hand-drawn fonts under the [Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL), but not compatible with Japanese and Korean fonts.\r\nPR: https://github.com/excalidraw/excalidraw/pull/2429\r\n## [Zhi Mang Xing](https://fonts.google.com/specimen/Zhi+Mang+Xing?preview.text=%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E6%A2%A6%E6%83%B3&preview.text_type=custom&subset=chinese-simplified#license)\r\n<img width=\"1212\" alt=\"截屏2021-02-06 下午2 52 05\" src=\"https://user-images.githubusercontent.com/7393152/107111418-f7606f80-688a-11eb-8496-417673154ffa.png\">\r\n<img width=\"809\" alt=\"截屏2021-02-06 下午2 51 47\" src=\"https://user-images.githubusercontent.com/7393152/107111419-f9c2c980-688a-11eb-8d91-d5f6b65bec31.png\">\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774413900"
+  },
+  {
+   "id": 774597180,
+   "login": "t6adev",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-07T04:56:34Z",
+   "updated_at": "2021-02-07T04:56:34Z",
+   "body": "### [RocknRoll One-Regular](https://github.com/fontworks-fonts/RocknRoll) \r\nFor Japanese, I recommend it. #1615\r\n[The font's license](https://github.com/fontworks-fonts/RocknRoll#licence) is SIL Open Font License. It also only cover Latin and Japanese. [cf.](https://github.com/fontworks-fonts/RocknRoll/blob/master/documentation/RocknRollOne.pdf)\r\n![image](https://user-images.githubusercontent.com/6883692/107136900-b62f9480-694a-11eb-9638-2626992673f8.png)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774597180"
+  },
+  {
+   "id": 774650813,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-07T10:35:34Z",
+   "updated_at": "2021-02-07T10:35:34Z",
+   "body": "We need to have fall back fonts for other languages anyway.. regardless of the font we choose. Lazy loading or something.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774650813"
+  },
+  {
+   "id": 774680218,
+   "login": "eddyg",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-07T14:08:26Z",
+   "updated_at": "2021-02-07T14:08:26Z",
+   "body": "I wanted to point out the excellent [Calligraphr](https://www.calligraphr.com/en/) tool. It lets you generate your own fonts, and the fonts you create can be distributed/licensed however you want. But the coolest thing is that it supports _character randomization_:\r\n\r\n> Character randomization is quintessential to simulate true handwriting. It works by reproducing different variations of the same character that are naturally found in handwritten text. This means that you can specify different variants for each character and they will be used randomly during writing to give your font a more natural look.\r\n\r\nTo me, this is indeed the “quintessential” feature that Excalidraw needs.\r\n\r\nIt may be worth finding a style you like for inspiration, and then finding somebody with appropriate design skills to create a custom font with a bunch of random variants.\r\n\r\nBarring a custom font, I think you should be looking for a handwriting font that _has_ randomized characters so it looks more “whiteboard” and less “typed”. Perhaps include a sample sentence with a lot of repeated letters, like:\r\n\r\n```The bookkeeper saturated sensationally satirical storylines.```\r\n\r\nin the comparisons to show how rendering the same character shape breaks the illusion of “hand drawn”.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774680218"
+  },
+  {
+   "id": 774692030,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-07T15:21:40Z",
+   "updated_at": "2021-02-07T15:21:40Z",
+   "body": "I like @eddyg's idea: but let's not spam this issue, so I created a discussion: https://github.com/excalidraw/excalidraw/discussions/2987 ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774692030"
+  },
+  {
+   "id": 777768078,
+   "login": "shinkim0914",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-11T20:27:56Z",
+   "updated_at": "2021-02-11T20:27:56Z",
+   "body": "Here's a couple more. \r\n\r\n# [Caveat](https://fonts.google.com/specimen/Caveat?preview.text_type=custom)\r\n* Open Font License\r\n* Supports Cyrillic\r\n\r\n![image](https://user-images.githubusercontent.com/29636145/107694183-f1d8a000-6c63-11eb-8e2f-b1b94b6e755c.png)\r\n\r\n# [Verveine](https://fonts.adobe.com/fonts/verveine)\r\n* Commercial license available (per app, per website pricing)\r\n* Supports multiple languages\r\n\r\n![image](https://user-images.githubusercontent.com/29636145/107694705-8b07b680-6c64-11eb-8b5a-a116aac53133.png)\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-777768078"
+  },
+  {
+   "id": 778212815,
+   "login": "ReneCode",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-12T14:01:24Z",
+   "updated_at": "2021-02-12T14:01:24Z",
+   "body": "I vote for: **GelPen**. like the \"sloppiness\" in particular of the numbers",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778212815"
+  },
+  {
+   "id": 778345749,
+   "login": "polyrand",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-12T17:52:48Z",
+   "updated_at": "2021-02-12T17:52:48Z",
+   "body": "My favorites ones so far are Blokletters and GelPen (but I think I like GelPen a bit more). They remind me of the wizardzines by Julia Evans, which is great.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778345749"
+  },
+  {
+   "id": 778348563,
+   "login": "eddyg",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-12T17:58:24Z",
+   "updated_at": "2021-02-12T17:58:24Z",
+   "body": "> They remind me of the wizardzines by Julia Evans, which is great.\r\n\r\nJulia [has an article](https://jvns.ca/blog/2020/08/08/handwritten-font/) about how she made her font. (I also mentioned it in the discussion that was forked off.)",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778348563"
+  },
+  {
+   "id": 778761126,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-14T10:58:08Z",
+   "updated_at": "2021-02-14T10:58:08Z",
+   "body": "**Fewriter** is nice!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778761126"
+  },
+  {
+   "id": 778838140,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-14T20:37:48Z",
+   "updated_at": "2021-02-15T09:57:25Z",
+   "body": "> They remind me of the wizardzines by Julia Evans, which is great.\r\n\r\nhttps://twitter.com/b0rk/status/981159808832286720\r\n\r\nQuite an interesting font.. anyone knows the name?\r\n\r\n**Edit:** Found the answer.. She is not sharing it :) https://twitter.com/b0rk/status/1033864585118470149",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778838140"
+  },
+  {
+   "id": 779108397,
+   "login": "tomayac",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-15T10:02:02Z",
+   "updated_at": "2021-02-15T10:02:02Z",
+   "body": "+1 to Fewriter for its coverage of Latin, Cyrillic. And Greek without losing its quirky style. \r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779108397"
+  },
+  {
+   "id": 779159640,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-15T11:28:10Z",
+   "updated_at": "2021-02-15T11:28:57Z",
+   "body": "Fewriter isn't bad. It has some kerning issues with spaces around words, esp in all-caps (though most of the above fonts do):\r\n\r\n![image](https://user-images.githubusercontent.com/5153846/107940837-2496d700-6f89-11eb-8e65-22fa4242bb88.png)\r\n\r\nWhat worries me most is the license, which is mostly non-existent. There's a note it's free, but it doesn't have an actual license. So we don't even know whether we can modify, redistribute etc.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779159640"
+  },
+  {
+   "id": 779185408,
+   "login": "polyrand",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-15T12:17:06Z",
+   "updated_at": "2021-02-15T12:17:06Z",
+   "body": "> What worries me most is the license, which is mostly non-existent. There's a note it's free, but it doesn't have an actual license. So we don't even know whether we can modify, redistribute etc.\r\n\r\nHis DaFont profile has his email address: https://www.dafont.com/profile.php?user=926808\r\n\r\nThe \"FeWriter\" license in DaFont is `100% Free` which I think is the most permissive one.\r\n\r\nHe had a site at memesbruh03.co, but it's down and the wayback machine is not working for me now.\r\n\r\nRegarding the fonts, I like **FeWriter** more, it's not as readable as **GelPen** but the aesthetics match better the Excalidraw shapes.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779185408"
+  },
+  {
+   "id": 779215513,
+   "login": "db255",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-15T13:13:10Z",
+   "updated_at": "2021-02-15T13:13:10Z",
+   "body": "GelPen & Architects Daughter are equally cool. Digits are very readable, whilst in Virgil, the \"2\" and \"9\" can be confusing.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779215513"
+  },
+  {
+   "id": 779237617,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-15T13:52:34Z",
+   "updated_at": "2021-02-15T15:15:02Z",
+   "body": "> He had a site at memesbruh03.co, but it's down and the wayback machine is not working for me now.\r\n\r\n\r\nIt looks like it was designed by **Aaron D. Chand**.. can the Internet get in _touch_ with him?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779237617"
+  },
+  {
+   "id": 779282224,
+   "login": "polyrand",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-15T15:09:41Z",
+   "updated_at": "2021-02-15T15:15:13Z",
+   "body": "@lipis \r\n\r\n**aaronchand84@gmail.com**\r\n\r\nI wouldn't mind writing, but I think it's better done by someone from the Excalidraw org.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779282224"
+  },
+  {
+   "id": 779283796,
+   "login": "dwelle",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-15T15:12:16Z",
+   "updated_at": "2021-02-15T15:15:26Z",
+   "body": "We'll handle it once we pick or narrow down the selection.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779283796"
+  },
+  {
+   "id": 779404108,
+   "login": "apkoponen",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-15T19:08:45Z",
+   "updated_at": "2021-02-15T19:08:45Z",
+   "body": "I like Fewriter the most.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779404108"
+  },
+  {
+   "id": 779597556,
+   "login": "ntkoopman",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-16T05:45:59Z",
+   "updated_at": "2021-02-16T05:54:34Z",
+   "body": "@vjeux could you share the recurring feedback? Without knowing what's causing the readability issues this will just be bikeshedding.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779597556"
+  },
+  {
+   "id": 780486739,
+   "login": "maeddes",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-17T11:16:31Z",
+   "updated_at": "2021-02-17T11:16:31Z",
+   "body": "How does the voting work? Just drop a comment here? I like Fewriter a lot!",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780486739"
+  },
+  {
+   "id": 780569249,
+   "login": "ntkoopman",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-17T13:50:58Z",
+   "updated_at": "2021-02-17T13:50:58Z",
+   "body": "I think fewriter has some unfortunate kerning and baseline issues (also looks like some mixed cursive/printed cyrillic?)\r\n![image](https://user-images.githubusercontent.com/1769749/108212260-a09b4580-7168-11eb-8820-1092ae9bedfd.png)\r\n`језику су слични ¿Hola? niño era çiego Straße`\r\n\r\nBut maybe some of the authors would be ok with some changes if asked (I understand FG_Virgil was also patched already)\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780569249"
+  },
+  {
+   "id": 780949221,
+   "login": "geraintluff",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-18T00:38:53Z",
+   "updated_at": "2021-02-19T09:08:17Z",
+   "body": "<img align=\"right\" width=\"270\" alt=\"screenshot_2021-02-18_at_22 16 45\" src=\"https://user-images.githubusercontent.com/1957191/108482697-b9534a80-7291-11eb-90c0-74b09170683f.png\"> Inspired by this conversation, I've started making a font of my own handwriting, for use with my own personal Excalidraw diagrams.\r\n\r\nAs such, I'd like to request that (whichever one is chosen) the font choice be deliberately customisable for forks - for example, dropping a WOFF2 file in and changing a couple of JSON config strings (local path and `@font-face` URL).\r\n\r\nThis customisation is already possible, but if there were some semi-official method for it then I'd feel more confident about future merge-conflicts etc.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780949221"
+  },
+  {
+   "id": 781313871,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-18T12:37:47Z",
+   "updated_at": "2021-02-18T12:37:47Z",
+   "body": "The ideal would be to get some open source font (or get in touch with the creator and open source it).. and have that as official Excalifont :) Would the contributors add more languages (chinese, japanese, georgian, etc..)?",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781313871"
+  },
+  {
+   "id": 781329735,
+   "login": "2WeltenChris",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-18T13:05:09Z",
+   "updated_at": "2021-02-18T13:05:09Z",
+   "body": "I tried the online demo and Architects Daughter is my favourite so far. Blokletters is way too thin, Caveat too tiny (and doesn't suit the look of Excalidraw), Comic Relief and Xarrovv are ok but don't look very hand written and Xarrovv is also a bit too thin, Fewriter is ok but also a bit thin, Gelpen is ok and Swagger is too thin and too narrow.\r\n\r\nSo Architects Daughter is it for me. :) Gelpen could be an option and maybe - but only maybe - Comic Relief.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781329735"
+  },
+  {
+   "id": 781450043,
+   "login": "wietsevenema",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-18T16:03:57Z",
+   "updated_at": "2021-02-18T16:03:57Z",
+   "body": "I've been trying the fonts on one of my diagrams, this is what I think:\r\n\r\n- **Architects Daughter**: is very wide for some characters, some are too small (try \"library\" and \"API\" to see what I mean). Too wide in general.\r\n- **Blokletters**: I liked this one, but in practice it is too thin to be readable on top of a hachure (the striped fill). It's also a bit too 'neat'. \r\n- **Caveat**: Readability issues for me, due to the m, n, and the height difference in the line (try \"Google Cloud\")\r\n- **Comic Relief**: Would probably accept this one if it was forced on me. Good line thickness. Also too tidy and neat, not scrappy enough. \r\n- **Fewriter**: No. \r\n- **GelPen**: Harder to read on hachure background. Some letters are too close together\r\n- **Swagger**: Height inconsistencies in the lower case characters bother me (compare 'o' and 'g'). \r\n- **Xarrovv**: Lines too thin, acceptable otherwise. \r\n\r\nAnother idea: can we improve Virgil? There are a few issues we can fix to make it better readable (well documented in the other issues). The most readable font from this list (Comic Relief) feels too tidy and too neat to me. ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781450043"
+  },
+  {
+   "id": 782862335,
+   "login": "anumithaapollo12",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-21T13:57:34Z",
+   "updated_at": "2021-02-21T13:57:34Z",
+   "body": "Hand-written fonts that go with the style of Excalidraw and should be legible. \r\nThe font should be rustic and raw as are wireframes.\r\n\r\n![image](https://user-images.githubusercontent.com/38392250/108627268-a18aea80-747a-11eb-9365-a4828716a548.png)\r\n\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782862335"
+  },
+  {
+   "id": 782930751,
+   "login": "inwardmovement",
+   "utype": "User",
+   "author_association": "CONTRIBUTOR",
+   "created_at": "2021-02-21T21:34:35Z",
+   "updated_at": "2021-02-21T21:34:35Z",
+   "body": "Like @wietsevenema said, can't we just collaborate with the author to improve the readability of Virgil? It's so cool...",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782930751"
+  },
+  {
+   "id": 785668595,
+   "login": "claracavalcante",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-02-25T07:06:24Z",
+   "updated_at": "2021-02-25T07:06:24Z",
+   "body": "I liked Fewriter the most.",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-785668595"
+  },
+  {
+   "id": 786534331,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-26T09:46:00Z",
+   "updated_at": "2021-02-26T09:47:30Z",
+   "body": "Many of you have expressed you'd like us to not abandon Virgil, but improve it. We are happy to announce we will aim to do just that. As of today, Virgil has a new home: https://github.com/excalidraw/virgil, licensed under Open Font License (OFL).\r\n\r\nWe're not closing the door to offering other fonts in the future, but for now we're sticking with Virgil ❤️. We have moved all the related issues to the new repository. If you have any other requests, ideas, or want to help improve the font yourself, please head over there!\r\n\r\nThis wouldn't be possible without the help of Ellinor Rapp (the creator of the font) and we thank her for open sourcing it! 🙇‍♂️",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786534331"
+  },
+  {
+   "id": 786699535,
+   "login": "lipis",
+   "utype": "User",
+   "author_association": "MEMBER",
+   "created_at": "2021-02-26T15:00:47Z",
+   "updated_at": "2021-02-26T15:00:47Z",
+   "body": "https://virgil.excalidraw.com",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786699535"
+  },
+  {
+   "id": 998976649,
+   "login": "zhiqiang-dev",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2021-12-21T17:48:33Z",
+   "updated_at": "2021-12-21T17:48:33Z",
+   "body": "When can Chinese handwritten fonts be supported ? ",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-998976649"
+  },
+  {
+   "id": 1870145176,
+   "login": "niksumeiko",
+   "utype": "User",
+   "author_association": "NONE",
+   "created_at": "2023-12-27T10:03:38Z",
+   "updated_at": "2023-12-27T10:03:38Z",
+   "body": "This [Excalidraw custom font](https://chromewebstore.google.com/detail/afbeaojffbjckicjpkecknoocdpmgoah) Chrome extension does the job. Here's how to give it a try:\r\n\r\n1. Open your drawing in excalidraw\r\n2. Click on the extension icon\r\n3. Paste `https://db.onlinewebfonts.com/t/0002fff34280c16a2cbc07d41f10d8af.woff`  \r\n(this is a BLOCKLETTERS font from https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774244843)\r\n4. Hit \"Change font\"\r\n5. Toggle between the Light/Dark mode (applies the font)\r\n\r\n![ScreenFlow](https://github.com/excalidraw/excalidraw/assets/175385/d80b8842-0e59-459b-a3ce-c914ef24b5da)\r\n\r\n",
+   "html_url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-1870145176"
+  }
+ ]
+}
