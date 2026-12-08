@@ -1,0 +1,32 @@
+[
+ {
+  "key": "font_picker",
+  "label": "Font picker",
+  "main_pr": 8012,
+  "decision_date": "2024-05-12",
+  "launch_date": "2024-07-25",
+  "records": 158,
+  "people": 78,
+  "dropped_edited_after_decision": 0
+ },
+ {
+  "key": "canvas_search",
+  "label": "Canvas search",
+  "main_pr": 8438,
+  "decision_date": "2024-08-28",
+  "launch_date": "2024-09-09",
+  "records": 53,
+  "people": 24,
+  "dropped_edited_after_decision": 0
+ },
+ {
+  "key": "image_cropping",
+  "label": "Image cropping",
+  "main_pr": 8613,
+  "decision_date": "2024-10-08",
+  "launch_date": "2024-10-21",
+  "records": 32,
+  "people": 26,
+  "dropped_edited_after_decision": 0
+ }
+]

@@ -1,0 +1,64 @@
+// Run with: npm test  (node's built-in test runner, TypeScript via type stripping)
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { quoteAppearsIn, verifyResult, splitPasted, type SourceRecord } from "./verify.ts";
+
+const records: SourceRecord[] = [
+  { id: "r1", text: "I really need more fonts.\nThe hand-drawn one is hard to read in diagrams.", author: "alice", url: "https://x/1" },
+  { id: "r2", text: "Please add a font for Chinese characters, Virgil has none.", author: "bob", url: "https://x/2" },
+  { id: "r3", text: "Same here, the hand-drawn one is hard to read in diagrams.", author: "Alice", url: "https://x/3" },
+];
+
+test("exact quote passes, line breaks may differ", () => {
+  assert.equal(quoteAppearsIn("I really need more fonts. The hand-drawn one", records[0].text), true);
+});
+
+test("altered quote is rejected", () => {
+  assert.equal(quoteAppearsIn("I really need many more fonts.", records[0].text), false);
+  assert.equal(quoteAppearsIn("i really need more fonts.", records[0].text), false); // case changed
+  assert.equal(quoteAppearsIn("I really need more fonts ... hard to read", records[0].text), false); // shortened
+});
+
+test("too-short quote is rejected", () => {
+  assert.equal(quoteAppearsIn("fonts", records[0].text), false);
+});
+
+test("failed quotes are removed, claims with none left are removed, people are counted by author", () => {
+  const out = verifyResult(
+    {
+      against: [
+        {
+          claim: "The default font is hard to read",
+          quotes: [
+            { id: "r1", text: "The hand-drawn one is hard to read in diagrams." },
+            { id: "r3", text: "the hand-drawn one is hard to read in diagrams." },
+            { id: "r2", text: "Virgil is ugly" }, // invented
+          ],
+        },
+        { claim: "Invented objection", quotes: [{ id: "r9", text: "this record does not exist" }] },
+      ],
+      for: [{ claim: "Non-Latin scripts need fonts", quotes: [{ id: "r2", text: "Please add a font for Chinese characters" }] }],
+      unknowns: ["Whether non-GitHub users care"],
+    },
+    records,
+    false,
+  );
+  assert.equal(out.against.length, 1);
+  assert.equal(out.against[0].quotes.length, 2);
+  assert.equal(out.against[0].people, 1); // alice and Alice are the same person
+  assert.equal(out.checks.quotesFailed, 2);
+  assert.equal(out.checks.claimsDropped, 1);
+  assert.equal(out.for[0].quotes[0].url, "https://x/2");
+});
+
+test("pasted feedback splits on blank lines and counts items", () => {
+  const items = splitPasted("first item here\n\nsecond item here\nstill second\n\n\nthird item here");
+  assert.deepEqual(items.map((i) => i.id), ["p1", "p2", "p3"]);
+  const out = verifyResult(
+    { against: [{ claim: "c", quotes: [{ id: "p1", text: "first item here" }, { id: "p2", text: "second item here" }] }], for: [], unknowns: [] },
+    items,
+    true,
+  );
+  assert.equal(out.against[0].people, 2);
+  assert.equal(out.peopleLabel, "pasted items");
+});
