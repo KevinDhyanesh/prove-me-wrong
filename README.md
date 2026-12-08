@@ -7,7 +7,8 @@ Case study: could feedback that existed before an Excalidraw feature was built h
 ## Status
 
 - Day 1: candidate features checked ([report](data/day1/DAY1_REPORT.md)). Chosen: **font picker**, **canvas search**, **image cropping**.
-- Feedback collection in progress (comments are fetched from the public GitHub API).
+- Feedback collected for the three features (`data/feedback/`).
+- Version one app in `app/`: see [app/README.md](app/README.md) to run it locally.
 
 ## Layout
 

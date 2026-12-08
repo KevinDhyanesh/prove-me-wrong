@@ -7,4 +7,23 @@ Next.js app. One screen: choose an Excalidraw feature (or paste feedback), descr
 - `src/data/*.json`: feedback written before each decision date, built by `../scripts/build_app_data.py`. Authors stay on the server.
 - `npm test`: quote-check tests (an altered quote is rejected).
 
-Local run needs `AI_GATEWAY_API_KEY` in `.env.local` (never committed). On Vercel the gateway authenticates with OIDC, so no key is stored.
+## Run it on your own computer
+
+You need [Node.js 22 or newer](https://nodejs.org) and an [Anthropic API key](https://console.anthropic.com/settings/keys).
+
+```
+git clone https://github.com/KevinDhyanesh/prove-me-wrong.git
+cd prove-me-wrong/app
+npm install
+copy .env.example .env.local      (on Mac or Linux: cp .env.example .env.local)
+```
+
+Open `.env.local` in a text editor and paste your key after `ANTHROPIC_API_KEY=`. Then:
+
+```
+npm run dev
+```
+
+Open http://localhost:3000. The key stays in `.env.local`, which git ignores, and is only used by the server.
+
+On Vercel without `ANTHROPIC_API_KEY`, the app uses Vercel AI Gateway instead, which needs no stored key.
