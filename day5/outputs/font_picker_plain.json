@@ -1,0 +1,138 @@
+{
+  "against": [
+    {
+      "claim": "More font choices cut against the product's core philosophy of few options: users should draw, not spend effort choosing fonts (paradox of choice).",
+      "quotes": [
+        {"id": "r8", "text": "The goal with excalidraw is to keep things with few options as possible to avoid the paradox of choice"},
+        {"id": "r8", "text": "I want people to just draw rather than spending mental energy thinking what is the exact font they want to use"},
+        {"id": "r11", "text": "Yes I also agree to keep it to 3 different fonts and changing the names."}
+      ]
+    },
+    {
+      "claim": "When asked, early proposers could not name concrete fonts or use cases; a cheaper fix (relabelling fonts by purpose) satisfied them.",
+      "quotes": [
+        {"id": "r10", "text": "No I don't have any useful example or real use cases to add more fonts."},
+        {"id": "r9", "text": "What would be useful is to change the labels to why we are using those fonts rather than the font names."}
+      ]
+    },
+    {
+      "claim": "The maintainers have repeatedly said no to a font selector and custom fonts in the main app, and chose to improve the existing font (Virgil) instead.",
+      "quotes": [
+        {"id": "r40", "text": "We are not planning on adding a font selector or changing the default font at the moment."},
+        {"id": "r88", "text": "However the support for adding custom fonts to the app seems to be out of scope."},
+        {"id": "r83", "text": "We're not closing the door to offering other fonts in the future, but for now we're sticking with Virgil"},
+        {"id": "r113", "text": "we might support this in npm package so host apps could user their custom fonts but I am not sure if we would want to introduce in Excalidraw App"}
+      ]
+    },
+    {
+      "claim": "Licensing makes adding fonts hard: many candidates lack clear redistribution or commercial rights, so every font has to be vetted.",
+      "quotes": [
+        {"id": "r66", "text": "What worries me most is the license, which is mostly non-existent."},
+        {"id": "r50", "text": "the XKCD has pretty strict license (doesn't allow commercial use and doesn't look like it can be purchased for that purpose), so it's likely out."}
+      ]
+    },
+    {
+      "claim": "Bundled fonts cost performance, especially CJK fonts, which are very large and would need lazy loading.",
+      "quotes": [
+        {"id": "r123", "text": "There are too many CJK fonts, it may take 5M-20M to store and transfer. This will slow down the loading speed of the website."},
+        {"id": "r31", "text": "The font would have to be lazyloaded (how big are these fonts?)."}
+      ]
+    },
+    {
+      "claim": "Fonts are hard to maintain and hard to agree on: finding handwritten fonts with full script coverage is difficult, CJK fonts conflict with each other, and font choice invites bikeshedding.",
+      "quotes": [
+        {"id": "r16", "text": "it's hard to find such font that supports Cyrillic, Greek, etc.."},
+        {"id": "r53", "text": "but not compatible with Japanese and Korean fonts."},
+        {"id": "r73", "text": "Without knowing what's causing the readability issues this will just be bikeshedding."},
+        {"id": "r23", "text": "when you optimized the size in the 2nd PR (https://github.com/excalidraw/excalidraw/pull/400), it broke the font"}
+      ]
+    },
+    {
+      "claim": "User-supplied custom fonts break collaboration and portability: a drawing can look different on another machine or instance.",
+      "quotes": [
+        {"id": "r91", "text": "Recently, I lean to this idea for personal use (meaning, non collaboration)."},
+        {"id": "r98", "text": "if font 4 is not supplied, Excalidraw could default back to normal font family."}
+      ]
+    },
+    {
+      "claim": "Some of the demand comes from not knowing that the existing alternative fonts are there.",
+      "quotes": [
+        {"id": "r108", "text": "I just have seen, it is possible to change the font to a normal font. So this was just a wrong information, that they told my, there is only handwriting font."}
+      ]
+    }
+  ],
+  "for": [
+    {
+      "claim": "Non-Latin scripts (Chinese, Japanese, Korean, Arabic, Hebrew) are the most persistent and widespread demand, because the handwritten font does not cover them and the fallback clashes with the hand-drawn look.",
+      "quotes": [
+        {"id": "r110", "text": "Currently it is mechanical Chinese and hand-drawn wireframe, which looks very discordant"},
+        {"id": "r135", "text": "It looks too standard and basic, which doesn't go well with the hand-drawn aesthetic."},
+        {"id": "r132", "text": "There has been lot of requests to support handwritten font in different languages eg Chinese, Japanese, Arabic and more"},
+        {"id": "r118", "text": "The Virgil font is does not support non-latin unicode characters."},
+        {"id": "r89", "text": "At this stage, because Chinese does not adapt to handwritten fonts, I feel very uncomfortable"}
+      ]
+    },
+    {
+      "claim": "Readability and accessibility: the default handwritten font is hard to read for some users, including people with dyslexia and non-native readers.",
+      "quotes": [
+        {"id": "r102", "text": "My dyslexia makes it really difficult for me to read it."},
+        {"id": "r41", "text": "we've received recurring feedback that it can be hard to read."},
+        {"id": "r107", "text": "Why do they use this terrible hard to read hand written font for a complicated technical documentation"},
+        {"id": "r170", "text": "The current font is not readable at all"}
+      ]
+    },
+    {
+      "claim": "Users are already working around the limit with forks, Chrome extensions and patched font files, which shows real demand and also splits the user base.",
+      "quotes": [
+        {"id": "r129", "text": "我做了一個 Chrome extension 可以更換自己想要的字體"},
+        {"id": "r168", "text": "my fork version support you to custom your favorite fonts"},
+        {"id": "r124", "text": "I ended up compiling an offline version on Docker and simply replacing the Virgil ttf files"},
+        {"id": "r122", "text": "I have zero programming knowledge and just going through trial and error."}
+      ]
+    },
+    {
+      "claim": "Embedding apps and integrators (Obsidian plugin, VS Code, npm package users) need a way to set or override fonts, and an API is a smaller first step.",
+      "quotes": [
+        {"id": "r92", "text": "As a first step allowing an override of a font via the API would serve my use case well."},
+        {"id": "r93", "text": "if the `@excalidraw/excalidraw` could add some api to change font , it will be great full"},
+        {"id": "r109", "text": "when I use vscode for drawing, the three default fonts are not enough for my needs."},
+        {"id": "r98", "text": "This is a returning request I get…"}
+      ]
+    },
+    {
+      "claim": "The current set does not cover every style users need: the handwritten font can be too informal while the normal font is too plain, and they want to match surrounding documents or wireframe needs.",
+      "quotes": [
+        {"id": "r112", "text": "the hand-written font is too fancy while the normal style is too boring"},
+        {"id": "r106", "text": "Would be extremely handy when embedding images in Google docs etc. that use a custom (let's say serif) font."},
+        {"id": "r95", "text": "Yeah, this can be helpful when designing mockups/wireframes."}
+      ]
+    },
+    {
+      "claim": "Demand keeps coming back over years, and the maintainers' position has softened toward looking into it.",
+      "quotes": [
+        {"id": "r99", "text": "Really need this feature"},
+        {"id": "r154", "text": "But we're looking into this."},
+        {"id": "r171", "text": "Improvements coming!"},
+        {"id": "r117", "text": "need this feature in Excalidraw+, not self-hosted version"}
+      ]
+    },
+    {
+      "claim": "Suitable, openly licensed candidate fonts exist, which reduces sourcing risk.",
+      "quotes": [
+        {"id": "r97", "text": "JasonHandwriting is under the [SIL Open Font License]"},
+        {"id": "r110", "text": "This font is free and fully supported, hope it can be considered"},
+        {"id": "r59", "text": "Open Font License\r\n* Supports Cyrillic"}
+      ]
+    }
+  ],
+  "unknowns": [
+    "How many users actually want a general font picker, as opposed to having one specific problem fixed (non-Latin script support, readability)? Language-specific fallback fonts might meet most of the demand without a picker.",
+    "Does a larger font menu actually hurt casual users through decision fatigue, or is the paradox-of-choice concern untested?",
+    "What would bundled fonts cost in load time and bundle size (especially CJK), and can lazy loading or subsetting make that acceptable?",
+    "How would custom or extra fonts behave in collaboration, export, and opening a file on another instance where the font is missing? What is the fallback, and does the schema need to change?",
+    "Is the request aimed at the hosted app, Excalidraw+, or the embeddable npm package/API? These may need different answers.",
+    "What do the 'Improvements coming!' and 'we're looking into this' remarks refer to? The current roadmap is unclear.",
+    "Which fonts would actually clear the licensing requirements (redistribution, hosting, commercial use not tied to userbase size)?",
+    "How much of the readability complaint would an improved default font fix on its own, making extra fonts unnecessary?"
+  ]
+}

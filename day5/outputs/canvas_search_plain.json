@@ -1,0 +1,107 @@
+{
+  "against": [
+    {
+      "claim": "Maintainers have questioned how valuable it is for a whiteboard tool and at one point marked it out of scope.",
+      "quotes": [
+        {"id": "r2", "text": "I like the idea.. not sure how useful it is though"},
+        {"id": "r7", "text": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram."}
+      ]
+    },
+    {
+      "claim": "There is little UI space, especially on mobile, so a visible search button is unlikely. That limits the feature to a hidden shortcut, and mobile users, who asked for it, would struggle to find it.",
+      "quotes": [
+        {"id": "r4", "text": "I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already"},
+        {"id": "r3", "text": "It's especially useful on my phone (therefore I would like a search icon)"}
+      ]
+    },
+    {
+      "claim": "Highlighting matches on a canvas-rendered app is the hard part, and some people expect performance or complexity costs.",
+      "quotes": [
+        {"id": "r6", "text": "the hardest point I see, is to highlight the searched text"},
+        {"id": "r33", "text": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels"},
+        {"id": "r35", "text": "sometimes it takes users to near by matched content and sometimes don't"}
+      ]
+    },
+    {
+      "claim": "Scope creep is a risk: requests have grown to fuzzy and stemmed search, search by color, cross-document search and OCR or vector search, and people disagree on which of these matter.",
+      "quotes": [
+        {"id": "r16", "text": "I'm not sure on the value of doing any fuzzy searching, sounds really hard to do in a localised way."},
+        {"id": "r44", "text": "an option to find text with colors used on the whiteboard"},
+        {"id": "r52", "text": "Currently, I am doing vector search over OCR texts of all images on the canvas"}
+      ]
+    },
+    {
+      "claim": "Workarounds exist (searching the source file, SVG export, a userscript, a plugin), which lowers the urgency.",
+      "quotes": [
+        {"id": "r3", "text": "I've a workaround for that (by doing a text search in the source file)"},
+        {"id": "r51", "text": "I have been exporting the image as SVG and using browser's search feature to search on SVG."},
+        {"id": "r53", "text": "Any who need search feature can use this Tampermonkey script."}
+      ]
+    },
+    {
+      "claim": "Taking over Cmd/Ctrl+F replaces native browser find, which some users may still expect.",
+      "quotes": [
+        {"id": "r9", "text": "I imagine we can hijack `cmd/ctrl-f` since there's not much keeping the native browser behavior."}
+      ]
+    }
+  ],
+  "for": [
+    {
+      "claim": "On large, text-heavy or collaborative boards, people cannot find content and have to pan around by hand.",
+      "quotes": [
+        {"id": "r18", "text": "I had to drag the canvas many times and had to check out each element to find out the one I want."},
+        {"id": "r15", "text": "Our white boards get _massive_."},
+        {"id": "r24", "text": "With huge and text-heavy whiteboards, you sometimes forget where a certain piece of text is located."}
+      ]
+    },
+    {
+      "claim": "Search also helps users check whether something already exists on the board, not only navigate to it.",
+      "quotes": [
+        {"id": "r5", "text": "I'm mapping lots of named entities - it isn't possible to see if I've added something already."},
+        {"id": "r3", "text": "I can check if I have certain things in my map/diagram"}
+      ]
+    },
+    {
+      "claim": "Browser find does not work because the drawing is rendered on a canvas, so users have no built-in option.",
+      "quotes": [
+        {"id": "r8", "text": "The browser search(Cmd/Ctrl + f) isn't helping."},
+        {"id": "r32", "text": "`command + f` appears to not work."}
+      ]
+    },
+    {
+      "claim": "Demand is steady: many duplicate issues, several independent requests over years, and users building their own workarounds.",
+      "quotes": [
+        {"id": "r19", "text": "Closing this in favour of https://github.com/excalidraw/excalidraw/issues/3826"},
+        {"id": "r39", "text": "Alright closing this issue in favour of #3826 "},
+        {"id": "r25", "text": "I have implemented temporary solution for myself by syncing all the elements from all my documents into local database"}
+      ]
+    },
+    {
+      "claim": "The core version is fairly cheap and well understood (exact match, scroll into view, next/previous), contributors have prototypes ready, and a maintainer later backed it.",
+      "quotes": [
+        {"id": "r11", "text": "finding and scrolling to target text element position is easy"},
+        {"id": "r16", "text": "I think exact text search (like the browser find) is 95% of the use case."},
+        {"id": "r22", "text": "I hacked together a prototype quickly (#5435)"},
+        {"id": "r50", "text": "I have created my changes as a pull request at #7300."},
+        {"id": "r9", "text": "we may as well start with the support here."}
+      ]
+    },
+    {
+      "claim": "The expected UX is already clear and familiar from browsers: a shortcut, a match count, next/previous and zoom-to-match.",
+      "quotes": [
+        {"id": "r1", "text": "show the results similar as browsers do so that you can jump to the previous or next result"},
+        {"id": "r27", "text": "Ideally, a pop-up should show the count of all search results, and when jumping from one result to another this count should change, like from 1/8 to 2/8 and so on."}
+      ]
+    }
+  ],
+  "unknowns": [
+    "How many users actually have boards large enough to need search. The feedback comes from a vocal subset, and there is no usage data.",
+    "Whether mobile users can be served without a visible button, given the UI space limit.",
+    "Whether exact match is enough or fuzzy or stemmed search is needed, and how fuzzy search would behave in languages other than English.",
+    "How to highlight a match inside long or wrapped text without hurting rendering performance.",
+    "Whether taking over Cmd/Ctrl+F will annoy users who rely on native browser find for the rest of the UI.",
+    "Why the earlier PRs (#4570, #5435, #7300) were not merged, and whether one of them can be reused.",
+    "Whether search should cover only text elements or also labels inside shapes, frame names, links, embedded images (OCR) and color filters.",
+    "How this fits with the plan for search in Excalidraw Plus (cross-document search)."
+  ]
+}

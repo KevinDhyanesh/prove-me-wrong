@@ -1,0 +1,862 @@
+[
+ {
+  "id": "r1",
+  "source_id": "issue-551149135",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413"
+ },
+ {
+  "id": "r2",
+  "source_id": "comment-575426302",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575426302"
+ },
+ {
+  "id": "r3",
+  "source_id": "comment-575427090",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575427090"
+ },
+ {
+  "id": "r4",
+  "source_id": "comment-575432685",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575432685"
+ },
+ {
+  "id": "r5",
+  "source_id": "comment-575501141",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575501141"
+ },
+ {
+  "id": "r6",
+  "source_id": "comment-575528242",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-575528242"
+ },
+ {
+  "id": "r7",
+  "source_id": "comment-576029830",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576029830"
+ },
+ {
+  "id": "r8",
+  "source_id": "comment-576030431",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+ },
+ {
+  "id": "r9",
+  "source_id": "comment-576031013",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031013"
+ },
+ {
+  "id": "r10",
+  "source_id": "comment-576031398",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031398"
+ },
+ {
+  "id": "r11",
+  "source_id": "comment-576051022",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051022"
+ },
+ {
+  "id": "r12",
+  "source_id": "comment-576051710",
+  "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051710"
+ },
+ {
+  "id": "r13",
+  "source_id": "issue-552265775",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469"
+ },
+ {
+  "id": "r14",
+  "source_id": "comment-576297059",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576297059"
+ },
+ {
+  "id": "r15",
+  "source_id": "comment-576402112",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576402112"
+ },
+ {
+  "id": "r16",
+  "source_id": "comment-576402611",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576402611"
+ },
+ {
+  "id": "r17",
+  "source_id": "comment-576403567",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576403567"
+ },
+ {
+  "id": "r18",
+  "source_id": "comment-576407520",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576407520"
+ },
+ {
+  "id": "r19",
+  "source_id": "comment-576423785",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576423785"
+ },
+ {
+  "id": "r20",
+  "source_id": "comment-582636733",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582636733"
+ },
+ {
+  "id": "r21",
+  "source_id": "comment-582645073",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582645073"
+ },
+ {
+  "id": "r22",
+  "source_id": "comment-582668545",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582668545"
+ },
+ {
+  "id": "r23",
+  "source_id": "comment-582813617",
+  "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582813617"
+ },
+ {
+  "id": "r24",
+  "source_id": "issue-589704632",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1114"
+ },
+ {
+  "id": "r25",
+  "source_id": "comment-607739966",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607739966"
+ },
+ {
+  "id": "r26",
+  "source_id": "comment-607741043",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607741043"
+ },
+ {
+  "id": "r27",
+  "source_id": "comment-607801374",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607801374"
+ },
+ {
+  "id": "r28",
+  "source_id": "comment-610257551",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610257551"
+ },
+ {
+  "id": "r29",
+  "source_id": "comment-610262268",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610262268"
+ },
+ {
+  "id": "r30",
+  "source_id": "comment-610262999",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610262999"
+ },
+ {
+  "id": "r31",
+  "source_id": "comment-610267213",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610267213"
+ },
+ {
+  "id": "r32",
+  "source_id": "comment-610268914",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610268914"
+ },
+ {
+  "id": "r33",
+  "source_id": "issue-610587534",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1520"
+ },
+ {
+  "id": "r34",
+  "source_id": "issue-620308977",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1615"
+ },
+ {
+  "id": "r35",
+  "source_id": "issue-627481022",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1678"
+ },
+ {
+  "id": "r36",
+  "source_id": "comment-636141890",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636141890"
+ },
+ {
+  "id": "r37",
+  "source_id": "comment-636147150",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636147150"
+ },
+ {
+  "id": "r38",
+  "source_id": "comment-636164325",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636164325"
+ },
+ {
+  "id": "r39",
+  "source_id": "comment-636299637",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1678#issuecomment-636299637"
+ },
+ {
+  "id": "r40",
+  "source_id": "comment-677919472",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1520#issuecomment-677919472"
+ },
+ {
+  "id": "r41",
+  "source_id": "issue-802411247",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945"
+ },
+ {
+  "id": "r42",
+  "source_id": "comment-774238933",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-774238933"
+ },
+ {
+  "id": "r43",
+  "source_id": "comment-774239213",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-774239213"
+ },
+ {
+  "id": "r44",
+  "source_id": "comment-774244843",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774244843"
+ },
+ {
+  "id": "r45",
+  "source_id": "comment-774247969",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774247969"
+ },
+ {
+  "id": "r46",
+  "source_id": "comment-774254104",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774254104"
+ },
+ {
+  "id": "r47",
+  "source_id": "comment-774257881",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774257881"
+ },
+ {
+  "id": "r48",
+  "source_id": "comment-774282984",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774282984"
+ },
+ {
+  "id": "r49",
+  "source_id": "comment-774285433",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774285433"
+ },
+ {
+  "id": "r50",
+  "source_id": "comment-774288893",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774288893"
+ },
+ {
+  "id": "r51",
+  "source_id": "comment-774306582",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774306582"
+ },
+ {
+  "id": "r52",
+  "source_id": "comment-774309167",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774309167"
+ },
+ {
+  "id": "r53",
+  "source_id": "comment-774413900",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774413900"
+ },
+ {
+  "id": "r54",
+  "source_id": "comment-774576738",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-774576738"
+ },
+ {
+  "id": "r55",
+  "source_id": "comment-774597180",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774597180"
+ },
+ {
+  "id": "r56",
+  "source_id": "comment-774650813",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774650813"
+ },
+ {
+  "id": "r57",
+  "source_id": "comment-774680218",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774680218"
+ },
+ {
+  "id": "r58",
+  "source_id": "comment-774692030",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774692030"
+ },
+ {
+  "id": "r59",
+  "source_id": "comment-777768078",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-777768078"
+ },
+ {
+  "id": "r60",
+  "source_id": "comment-778212815",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778212815"
+ },
+ {
+  "id": "r61",
+  "source_id": "comment-778345749",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778345749"
+ },
+ {
+  "id": "r62",
+  "source_id": "comment-778348563",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778348563"
+ },
+ {
+  "id": "r63",
+  "source_id": "comment-778761126",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778761126"
+ },
+ {
+  "id": "r64",
+  "source_id": "comment-778838140",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-778838140"
+ },
+ {
+  "id": "r65",
+  "source_id": "comment-779108397",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779108397"
+ },
+ {
+  "id": "r66",
+  "source_id": "comment-779159640",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779159640"
+ },
+ {
+  "id": "r67",
+  "source_id": "comment-779185408",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779185408"
+ },
+ {
+  "id": "r68",
+  "source_id": "comment-779215513",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779215513"
+ },
+ {
+  "id": "r69",
+  "source_id": "comment-779237617",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779237617"
+ },
+ {
+  "id": "r70",
+  "source_id": "comment-779282224",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779282224"
+ },
+ {
+  "id": "r71",
+  "source_id": "comment-779283796",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779283796"
+ },
+ {
+  "id": "r72",
+  "source_id": "comment-779404108",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779404108"
+ },
+ {
+  "id": "r73",
+  "source_id": "comment-779597556",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779597556"
+ },
+ {
+  "id": "r74",
+  "source_id": "comment-780486739",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780486739"
+ },
+ {
+  "id": "r75",
+  "source_id": "comment-780569249",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780569249"
+ },
+ {
+  "id": "r76",
+  "source_id": "comment-780949221",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-780949221"
+ },
+ {
+  "id": "r77",
+  "source_id": "comment-781313871",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781313871"
+ },
+ {
+  "id": "r78",
+  "source_id": "comment-781329735",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781329735"
+ },
+ {
+  "id": "r79",
+  "source_id": "comment-781450043",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781450043"
+ },
+ {
+  "id": "r80",
+  "source_id": "comment-782862335",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782862335"
+ },
+ {
+  "id": "r81",
+  "source_id": "comment-782930751",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782930751"
+ },
+ {
+  "id": "r82",
+  "source_id": "comment-785668595",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-785668595"
+ },
+ {
+  "id": "r83",
+  "source_id": "comment-786534331",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786534331"
+ },
+ {
+  "id": "r84",
+  "source_id": "comment-786699535",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786699535"
+ },
+ {
+  "id": "r85",
+  "source_id": "comment-787497074",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-787497074"
+ },
+ {
+  "id": "r86",
+  "source_id": "comment-792224378",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1615#issuecomment-792224378"
+ },
+ {
+  "id": "r87",
+  "source_id": "issue-830978346",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240"
+ },
+ {
+  "id": "r88",
+  "source_id": "comment-802102088",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-802102088"
+ },
+ {
+  "id": "r89",
+  "source_id": "issue-868427407",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510"
+ },
+ {
+  "id": "r90",
+  "source_id": "comment-829785678",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829785678"
+ },
+ {
+  "id": "r91",
+  "source_id": "comment-829788097",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829788097"
+ },
+ {
+  "id": "r92",
+  "source_id": "comment-829800939",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-829800939"
+ },
+ {
+  "id": "r93",
+  "source_id": "comment-829805920",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-829805920"
+ },
+ {
+  "id": "r94",
+  "source_id": "issue-899738323",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3635"
+ },
+ {
+  "id": "r95",
+  "source_id": "comment-850859750",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3635#issuecomment-850859750"
+ },
+ {
+  "id": "r96",
+  "source_id": "comment-878744416",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-878744416"
+ },
+ {
+  "id": "r97",
+  "source_id": "comment-886290563",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-886290563"
+ },
+ {
+  "id": "r98",
+  "source_id": "comment-886380561",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-886380561"
+ },
+ {
+  "id": "r99",
+  "source_id": "comment-910114655",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-910114655"
+ },
+ {
+  "id": "r100",
+  "source_id": "comment-923204310",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3635#issuecomment-923204310"
+ },
+ {
+  "id": "r101",
+  "source_id": "issue-1032748978",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4078"
+ },
+ {
+  "id": "r102",
+  "source_id": "issue-1045548063",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4206"
+ },
+ {
+  "id": "r103",
+  "source_id": "comment-998976649",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-998976649"
+ },
+ {
+  "id": "r104",
+  "source_id": "comment-998976849",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-998976849"
+ },
+ {
+  "id": "r105",
+  "source_id": "comment-998982294",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-998982294"
+ },
+ {
+  "id": "r106",
+  "source_id": "comment-1003018205",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1003018205"
+ },
+ {
+  "id": "r107",
+  "source_id": "comment-1046202285",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-1046202285"
+ },
+ {
+  "id": "r108",
+  "source_id": "comment-1046214990",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-1046214990"
+ },
+ {
+  "id": "r109",
+  "source_id": "issue-1250409570",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5245"
+ },
+ {
+  "id": "r110",
+  "source_id": "issue-1254639363",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5259"
+ },
+ {
+  "id": "r111",
+  "source_id": "issue-1286859923",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370"
+ },
+ {
+  "id": "r112",
+  "source_id": "comment-1179512334",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179512334"
+ },
+ {
+  "id": "r113",
+  "source_id": "comment-1179531854",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179531854"
+ },
+ {
+  "id": "r114",
+  "source_id": "comment-1179610248",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179610248"
+ },
+ {
+  "id": "r115",
+  "source_id": "comment-1181272316",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1181272316"
+ },
+ {
+  "id": "r116",
+  "source_id": "comment-1185068943",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1185068943"
+ },
+ {
+  "id": "r117",
+  "source_id": "issue-1338473109",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5572"
+ },
+ {
+  "id": "r118",
+  "source_id": "issue-1353393737",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5633"
+ },
+ {
+  "id": "r119",
+  "source_id": "issue-1361825601",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665"
+ },
+ {
+  "id": "r120",
+  "source_id": "issue-1527297206",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6095"
+ },
+ {
+  "id": "r121",
+  "source_id": "comment-1404431156",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1404431156"
+ },
+ {
+  "id": "r122",
+  "source_id": "comment-1434443811",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1434443811"
+ },
+ {
+  "id": "r123",
+  "source_id": "comment-1435474633",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435474633"
+ },
+ {
+  "id": "r124",
+  "source_id": "comment-1435518653",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435518653"
+ },
+ {
+  "id": "r125",
+  "source_id": "comment-1470291673",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1470291673"
+ },
+ {
+  "id": "r126",
+  "source_id": "comment-1474023774",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1474023774"
+ },
+ {
+  "id": "r127",
+  "source_id": "comment-1488169562",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1488169562"
+ },
+ {
+  "id": "r128",
+  "source_id": "comment-1488176047",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1488176047"
+ },
+ {
+  "id": "r129",
+  "source_id": "comment-1538371018",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1538371018"
+ },
+ {
+  "id": "r130",
+  "source_id": "comment-1538371424",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1538371424"
+ },
+ {
+  "id": "r131",
+  "source_id": "issue-1724385918",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6619"
+ },
+ {
+  "id": "r132",
+  "source_id": "issue-1758255468",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679"
+ },
+ {
+  "id": "r133",
+  "source_id": "comment-1592570426",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1592570426"
+ },
+ {
+  "id": "r134",
+  "source_id": "issue-1767544292",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6701"
+ },
+ {
+  "id": "r135",
+  "source_id": "comment-1650544514",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-1650544514"
+ },
+ {
+  "id": "r136",
+  "source_id": "comment-1712579722",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1712579722"
+ },
+ {
+  "id": "r137",
+  "source_id": "issue-1913146769",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044"
+ },
+ {
+  "id": "r138",
+  "source_id": "comment-1746194092",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1746194092"
+ },
+ {
+  "id": "r139",
+  "source_id": "comment-1746195918",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1746195918"
+ },
+ {
+  "id": "r140",
+  "source_id": "comment-1746232554",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1746232554"
+ },
+ {
+  "id": "r141",
+  "source_id": "comment-1749438730",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1749438730"
+ },
+ {
+  "id": "r142",
+  "source_id": "comment-1763320864",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1763320864"
+ },
+ {
+  "id": "r143",
+  "source_id": "comment-1767676184",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1767676184"
+ },
+ {
+  "id": "r144",
+  "source_id": "comment-1768541417",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7044#issuecomment-1768541417"
+ },
+ {
+  "id": "r145",
+  "source_id": "comment-1770170957",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4078#issuecomment-1770170957"
+ },
+ {
+  "id": "r146",
+  "source_id": "comment-1828889188",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1828889188"
+ },
+ {
+  "id": "r147",
+  "source_id": "comment-1837243587",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1837243587"
+ },
+ {
+  "id": "r148",
+  "source_id": "comment-1837754740",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-1837754740"
+ },
+ {
+  "id": "r149",
+  "source_id": "comment-1870145176",
+  "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-1870145176"
+ },
+ {
+  "id": "r150",
+  "source_id": "comment-1910179309",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1910179309"
+ },
+ {
+  "id": "r151",
+  "source_id": "issue-2152214854",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7721"
+ },
+ {
+  "id": "r152",
+  "source_id": "comment-1966010661",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-1966010661"
+ },
+ {
+  "id": "r153",
+  "source_id": "comment-1982966270",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1982966270"
+ },
+ {
+  "id": "r154",
+  "source_id": "comment-1983612111",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1983612111"
+ },
+ {
+  "id": "r155",
+  "source_id": "comment-2007580552",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-2007580552"
+ },
+ {
+  "id": "r156",
+  "source_id": "comment-2007582442",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6095#issuecomment-2007582442"
+ },
+ {
+  "id": "r157",
+  "source_id": "comment-2007588582",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2007588582"
+ },
+ {
+  "id": "r158",
+  "source_id": "comment-2007591322",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2007591322"
+ },
+ {
+  "id": "r159",
+  "source_id": "comment-2007593240",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5633#issuecomment-2007593240"
+ },
+ {
+  "id": "r160",
+  "source_id": "comment-2007593878",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5572#issuecomment-2007593878"
+ },
+ {
+  "id": "r161",
+  "source_id": "comment-2007594837",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-2007594837"
+ },
+ {
+  "id": "r162",
+  "source_id": "comment-2007595303",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2007595303"
+ },
+ {
+  "id": "r163",
+  "source_id": "comment-2007596249",
+  "url": "https://github.com/excalidraw/excalidraw/issues/4078#issuecomment-2007596249"
+ },
+ {
+  "id": "r164",
+  "source_id": "comment-2007597157",
+  "url": "https://github.com/excalidraw/excalidraw/issues/3510#issuecomment-2007597157"
+ },
+ {
+  "id": "r165",
+  "source_id": "comment-2007597923",
+  "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-2007597923"
+ },
+ {
+  "id": "r166",
+  "source_id": "comment-2013680229",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2013680229"
+ },
+ {
+  "id": "r167",
+  "source_id": "comment-2014181156",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5572#issuecomment-2014181156"
+ },
+ {
+  "id": "r168",
+  "source_id": "comment-2016422441",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2016422441"
+ },
+ {
+  "id": "r169",
+  "source_id": "comment-2099846159",
+  "url": "https://github.com/excalidraw/excalidraw/issues/6679#issuecomment-2099846159"
+ },
+ {
+  "id": "r170",
+  "source_id": "issue-2286099925",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7998"
+ },
+ {
+  "id": "r171",
+  "source_id": "comment-2101473635",
+  "url": "https://github.com/excalidraw/excalidraw/issues/7998#issuecomment-2101473635"
+ },
+ {
+  "id": "r172",
+  "source_id": "comment-2104127361",
+  "url": "https://github.com/excalidraw/excalidraw/issues/5259#issuecomment-2104127361"
+ }
+]

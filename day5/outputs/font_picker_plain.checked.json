@@ -1,0 +1,207 @@
+{
+ "against": [
+  {
+   "claim": "Fonts are hard to maintain and hard to agree on: finding handwritten fonts with full script coverage is difficult, CJK fonts conflict with each other, and font choice invites bikeshedding.",
+   "quotes": [
+    {
+     "id": "r16",
+     "text": "it's hard to find such font that supports Cyrillic, Greek, etc..",
+     "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-576402611"
+    },
+    {
+     "id": "r53",
+     "text": "but not compatible with Japanese and Korean fonts.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774413900"
+    },
+    {
+     "id": "r73",
+     "text": "Without knowing what's causing the readability issues this will just be bikeshedding.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-779597556"
+    },
+    {
+     "id": "r23",
+     "text": "when you optimized the size in the 2nd PR (https://github.com/excalidraw/excalidraw/pull/400), it broke the font",
+     "url": "https://github.com/excalidraw/excalidraw/issues/469#issuecomment-582813617"
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "More font choices cut against the product's core philosophy of few options: users should draw, not spend effort choosing fonts (paradox of choice).",
+   "quotes": [
+    {
+     "id": "r8",
+     "text": "The goal with excalidraw is to keep things with few options as possible to avoid the paradox of choice",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+    },
+    {
+     "id": "r8",
+     "text": "I want people to just draw rather than spending mental energy thinking what is the exact font they want to use",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+    },
+    {
+     "id": "r11",
+     "text": "Yes I also agree to keep it to 3 different fonts and changing the names.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051022"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "When asked, early proposers could not name concrete fonts or use cases; a cheaper fix (relabelling fonts by purpose) satisfied them.",
+   "quotes": [
+    {
+     "id": "r10",
+     "text": "No I don't have any useful example or real use cases to add more fonts.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031398"
+    },
+    {
+     "id": "r9",
+     "text": "What would be useful is to change the labels to why we are using those fonts rather than the font names.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031013"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "The maintainers have repeatedly said no to a font selector and custom fonts in the main app, and chose to improve the existing font (Virgil) instead.",
+   "quotes": [
+    {
+     "id": "r40",
+     "text": "We are not planning on adding a font selector or changing the default font at the moment.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/1520#issuecomment-677919472"
+    },
+    {
+     "id": "r88",
+     "text": "However the support for adding custom fonts to the app seems to be out of scope.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-802102088"
+    },
+    {
+     "id": "r83",
+     "text": "We're not closing the door to offering other fonts in the future, but for now we're sticking with Virgil",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786534331"
+    },
+    {
+     "id": "r113",
+     "text": "we might support this in npm package so host apps could user their custom fonts but I am not sure if we would want to introduce in Excalidraw App",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179531854"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "Bundled fonts cost performance, especially CJK fonts, which are very large and would need lazy loading.",
+   "quotes": [
+    {
+     "id": "r123",
+     "text": "There are too many CJK fonts, it may take 5M-20M to store and transfer. This will slow down the loading speed of the website.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435474633"
+    },
+    {
+     "id": "r31",
+     "text": "The font would have to be lazyloaded (how big are these fonts?).",
+     "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-610267213"
+    }
+   ],
+   "people": 2
+  }
+ ],
+ "for": [
+  {
+   "claim": "Non-Latin scripts (Chinese, Japanese, Korean, Arabic, Hebrew) are the most persistent and widespread demand, because the handwritten font does not cover them and the fallback clashes with the hand-drawn look.",
+   "quotes": [
+    {
+     "id": "r110",
+     "text": "Currently it is mechanical Chinese and hand-drawn wireframe, which looks very discordant",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5259"
+    },
+    {
+     "id": "r135",
+     "text": "It looks too standard and basic, which doesn't go well with the hand-drawn aesthetic.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-1650544514"
+    },
+    {
+     "id": "r132",
+     "text": "There has been lot of requests to support handwritten font in different languages eg Chinese, Japanese, Arabic and more",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6679"
+    },
+    {
+     "id": "r118",
+     "text": "The Virgil font is does not support non-latin unicode characters.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5633"
+    },
+    {
+     "id": "r89",
+     "text": "At this stage, because Chinese does not adapt to handwritten fonts, I feel very uncomfortable",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3510"
+    }
+   ],
+   "people": 5
+  },
+  {
+   "claim": "Readability and accessibility: the default handwritten font is hard to read for some users, including people with dyslexia and non-native readers.",
+   "quotes": [
+    {
+     "id": "r102",
+     "text": "My dyslexia makes it really difficult for me to read it.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4206"
+    },
+    {
+     "id": "r41",
+     "text": "we've received recurring feedback that it can be hard to read.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945"
+    },
+    {
+     "id": "r107",
+     "text": "Why do they use this terrible hard to read hand written font for a complicated technical documentation",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4206#issuecomment-1046202285"
+    },
+    {
+     "id": "r170",
+     "text": "The current font is not readable at all",
+     "url": "https://github.com/excalidraw/excalidraw/issues/7998"
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "Users are already working around the limit with forks, Chrome extensions and patched font files, which shows real demand and also splits the user base.",
+   "quotes": [
+    {
+     "id": "r129",
+     "text": "我做了一個 Chrome extension 可以更換自己想要的字體",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1538371018"
+    },
+    {
+     "id": "r168",
+     "text": "my fork version support you to custom your favorite fonts",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2016422441"
+    },
+    {
+     "id": "r124",
+     "text": "I ended up compiling an offline version on Docker and simply replacing the Virgil ttf files",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435518653"
+    },
+    {
+     "id": "r122",
+     "text": "I have zero programming knowledge and just going through trial and error.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1434443811"
+    }
+   ],
+   "people": 3
+  }
+ ],
+ "unknowns": [
+  "How many users actually want a general font picker, as opposed to having one specific problem fixed (non-Latin script support, readability)? Language-specific fallback fonts might meet most of the demand without a picker.",
+  "Does a larger font menu actually hurt casual users through decision fatigue, or is the paradox-of-choice concern untested?",
+  "What would bundled fonts cost in load time and bundle size (especially CJK), and can lazy loading or subsetting make that acceptable?",
+  "How would custom or extra fonts behave in collaboration, export, and opening a file on another instance where the font is missing? What is the fallback, and does the schema need to change?",
+  "Is the request aimed at the hosted app, Excalidraw+, or the embeddable npm package/API? These may need different answers."
+ ],
+ "checks": {
+  "quotesReturned": 47,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "people"
+}

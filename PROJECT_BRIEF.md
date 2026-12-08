@@ -201,3 +201,6 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-08 | Skipped the Day 2 manual test for now and started building | User asked to start development |
 | 2026-12-08 | App uses only before-decision records; comments edited after the decision date are excluded | Stops later information leaking in |
 | 2026-12-08 | Post-launch complaints (Day 2 step 1) were written by Claude, not the owner, before any test output | Owner asked Claude to do the reading; limitation: the same assistant runs and scores the test and knows Excalidraw's history |
+| 2026-12-08 | Day 5 run as six fresh Claude sessions (tool and plain prompt per feature), outputs checked by the app's quote code | No API key in the cloud environment; same prompt and check as the app |
+| 2026-12-08 | Day 2 by-hand test covered by the Day 5 image cropping tool run | Same before-decision records in a fresh session; it raised points not in the complaints list |
+| 2026-12-08 | Day 5 result: tool and plain prompt each warned about 4 of 14 later complaints (plus 5 and 6 partly); tool had 0 failed quotes, plain 1 | See day5/RESULTS.md; matching done by Claude |

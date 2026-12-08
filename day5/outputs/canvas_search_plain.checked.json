@@ -1,0 +1,182 @@
+{
+ "against": [
+  {
+   "claim": "Highlighting matches on a canvas-rendered app is the hard part, and some people expect performance or complexity costs.",
+   "quotes": [
+    {
+     "id": "r6",
+     "text": "the hardest point I see, is to highlight the searched text",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-722538236"
+    },
+    {
+     "id": "r33",
+     "text": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6492#issuecomment-1537368809"
+    },
+    {
+     "id": "r35",
+     "text": "sometimes it takes users to near by matched content and sometimes don't",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1595823260"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Scope creep is a risk: requests have grown to fuzzy and stemmed search, search by color, cross-document search and OCR or vector search, and people disagree on which of these matter.",
+   "quotes": [
+    {
+     "id": "r16",
+     "text": "I'm not sure on the value of doing any fuzzy searching, sounds really hard to do in a localised way.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125445164"
+    },
+    {
+     "id": "r44",
+     "text": "an option to find text with colors used on the whiteboard",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719651724"
+    },
+    {
+     "id": "r52",
+     "text": "Currently, I am doing vector search over OCR texts of all images on the canvas",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1906062454"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Workarounds exist (searching the source file, SVG export, a userscript, a plugin), which lowers the urgency.",
+   "quotes": [
+    {
+     "id": "r3",
+     "text": "I've a workaround for that (by doing a text search in the source file)",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+    },
+    {
+     "id": "r51",
+     "text": "I have been exporting the image as SVG and using browser's search feature to search on SVG.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1849004855"
+    },
+    {
+     "id": "r53",
+     "text": "Any who need search feature can use this Tampermonkey script.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-2306974364"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "There is little UI space, especially on mobile, so a visible search button is unlikely. That limits the feature to a hidden shortcut, and mobile users, who asked for it, would struggle to find it.",
+   "quotes": [
+    {
+     "id": "r4",
+     "text": "I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718990010"
+    },
+    {
+     "id": "r3",
+     "text": "It's especially useful on my phone (therefore I would like a search icon)",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "Maintainers have questioned how valuable it is for a whiteboard tool and at one point marked it out of scope.",
+   "quotes": [
+    {
+     "id": "r2",
+     "text": "I like the idea.. not sure how useful it is though",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+    },
+    {
+     "id": "r7",
+     "text": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-723490210"
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "The core version is fairly cheap and well understood (exact match, scroll into view, next/previous), contributors have prototypes ready, and a maintainer later backed it.",
+   "quotes": [
+    {
+     "id": "r11",
+     "text": "finding and scrolling to target text element position is easy",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-878237367"
+    },
+    {
+     "id": "r16",
+     "text": "I think exact text search (like the browser find) is 95% of the use case.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125445164"
+    },
+    {
+     "id": "r22",
+     "text": "I hacked together a prototype quickly (#5435)",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1183515041"
+    },
+    {
+     "id": "r50",
+     "text": "I have created my changes as a pull request at #7300.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1815499414"
+    },
+    {
+     "id": "r9",
+     "text": "we may as well start with the support here.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-877849604"
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "On large, text-heavy or collaborative boards, people cannot find content and have to pan around by hand.",
+   "quotes": [
+    {
+     "id": "r18",
+     "text": "I had to drag the canvas many times and had to check out each element to find out the one I want.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5342"
+    },
+    {
+     "id": "r15",
+     "text": "Our white boards get _massive_.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+    },
+    {
+     "id": "r24",
+     "text": "With huge and text-heavy whiteboards, you sometimes forget where a certain piece of text is located.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6066"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Search also helps users check whether something already exists on the board, not only navigate to it.",
+   "quotes": [
+    {
+     "id": "r5",
+     "text": "I'm mapping lots of named entities - it isn't possible to see if I've added something already.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-719914072"
+    },
+    {
+     "id": "r3",
+     "text": "I can check if I have certain things in my map/diagram",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+    }
+   ],
+   "people": 2
+  }
+ ],
+ "unknowns": [
+  "How many users actually have boards large enough to need search. The feedback comes from a vocal subset, and there is no usage data.",
+  "Whether mobile users can be served without a visible button, given the UI space limit.",
+  "Whether exact match is enough or fuzzy or stemmed search is needed, and how fuzzy search would behave in languages other than English.",
+  "How to highlight a match inside long or wrapped text without hurting rendering performance.",
+  "Whether taking over Cmd/Ctrl+F will annoy users who rely on native browser find for the rest of the UI."
+ ],
+ "checks": {
+  "quotesReturned": 31,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "people"
+}

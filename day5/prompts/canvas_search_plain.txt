@@ -1,0 +1,225 @@
+Here is a product idea and some user feedback about the product.
+
+Idea: Add search to the canvas: let users find text in their drawing and jump to it.
+Feedback: [
+ {
+  "id": "r1",
+  "text": "Is it possible to add a search feature to center a map/sketch on a certain text label. And show the results similar as browsers do so that you can jump to the previous or next result? (see the attached example)\r\n![Screenshot_20201028-204457](https://user-images.githubusercontent.com/63105006/97488932-3400fe80-195f-11eb-8f5c-ee98b3c961a5.png)\r\n "
+ },
+ {
+  "id": "r2",
+  "text": "As a hidden feature on Cmd+F (or Ctrl+F) like GitHub does it.. but nothing visual to invoke it.\r\n\r\nI like the idea.. not sure how useful it is though"
+ },
+ {
+  "id": "r3",
+  "text": "It's especially useful on my phone (therefore I would like a search icon) because I can then center the map/diagram I'm working on correctly to the right place. Another use case is that I can check if I have certain things in my map/diagram although I've a workaround for that (by doing a text search in the source file).\r\n\r\nNote: I use excalidraw for maps and diagrams which can be big and contains lot's of text labels."
+ },
+ {
+  "id": "r4",
+  "text": "While exposing this under `Cmd/Ctrl+F` is plausible, I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already (even if we had space for, we must be vigilant with introducing more UI controls)."
+ },
+ {
+  "id": "r5",
+  "text": "+1\r\n\r\nI'm mapping lots of named entities - it isn't possible to see if I've added something already."
+ },
+ {
+  "id": "r6",
+  "text": "The basic concept is not that complicated to implement.\r\nHowever the hardest point I see, is to highlight the searched text. Maybe it's enough to just center the text element and to give some border color to it."
+ },
+ {
+  "id": "r7",
+  "text": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram."
+ },
+ {
+  "id": "r8",
+  "text": "Currently I have a pretty big diagram and I am looking for an ability to quickly search for a given text but I am unable to find a way.\r\n\r\nThe browser search(Cmd/Ctrl + f) isn't helping.\r\n\r\nIs there a way to do so in Excalidraw?"
+ },
+ {
+  "id": "r9",
+  "text": "Not currently. Similar feature is planned for http://plus.excalidraw.com/, but we may as well start with the support here.\r\n\r\nI imagine we can hijack `cmd/ctrl-f` since there's not much keeping the native browser behavior."
+ },
+ {
+  "id": "r10",
+  "text": "Sure.\r\n\r\nNot sure how easy or difficult it is to search for a text on the canvas. But I am eagerly looking forward to this feature."
+ },
+ {
+  "id": "r11",
+  "text": "This feature would consist of 3 things:\r\n\r\n1. Search for match across elements' texts\r\n\r\n\tDifficulty: **easy** to **medium** depending on whether we want to lexemize the tokens so that e.g. searching for `catch` matches `caught` (if so, we'll likely want to use a search library for this).\r\n\r\n2. Build a search dialog\r\n\r\n\tDifficulty: **medium**\r\n\r\n3. Support highlighting matches on canvas and scrolling them into view\r\n\r\n\tDifficulty: **medium** (finding and scrolling to target text element position is easy. ~~Finding exact position and dimensions of matched word may not be easy~~ Actually, for highlighting we'll want to do it as a step during rendering of the text elements themselves, not as an additional pass on top. As such, it shouldn't be that hard)."
+ },
+ {
+  "id": "r12",
+  "text": "@dwelle can I take this one? "
+ },
+ {
+  "id": "r13",
+  "text": "Sure thing!\r\n\r\nLet's implement it in stages, even if we end up doing it in one PR.\r\n\r\nFor (1) I'd use something like https://github.com/bvaughn/js-search (he suggests using https://github.com/jedp/porter-stemmer for stemming). Both lightweight, but we can put them in conjunction with our implem code into a module that we dynamically import once user starts to search.\r\n\r\nOnce that's done we can discuss next steps. Thoughts?"
+ },
+ {
+  "id": "r14",
+  "text": "Sounds good! No questions right now - I'll reach out if something comes up "
+ },
+ {
+  "id": "r15",
+  "text": "This is particularly useful for people working in a collaborative environment. I don't always know what's been added and it's much easier to do a fast search than to scroll around.  Our white boards get _massive_."
+ },
+ {
+  "id": "r16",
+  "text": "I'm not sure on the value of doing any fuzzy searching, sounds really hard to do in a localised way. What's the use case for that? I think exact text search (like the browser find) is 95% of the use case."
+ },
+ {
+  "id": "r17",
+  "text": "we can start with plain search and improve on later. But fuzzy/fulltext search shouldn't be hard either way, once we nail down the plumbing and UI stuff."
+ },
+ {
+  "id": "r18",
+  "text": "I had built a large canvas with many elements on it. And I was frustrated when I tried to locate an element by specific text content. Because I had to drag the canvas many times and had to check out each element to find out the one I want.\r\nSo, is there any thing like a search box where I can type some text to search my desirable element on the canvas?"
+ },
+ {
+  "id": "r19",
+  "text": "Hi @vwagen 👋🏻\r\nCurrently we don't have any such feature but this is definitely in the discussion . Closing this in favour of https://github.com/excalidraw/excalidraw/issues/3826"
+ },
+ {
+  "id": "r20",
+  "text": "> Hi @vwagen 👋🏻 Currently we don't have any such feature but this is definitely in the discussion . Closing this in favour of #3826\r\n\r\n\r\nGot it! Thanks so much.\r\n\r\n"
+ },
+ {
+  "id": "r21",
+  "text": "As far as I know, fuzzy search is useful in two cases:\r\n\r\n1. to tolerate typos and capitalization, e.g. \"excaldraw\" would match \"Excalidraw\"\r\n2. to query with non-exact phrases, e.g. \"search text\" would match \"Ability to search for a text\"\r\n\r\nAnd these are helpful for people who are using Excalidraw not just for casual drawing, but also to jot down thoughts and drawings that they're going to revisit later. (I'm one.)\r\n\r\nI used a fuzzy search library called [Fuse.js](https://fusejs.io/) in a project before, it achieves the two cases I describe and it's easy to use.\r\n\r\nOf course, exact text search is still viable when fuzzy search is present."
+ },
+ {
+  "id": "r22",
+  "text": "@dwelle I was thinking about text search and came across this. I hacked together a prototype quickly (#5435) that includes\r\n\r\n- `Ctrl/Cmd+F` to bring up a dialog\r\n- type to search and scroll matched text element into view\r\n- navigate between matched text elements with `Enter` or buttons\r\n- fuzzy search\r\n\r\nI'd love to hear what you think of it."
+ },
+ {
+  "id": "r23",
+  "text": "It would be very usefull, I always lose my diagrams in excalidraw and it's extremely difficult to find them..."
+ },
+ {
+  "id": "r24",
+  "text": "With huge and text-heavy whiteboards, you sometimes forget where a certain piece of text is located. In such situations, a full-text search would come to the rescue.\r\n\r\nTo initiate the text search, we could use the default keyboard shortcut in browsers (ctrl+f) or a dedicated button near the zoom and undo/redo buttons. When the text is found, the corresponding text field on the whiteboard should be centred (like shift+2 does).\r\n\r\nTo be sure, I'm not proposing to have a search function to search for saved whiteboards (by their title and description) in [Excalidraw Plus](https://plus.excalidraw.com/excalidraw-plus-vs-excalidraw), rather I'm speaking about the ability to search for text within an individual whiteboard, when editing it. Although, a global text search in the Excalidraw Plus interface for all saved whiteboards, showing the found text as a snippet for context, would be handy as well.\r\n\r\nEdit: Somehow I overlooked similar requests, linking them here for the sake of overview:\r\nhttps://github.com/excalidraw/excalidraw/pull/5435\r\nhttps://github.com/excalidraw/excalidraw/issues/3826"
+ },
+ {
+  "id": "r25",
+  "text": "I have implemented temporary solution for myself by syncing all the elements from all my documents into local database, then using LyraSearch to find relevant elements and then loading chosen document at needed position from database into active canvas."
+ },
+ {
+  "id": "r26",
+  "text": "@7flash Sounds interesting, but I'm afraid that your current workaround is too complicated for the use case of a normal Excalidraw user."
+ },
+ {
+  "id": "r27",
+  "text": "@zsviczian from https://github.com/zsviczian/obsidian-excalidraw-plugin did an awesome work implementing basic search functionality by means of custom tools. Huge thanks for that!\r\n\r\nI wonder if this feature could be transferred to Excalidraw as well, since on large whiteboards you might easily forget where you've mentioned certain things and a search function would come very handy in such situations.\r\n\r\nThe current search implementation in the Obsidian plugin shows all results at once, which can be overwhelming on bigger whiteboards, because all the results are so zoomed out to fit on the whole screen, so you can't really see the search results in detail. This could be solved by having a button and/or keyboard shortcut to jump to the next search result, like \"ctrl+g\" (which is commonly used in other apps for that), which will show only one search result zoomed in (like \"shift+2\" does now when an object is selected). Another press of \"ctrl+g\" should jump to the next search result and so on, while \"shift+ctrl+g\" would jump to the previous search result.\r\n\r\nIdeally, a pop-up should show the count of all search results, and when jumping from one result to another this count should change, like from 1/8 to 2/8 and so on."
+ },
+ {
+  "id": "r28",
+  "text": "Indeed, when switching in between search results, it should zoom into each one. Also particular result might be a very long text, and in this case it's important highlight the exact match line and column.\r\n\r\nIn my implementation, it's actually adding two temporary text elements \">\" and \"<\" at the position of match. What do you think could be better highlighing solution?\r\n\r\nAlso, in my case, search is triggered by selecting any text element and pressing search hotkey, that triggers search across elements content of selected element as a search phrase. Do you think it's viable alternative to normally entering search phrase to input field?"
+ },
+ {
+  "id": "r29",
+  "text": "> In my implementation, it's actually adding two temporary text elements \">\" and \"<\" at the position of match. What do you think could be better highlighing solution?\r\n\r\nMaybe just a simple yellow overlay would be enough, something like:\r\n![grafik](https://user-images.githubusercontent.com/1245718/230713910-a45103eb-7efd-4aae-9baa-48be9f0c7c16.png)\r\n\r\n> Also, in my case, search is triggered by selecting any text element and pressing search hotkey, that triggers search across elements content of selected element as a search phrase. Do you think it's viable alternative to normally entering search phrase to input field?\r\n\r\nI think both are valid and useful ways to search, i.e. either press a hotkey and then type your search query or select one or several words in a text element and then press the hotkey to initiate the search (if I understood you correctly)."
+ },
+ {
+  "id": "r30",
+  "text": "Yeah that makes. In my implementation though there is no search text field at all. Just type a search query as a new text element, select it and press hotkey."
+ },
+ {
+  "id": "r31",
+  "text": "> \r\n\r\nWhich makes sense in the context of another feature I was building,  - Command Palletes, inspired by AoE4 hotkeys. I found it convenient to apply different commands such as search or OpenAI query directly to selected elements with hotkeys."
+ },
+ {
+  "id": "r32",
+  "text": "`command + f` appears to not work. It would be nice to see text highlighted when searching. Bonus points if we can navigate to the text."
+ },
+ {
+  "id": "r33",
+  "text": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels, there is a workaround of setting elements off screen and searching, but would def impact performance!"
+ },
+ {
+  "id": "r34",
+  "text": "The search would be going through all text elements `text` attribute and depending on whether we want to allow fuzzy search (for which we can use a library). However we will need to highlight the search results in some way for which we can use element's position and scroll to that element in canvas.\r\n\r\nclosing this as duplicate of https://github.com/excalidraw/excalidraw/issues/3826 and there were multiple draft PRs for the same, one of them - https://github.com/excalidraw/excalidraw/pull/4570 so we can pick it up from there"
+ },
+ {
+  "id": "r35",
+  "text": "@dwelle @ad1992 I'm currently working on this sometimes it takes users to near by matched content and sometimes don't so I'm looking into it"
+ },
+ {
+  "id": "r36",
+  "text": "It would be nice to have `Search...` tool in order to find proper text on the graph."
+ },
+ {
+  "id": "r37",
+  "text": "@chris-bor do you mean searching text on the canvas similar to https://github.com/excalidraw/excalidraw/issues/3826 ?"
+ },
+ {
+  "id": "r38",
+  "text": "@ad1992 Yes, that's exactly what I mean :+1: "
+ },
+ {
+  "id": "r39",
+  "text": "Alright closing this issue in favour of #3826 "
+ },
+ {
+  "id": "r40",
+  "text": "I feel if we have find option within canvas so it will be easy to find out where we have written text"
+ },
+ {
+  "id": "r41",
+  "text": "I am interested to contribute to integrate the search functionality as i had developed it already.\nCan I get an opportunity here.  "
+ },
+ {
+  "id": "r42",
+  "text": "@EswaraSatya According to the [Contributing](https://docs.excalidraw.com/docs/introduction/contributing) documentation, you could to open a pull request for your implementation, and try to contact an Excalidraw developer to discuss how to merge it."
+ },
+ {
+  "id": "r43",
+  "text": "See https://github.com/excalidraw/excalidraw/issues/3826"
+ },
+ {
+  "id": "r44",
+  "text": "> I am interested to contribute to integrate the search functionality as i had developed it already. Can I get an opportunity here.\r\n\r\n@EswaraSatya an additional feature could be an option to find text with colors used on the whiteboard to be able f.i. to search for red text."
+ },
+ {
+  "id": "r45",
+  "text": "Hi,\r\n\r\nIt means user can able to search the text which is red in color on the\r\nwhite board if I am not wrong\r\n\r\nThanks,\r\nEswara Satya\r\n\r\nOn Thu, Sep 14, 2023, 8:44 PM sojusnik ***@***.***> wrote:\r\n\r\n> I am interested to contribute to integrate the search functionality as i\r\n> had developed it already. Can I get an opportunity here.\r\n>\r\n> @EswaraSatya <https://github.com/EswaraSatya> an additional feature could\r\n> be an option to find text with colors used on the whiteboard to be able\r\n> f.i. to search for red text.\r\n>\r\n> —\r\n> Reply to this email directly, view it on GitHub\r\n> <https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719651724>,\r\n> or unsubscribe\r\n> <https://github.com/notifications/unsubscribe-auth/AYFGKBSBS2B4KRIRFCHTGOTX2MNN3ANCNFSM5AFSNCQA>\r\n> .\r\n> You are receiving this because you were mentioned.Message ID:\r\n> ***@***.***>\r\n>\r\n"
+ },
+ {
+  "id": "r46",
+  "text": "> It means user can able to search the text which is red in color on the white board if I am not wrong\r\n\r\nThis is the idea :)\r\n\r\nThis would allow to not only search for text, but also for text written in a certain color, that is used on the whiteboard."
+ },
+ {
+  "id": "r47",
+  "text": "Yes,\r\nThat's make sense to me now.\r\n\r\nWhere I can start with can you just help me out\r\n\r\nOn Thu, Sep 14, 2023, 9:21 PM sojusnik ***@***.***> wrote:\r\n\r\n> It means user can able to search the text which is red in color on the\r\n> white board if I am not wrong\r\n>\r\n> This is the idea :)\r\n>\r\n> This would allow to not only search for text, but also for text written in\r\n> a certain color, that is used on the whiteboard.\r\n>\r\n> —\r\n> Reply to this email directly, view it on GitHub\r\n> <https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719717088>,\r\n> or unsubscribe\r\n> <https://github.com/notifications/unsubscribe-auth/AYFGKBSWJIOJNFNWUDKEKILX2MRZXANCNFSM5AFSNCQA>\r\n> .\r\n> You are receiving this because you were mentioned.Message ID:\r\n> ***@***.***>\r\n>\r\n"
+ },
+ {
+  "id": "r48",
+  "text": "Hi, \n\nI am wondering that whether someone is on this one? Seems to be an important feature but missing. \n\nI hacked it a bit, and below is the result\n![Image](https://github.com/excalidraw/excalidraw/assets/499599/db9bb808-fe77-489d-858b-fbb103d2c79c)\n\nIf this seems to be good enough, I can clean it up and create PRs. If so please just assign to me."
+ },
+ {
+  "id": "r49",
+  "text": "@liyu1981 That looks A W E S O M E !!!"
+ },
+ {
+  "id": "r50",
+  "text": "I have created my changes as a pull request at #7300. I do not mind either mine or @dragonman225 's effort to be merged, but if this needs me, just @ me. "
+ },
+ {
+  "id": "r51",
+  "text": "Search on excalidraw is needed especially for large text based illustrations of systems.\r\n\r\nAs a workaround, I have been exporting the image as SVG and using browser's search feature to search on SVG."
+ },
+ {
+  "id": "r52",
+  "text": "Currently, I am doing vector search over OCR texts of all images on the canvas, saved in sqlite-vss"
+ },
+ {
+  "id": "r53",
+  "text": "https://gist.github.com/CuberL/1dce8600f0f7e59c8b7f5b8690a0997f\r\n\r\nAny who need search feature can use this Tampermonkey script."
+ }
+]
+
+What are the main reasons not to build this, and the main reasons to build it? Quote the feedback where it helps.
+Return JSON:
+{
+  "against": [{"claim": "", "quotes": [{"id": "", "text": ""}]}],
+  "for": [{"claim": "", "quotes": [{"id": "", "text": ""}]}],
+  "unknowns": [""]
+}

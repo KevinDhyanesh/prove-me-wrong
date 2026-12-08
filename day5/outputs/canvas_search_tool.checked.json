@@ -1,0 +1,182 @@
+{
+ "against": [
+  {
+   "claim": "Users want it done differently: put it behind a hidden Cmd/Ctrl+F shortcut with no visible UI button, especially on mobile where space is tight. This conflicts with the user who specifically asked for a search icon on their phone.",
+   "quotes": [
+    {
+     "id": "r4",
+     "text": "While exposing this under `Cmd/Ctrl+F` is plausible, I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already (even if we had space for, we must be vigilant with introducing more UI controls).",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718990010"
+    },
+    {
+     "id": "r2",
+     "text": "As a hidden feature on Cmd+F (or Ctrl+F) like GitHub does it.. but nothing visual to invoke it.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+    },
+    {
+     "id": "r3",
+     "text": "It's especially useful on my phone (therefore I would like a search icon) because I can then center the map/diagram I'm working on correctly to the right place.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Implementation risk, not lack of demand: highlighting matches and reliably jumping to them on a pixel-rendered canvas is described as the hard part, and one in-progress implementation did not always navigate correctly.",
+   "quotes": [
+    {
+     "id": "r6",
+     "text": "However the hardest point I see, is to highlight the searched text.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-722538236"
+    },
+    {
+     "id": "r33",
+     "text": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels, there is a workaround of setting elements off screen and searching, but would def impact performance!",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6492#issuecomment-1537368809"
+    },
+    {
+     "id": "r35",
+     "text": "sometimes it takes users to near by matched content and sometimes don't so I'm looking into it",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1595823260"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users want it done differently on match behavior: there is disagreement on exact versus fuzzy search, plus extra asks like searching by text color and searching across all saved whiteboards, so 'find text' as described may not match every expectation.",
+   "quotes": [
+    {
+     "id": "r16",
+     "text": "I think exact text search (like the browser find) is 95% of the use case.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125445164"
+    },
+    {
+     "id": "r21",
+     "text": "to tolerate typos and capitalization, e.g. \"excaldraw\" would match \"Excalidraw\"",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1179551604"
+    },
+    {
+     "id": "r46",
+     "text": "This would allow to not only search for text, but also for text written in a certain color, that is used on the whiteboard.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719717088"
+    },
+    {
+     "id": "r24",
+     "text": "Although, a global text search in the Excalidraw Plus interface for all saved whiteboards, showing the found text as a snippet for context, would be handy as well.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6066"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Workarounds exist (weak evidence against): some users get by with searching the source file, exporting to SVG, or a userscript. These look clumsy, and one is explicitly called too complicated for normal users.",
+   "quotes": [
+    {
+     "id": "r51",
+     "text": "As a workaround, I have been exporting the image as SVG and using browser's search feature to search on SVG.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1849004855"
+    },
+    {
+     "id": "r53",
+     "text": "Any who need search feature can use this Tampermonkey script.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-2306974364"
+    },
+    {
+     "id": "r26",
+     "text": "@7flash Sounds interesting, but I'm afraid that your current workaround is too complicated for the use case of a normal Excalidraw user.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1372002084"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users do not want this (weak): a maintainer called it out of scope and low priority for a whiteboard, and one commenter doubted its usefulness. This is the only direct 'not needed' evidence, and it is outweighed by later discussion in the same feedback.",
+   "quotes": [
+    {
+     "id": "r7",
+     "text": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-723490210"
+    },
+    {
+     "id": "r2",
+     "text": "I like the idea.. not sure how useful it is though",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "On large, text-heavy canvases, finding text by hand is painful, and the browser's own find does not work on the canvas.",
+   "quotes": [
+    {
+     "id": "r18",
+     "text": "Because I had to drag the canvas many times and had to check out each element to find out the one I want.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5342"
+    },
+    {
+     "id": "r8",
+     "text": "The browser search(Cmd/Ctrl + f) isn't helping.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826"
+    },
+    {
+     "id": "r15",
+     "text": "Our white boards get _massive_.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Demand keeps coming back: duplicate requests were merged into one issue, a maintainer later backed starting it, and several contributors built prototypes.",
+   "quotes": [
+    {
+     "id": "r9",
+     "text": "Not currently. Similar feature is planned for http://plus.excalidraw.com/, but we may as well start with the support here.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-877849604"
+    },
+    {
+     "id": "r39",
+     "text": "Alright closing this issue in favour of #3826",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6758#issuecomment-1641544890"
+    },
+    {
+     "id": "r48",
+     "text": "Seems to be an important feature but missing.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1813856852"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users need search to check whether something is already on the board, especially when collaborating.",
+   "quotes": [
+    {
+     "id": "r5",
+     "text": "I'm mapping lots of named entities - it isn't possible to see if I've added something already.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-719914072"
+    },
+    {
+     "id": "r15",
+     "text": "I don't always know what's been added and it's much easier to do a fast search than to scroll around.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+    }
+   ],
+   "people": 2
+  }
+ ],
+ "unknowns": [
+  "How many distinct users want this: the feedback is a comment thread with duplicates and contributor chatter, so there are no usage numbers or vote counts.",
+  "Whether a hidden-shortcut-only version would serve mobile users, who asked for a visible icon.",
+  "Whether exact match is enough or fuzzy matching is needed: the feedback disagrees and has no data either way.",
+  "Why the earlier prototypes and PRs (r22, r48/r50) were not merged; the feedback does not say.",
+  "Whether r23 ('lose my diagrams') is about text inside a drawing or about finding whole diagrams, which would be a different feature."
+ ],
+ "checks": {
+  "quotesReturned": 23,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "people"
+}

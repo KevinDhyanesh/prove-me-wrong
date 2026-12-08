@@ -1,0 +1,192 @@
+{
+ "against": [
+  {
+   "claim": "Users want it done differently: much of the readability complaint is answered by improving or replacing the single handwritten default, not by offering more fonts to pick from.",
+   "quotes": [
+    {
+     "id": "r81",
+     "text": "Like @wietsevenema said, can't we just collaborate with the author to improve the readability of Virgil? It's so cool...",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782930751"
+    },
+    {
+     "id": "r79",
+     "text": "Another idea: can we improve Virgil?",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781450043"
+    },
+    {
+     "id": "r52",
+     "text": "Also, from a new user perspective, I don't see the point for proposing two handwritten fonts.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774309167"
+    },
+    {
+     "id": "r83",
+     "text": "We're not closing the door to offering other fonts in the future, but for now we're sticking with Virgil ❤️.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786534331"
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "Users do not want this (maintainer stance): a wider font choice is seen as harmful because it adds choice overhead; the product goal is few options so people just draw.",
+   "quotes": [
+    {
+     "id": "r8",
+     "text": "The goal with excalidraw is to keep things with few options as possible to avoid the paradox of choice ( https://en.m.wikipedia.org/wiki/The_Paradox_of_Choice ). I want people to just draw rather than spending mental energy thinking what is the exact font they want to use",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+    },
+    {
+     "id": "r40",
+     "text": "We are not planning on adding a font selector or changing the default font at the moment.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/1520#issuecomment-677919472"
+    },
+    {
+     "id": "r88",
+     "text": "However the support for adding custom fonts to the app seems to be out of scope.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-802102088"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users do not want this: when asked for concrete use cases, the requester had none, and others agreed to keep three fonts and only relabel them.",
+   "quotes": [
+    {
+     "id": "r10",
+     "text": "No I don't have any useful example or real use cases to add more fonts.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031398"
+    },
+    {
+     "id": "r11",
+     "text": "Yes I also agree to keep it to 3 different fonts and changing the names.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051022"
+    },
+    {
+     "id": "r9",
+     "text": "What would be useful is to change the labels to why we are using those fonts rather than the font names.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031013"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users want it done differently: the non-Latin language need could be met by automatic fallback fonts rather than a manual picker.",
+   "quotes": [
+    {
+     "id": "r56",
+     "text": "We need to have fall back fonts for other languages anyway.. regardless of the font we choose.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774650813"
+    },
+    {
+     "id": "r27",
+     "text": "We could always add a fallback font in our font stack for the Korean characters.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607801374"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "Shipping many bundled fonts has a real cost: CJK font files are large and would slow loading, which argues against simply adding more built-in fonts.",
+   "quotes": [
+    {
+     "id": "r123",
+     "text": "The cost of embedding font files is very high. There are too many CJK fonts, it may take 5M-20M to store and transfer. This will slow down the loading speed of the website.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435474633"
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "Users repeatedly ask directly for more fonts or more font flexibility, saying the current set is not enough.",
+   "quotes": [
+    {
+     "id": "r99",
+     "text": "Really need this feature",
+     "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-910114655"
+    },
+    {
+     "id": "r101",
+     "text": "Can we add more fonts?",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4078"
+    },
+    {
+     "id": "r109",
+     "text": "the three default fonts are not enough for my needs.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5245"
+    },
+    {
+     "id": "r112",
+     "text": "The ability to use Google Fonts, for example, would be great.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179512334"
+    },
+    {
+     "id": "r150",
+     "text": "It would be great to have have more fonts out of the box:",
+     "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1910179309"
+    }
+   ],
+   "people": 5
+  },
+  {
+   "claim": "Speakers of non-Latin languages need handwritten fonts for their scripts; the current fonts clash with the hand-drawn style, and Chinese is the most requested.",
+   "quotes": [
+    {
+     "id": "r110",
+     "text": "Please support Chinese handwritten fonts",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5259"
+    },
+    {
+     "id": "r120",
+     "text": "Chinese fonts are too formal, hope to support custom fonts",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6095"
+    },
+    {
+     "id": "r135",
+     "text": "It looks too standard and basic, which doesn't go well with the hand-drawn aesthetic.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-1650544514"
+    },
+    {
+     "id": "r132",
+     "text": "`Chinese` is requested the most so we can start with supporting Chinese",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6679"
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "Demand is strong enough that users built workarounds (forks, a Chrome extension) to change fonts, and the team later said it was looking into it.",
+   "quotes": [
+    {
+     "id": "r129",
+     "text": "我做了一個 Chrome extension 可以更換自己想要的字體",
+     "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1538371018"
+    },
+    {
+     "id": "r168",
+     "text": "@blackPeppper my fork version support you to custom your favorite fonts, detail in: [https://github.com/hulkbig/excalidraw-zh](https://github.com/hulkbig/excalidraw-zh)",
+     "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2016422441"
+    },
+    {
+     "id": "r154",
+     "text": "But we're looking into this.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1983612111"
+    }
+   ],
+   "people": 3
+  }
+ ],
+ "unknowns": [
+  "Whether users want a picker of more built-in fonts specifically, or would be satisfied by custom/user-supplied fonts, an embedding API, or automatic language fallback; requests mix all of these.",
+  "How many distinct users ask for this; several records are duplicates or repeated self-promotion of one fork (r155-r165), so volume is hard to judge.",
+  "Whether a better default font (readability, dyslexia complaints in r102, r107, r170) would remove most of the demand; the feedback does not show what 'Improvements coming!' (r171) refers to.",
+  "The stance appears to change over time (r40 and r88 against, r154 'looking into this'); there are no dates, so the current position is unclear.",
+  "No evidence about whether more choice actually slows users down, which is the main argument against."
+ ],
+ "checks": {
+  "quotesReturned": 25,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "people"
+}

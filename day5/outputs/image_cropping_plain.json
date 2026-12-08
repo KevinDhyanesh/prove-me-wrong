@@ -1,0 +1,91 @@
+{
+  "against": [
+    {
+      "claim": "Cropping can already be done outside Excalidraw. Users describe workarounds (re-screenshotting, or cropping in a photos app before pasting), so the gap is a matter of convenience rather than a blocker for most of them.",
+      "quotes": [
+        {"id": "r2", "text": "Right know I have to screenshot and clip it again and it may lose some of the original quality."},
+        {"id": "r15", "text": "I must crop them in my gallery/photos app and then paste them to excalidraw."}
+      ]
+    },
+    {
+      "claim": "Doing it properly is not trivial. The original image data has to stay intact, because one image can be shared by several elements with different crops. That means a new crop field on the element, clip-mask rendering, and a dedicated crop editor UI. All of this adds to the data model and to renderer complexity, and it has to be maintained.",
+      "quotes": [
+        {"id": "r8", "text": "We can't modify or duplicate the imageData because a single image can be shared by multiple elements on scene using different crops."},
+        {"id": "r8", "text": "For the `excalidrawImageElement` (in the `elements` array) itself, we'll store a `crop: [xOffset, yOffset, width, height]` or something like that."},
+        {"id": "r7", "text": "renderElement.drawElementOnCanvas also needs the original dimensions of the canvas before the crop started, as well as the cropped ratios"}
+      ]
+    },
+    {
+      "claim": "Finding a good, discoverable way to trigger cropping is a real UX problem. The first attempt (hijacking Alt+resize) was rejected, and a poor interaction could clash with existing resize behaviour.",
+      "quotes": [
+        {"id": "r7", "text": "My best thought was to hijack resizing; if you're holding ALT and you click the resize handles, it'll crop instead.  Something about that approach smells bad, but I don't know what."},
+        {"id": "r8", "text": "No, we shouldn't change the behavior of Alt. Besides it's not intuitive nor discoverable."}
+      ]
+    },
+    {
+      "claim": "Some of the image pain in the thread is really about compression and blurriness, not cropping. Cropping a heavily compressed image won't fix that, so image quality may be the higher-value problem for some users.",
+      "quotes": [
+        {"id": "r3", "text": "This will be a dead end endeavor for me if I can't paste a 4k image and make text annotations or draw on it."},
+        {"id": "r6", "text": "The images are being compressed. We can try improve the compression, as well as increasing the size limits. But let's open a new issue for this and keep this one just to image cropping"}
+      ]
+    },
+    {
+      "claim": "Most of the demand signal is low-effort +1s, with few detailed use cases. Volume alone overstates how strongly people need it, and how many would actually use it.",
+      "quotes": [
+        {"id": "r20", "text": "+1"},
+        {"id": "r22", "text": "+1, it's a nice-to-have feature!"}
+      ]
+    }
+  ],
+  "for": [
+    {
+      "claim": "This is sustained, broad demand over a long period (2021 to 2024+), with many independent requests and a duplicate issue merged in.",
+      "quotes": [
+        {"id": "r1", "text": "Support cropping images, either before or after importing them onto canvas."},
+        {"id": "r17", "text": "Closing in favor of #4236"},
+        {"id": "r34", "text": "This would be a great feature to have, hope the team can make this happen."}
+      ]
+    },
+    {
+      "claim": "The core workflow is pasting screenshots and photos, then annotating them. Leaving the app to crop is friction, and re-screenshotting can lose quality.",
+      "quotes": [
+        {"id": "r2", "text": "I usually paste a lot of screenshot clips or varied photos in quick succesion for reference."},
+        {"id": "r4", "text": "Cropping images would be the perfect addition, manipulating screenshots outside makes it cumbersome."},
+        {"id": "r12", "text": "As shown in the figure there are some area i want remove but no image cropping or resizing feature is there."}
+      ]
+    },
+    {
+      "claim": "Competitors already have it, and its absence causes churn or blocks wider adoption.",
+      "quotes": [
+        {"id": "r32", "text": "I switched from tldraw and I found out today that Excalidraw does not have image cropping. Back to tldraw I guess."},
+        {"id": "r29", "text": "Cropping is the only thing stopping me from using excalidraw for everything"},
+        {"id": "r4", "text": "Google slides or Figma convert the resizing points into lines when cropping is activated"}
+      ]
+    },
+    {
+      "claim": "There is a clear design direction and contributor energy: a working prototype, a maintainer-approved approach (a non-destructive crop field, a clip mask, and a sidebar button opening a Figma-like editor), and an open PR. This lowers both cost and risk.",
+      "quotes": [
+        {"id": "r7", "text": "I have this crudely working"},
+        {"id": "r8", "text": "We'll just put a button in the properties sidebar when the image is selected. It should enter a crop editor, similar to Figma's image crop editor."},
+        {"id": "r10", "text": "I opened PR https://github.com/excalidraw/excalidraw/pull/6517 for this."}
+      ]
+    },
+    {
+      "claim": "Users already expect familiar interaction patterns, such as double-clicking to crop, which makes the feature easy to learn if it follows those patterns.",
+      "quotes": [
+        {"id": "r15", "text": "double click the image and be able to crop it also, the way we do in Google Docs and elsewhere."},
+        {"id": "r33", "text": "I didn't know tldraw had that feature. In my opinion, they handle it the way it should be."}
+      ]
+    }
+  ],
+  "unknowns": [
+    "Whether cropping has already partly shipped. r30 thanks someone for a contribution and says crop can't be found in the command palette, and r27 asks whether it's available. Both suggest it may exist in some form or build, but this is unconfirmed.",
+    "What happened to PR #6517: whether it was merged, rejected or stalled, and why.",
+    "How many active users would actually crop images, as opposed to adding a +1. There is no usage data on how many images get pasted, or how often they are edited externally first.",
+    "Whether image compression and quality (r3, r5, r6) is a bigger pain than cropping, and whether it should be fixed first, since cropping a compressed image keeps the low quality.",
+    "How a crop should behave with export, copy/paste, collaboration sync, and older clients or file versions that don't understand a crop field.",
+    "Whether r13 (cropping file naming and suffixes) is about the same feature or about a different 'croppings' concept, such as an Obsidian plugin feature. It seems to be about something other than in-canvas image cropping.",
+    "Scope: whether users need only a rectangular crop, or also non-rectangular or masked crops, rotation, and resetting or undoing a crop later.",
+    "The size of the engineering and maintenance cost for the renderer, hit-testing, resizing a cropped image, and the crop editor UI."
+  ]
+}

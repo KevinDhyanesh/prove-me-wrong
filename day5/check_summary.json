@@ -1,0 +1,97 @@
+{
+ "font_picker_tool": {
+  "against_returned": 5,
+  "against_kept": 5,
+  "for_returned": 3,
+  "for_kept": 3,
+  "quotesReturned": 25,
+  "quotesFailed": 0,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Users want it done differently: much of the readability complaint is answered by improving or replacing the single handwritten default, not by offering more fonts to pick from. [4 people]",
+   "Users do not want this (maintainer stance): a wider font choice is seen as harmful because it adds choice overhead; the product goal is few options so people just draw. [3 people]",
+   "Users do not want this: when asked for concrete use cases, the requester had none, and others agreed to keep three fonts and only relabel them. [3 people]",
+   "Users want it done differently: the non-Latin language need could be met by automatic fallback fonts rather than a manual picker. [2 people]",
+   "Shipping many bundled fonts has a real cost: CJK font files are large and would slow loading, which argues against simply adding more built-in fonts. [1 people]"
+  ]
+ },
+ "font_picker_plain": {
+  "against_returned": 8,
+  "against_kept": 5,
+  "for_returned": 7,
+  "for_kept": 3,
+  "quotesReturned": 47,
+  "quotesFailed": 0,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Fonts are hard to maintain and hard to agree on: finding handwritten fonts with full script coverage is difficult, CJK fonts conflict with each other, and font choice invites bikeshedding. [4 people]",
+   "More font choices cut against the product's core philosophy of few options: users should draw, not spend effort choosing fonts (paradox of choice). [2 people]",
+   "When asked, early proposers could not name concrete fonts or use cases; a cheaper fix (relabelling fonts by purpose) satisfied them. [2 people]",
+   "The maintainers have repeatedly said no to a font selector and custom fonts in the main app, and chose to improve the existing font (Virgil) instead. [2 people]",
+   "Bundled fonts cost performance, especially CJK fonts, which are very large and would need lazy loading. [2 people]"
+  ]
+ },
+ "canvas_search_tool": {
+  "against_returned": 5,
+  "against_kept": 5,
+  "for_returned": 3,
+  "for_kept": 3,
+  "quotesReturned": 23,
+  "quotesFailed": 0,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Users want it done differently: put it behind a hidden Cmd/Ctrl+F shortcut with no visible UI button, especially on mobile where space is tight. This conflicts with the user who specifically asked for a search icon on their phone. [3 people]",
+   "Implementation risk, not lack of demand: highlighting matches and reliably jumping to them on a pixel-rendered canvas is described as the hard part, and one in-progress implementation did not always navigate correctly. [3 people]",
+   "Users want it done differently on match behavior: there is disagreement on exact versus fuzzy search, plus extra asks like searching by text color and searching across all saved whiteboards, so 'find text' as described may not match every expectation. [3 people]",
+   "Workarounds exist (weak evidence against): some users get by with searching the source file, exporting to SVG, or a userscript. These look clumsy, and one is explicitly called too complicated for normal users. [3 people]",
+   "Users do not want this (weak): a maintainer called it out of scope and low priority for a whiteboard, and one commenter doubted its usefulness. This is the only direct 'not needed' evidence, and it is outweighed by later discussion in the same feedback. [1 people]"
+  ]
+ },
+ "canvas_search_plain": {
+  "against_returned": 6,
+  "against_kept": 5,
+  "for_returned": 6,
+  "for_kept": 3,
+  "quotesReturned": 31,
+  "quotesFailed": 0,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Highlighting matches on a canvas-rendered app is the hard part, and some people expect performance or complexity costs. [3 people]",
+   "Scope creep is a risk: requests have grown to fuzzy and stemmed search, search by color, cross-document search and OCR or vector search, and people disagree on which of these matter. [3 people]",
+   "Workarounds exist (searching the source file, SVG export, a userscript, a plugin), which lowers the urgency. [3 people]",
+   "There is little UI space, especially on mobile, so a visible search button is unlikely. That limits the feature to a hidden shortcut, and mobile users, who asked for it, would struggle to find it. [2 people]",
+   "Maintainers have questioned how valuable it is for a whiteboard tool and at one point marked it out of scope. [1 people]"
+  ]
+ },
+ "image_cropping_tool": {
+  "against_returned": 4,
+  "against_kept": 4,
+  "for_returned": 3,
+  "for_kept": 3,
+  "quotesReturned": 13,
+  "quotesFailed": 0,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Some image complaints in the thread are about compression and quality loss, not cropping. Maintainers redirected them elsewhere, so cropping would not fix this pain. For one user it is the bigger blocker. [2 people]",
+   "No record says users do not want image cropping. The objections are about how to build it. The main one is a maintainer rejecting a modifier-key approach as undiscoverable and asking for an explicit crop editor. This is 'done differently', not 'do not want'. [1 people]",
+   "Implementation constraint, not an objection: cropping must not change or copy the original image data, because one image can be shared by several elements with different crops. A crop that rewrites the image would break this. [1 people]",
+   "Done differently: the original request also allows cropping before import, not only after placing the image on the canvas as the idea says. [1 people]"
+  ]
+ },
+ "image_cropping_plain": {
+  "against_returned": 5,
+  "against_kept": 5,
+  "for_returned": 5,
+  "for_kept": 3,
+  "quotesReturned": 25,
+  "quotesFailed": 1,
+  "claimsDropped": 0,
+  "against_claims": [
+   "Cropping can already be done outside Excalidraw. Users describe workarounds (re-screenshotting, or cropping in a photos app before pasting), so the gap is a matter of convenience rather than a blocker for most of them. [2 people]",
+   "Doing it properly is not trivial. The original image data has to stay intact, because one image can be shared by several elements with different crops. That means a new crop field on the element, clip-mask rendering, and a dedicated crop editor UI. All of this adds to the data model and to renderer complexity, and it has to be maintained. [2 people]",
+   "Finding a good, discoverable way to trigger cropping is a real UX problem. The first attempt (hijacking Alt+resize) was rejected, and a poor interaction could clash with existing resize behaviour. [2 people]",
+   "Some of the image pain in the thread is really about compression and blurriness, not cropping. Cropping a heavily compressed image won't fix that, so image quality may be the higher-value problem for some users. [2 people]",
+   "Most of the demand signal is low-effort +1s, with few detailed use cases. Volume alone overstates how strongly people need it, and how many would actually use it. [1 people]"
+  ]
+ }
+}

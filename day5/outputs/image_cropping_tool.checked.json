@@ -1,0 +1,124 @@
+{
+ "against": [
+  {
+   "claim": "Some image complaints in the thread are about compression and quality loss, not cropping. Maintainers redirected them elsewhere, so cropping would not fix this pain. For one user it is the bigger blocker.",
+   "quotes": [
+    {
+     "id": "r6",
+     "text": "The images are being compressed. We can try improve the compression, as well as increasing the size limits. But let's open a new issue for this and keep this one just to image cropping 🙏",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1516594659"
+    },
+    {
+     "id": "r3",
+     "text": "This will be a dead end endeavor for me if I can't paste a 4k image and make text annotations or draw on it.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1407579257"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "No record says users do not want image cropping. The objections are about how to build it. The main one is a maintainer rejecting a modifier-key approach as undiscoverable and asking for an explicit crop editor. This is 'done differently', not 'do not want'.",
+   "quotes": [
+    {
+     "id": "r8",
+     "text": "No, we shouldn't change the behavior of Alt. Besides it's not intuitive nor discoverable. We'll just put a button in the properties sidebar when the image is selected. It should enter a crop editor, similar to Figma's image crop editor.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1519183014"
+    }
+   ],
+   "people": 1
+  },
+  {
+   "claim": "Implementation constraint, not an objection: cropping must not change or copy the original image data, because one image can be shared by several elements with different crops. A crop that rewrites the image would break this.",
+   "quotes": [
+    {
+     "id": "r8",
+     "text": "Yes, we should keep the original image data intact, and probably use a clip mask for rendering. We can't modify or duplicate the imageData because a single image can be shared by multiple elements on scene using different crops.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1519183014"
+    }
+   ],
+   "people": 1
+  },
+  {
+   "claim": "Done differently: the original request also allows cropping before import, not only after placing the image on the canvas as the idea says.",
+   "quotes": [
+    {
+     "id": "r1",
+     "text": "Support cropping images, either before or after importing them onto canvas.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236"
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "Users describe a painful workaround: cropping outside the tool and re-pasting, which is cumbersome and can lose quality.",
+   "quotes": [
+    {
+     "id": "r2",
+     "text": "* Right know I have to screenshot and clip it again and it may lose some of the original quality.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1396880082"
+    },
+    {
+     "id": "r4",
+     "text": "Cropping images would be the perfect addition, manipulating screenshots outside makes it cumbersome.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1474861420"
+    },
+    {
+     "id": "r15",
+     "text": "I must crop them in my gallery/photos app and then paste them to excalidraw.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/7912"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Many users ask for it again and again, a maintainer backs crop-after-placement inside the editor, and a contributor already built a rough version.",
+   "quotes": [
+    {
+     "id": "r23",
+     "text": "+1 for the cropping image feature!",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2214998170"
+    },
+    {
+     "id": "r34",
+     "text": "This would be a great feature to have, hope the team can make this happen.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2351556100"
+    },
+    {
+     "id": "r7",
+     "text": "I have this crudely working:",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1518675726"
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Missing cropping drives churn to a competitor and blocks wider adoption.",
+   "quotes": [
+    {
+     "id": "r32",
+     "text": "I switched from tldraw and I found out today that Excalidraw does not have image cropping. Back to tldraw I guess.",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2321204041"
+    },
+    {
+     "id": "r29",
+     "text": "Cropping is the only thing stopping me from using excalidraw for everything",
+     "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2303812762"
+    }
+   ],
+   "people": 2
+  }
+ ],
+ "unknowns": [
+  "Most support is bare '+1' comments, which show how widely it is wanted but not how strongly.",
+  "Nothing says how many users need cropping before import versus after placing the image on the canvas.",
+  "The feedback does not say whether the PR (r10) shipped. r30 suggests a user could not find a crop command."
+ ],
+ "checks": {
+  "quotesReturned": 13,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "people"
+}
