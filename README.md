@@ -4,6 +4,10 @@ Enter a feature idea. Get the strongest case against building it, using only rea
 
 Case study: could feedback that existed before an Excalidraw feature was built have predicted the complaints that came after launch? See [PROJECT_BRIEF.md](PROJECT_BRIEF.md) for the full brief, plan and decision log.
 
+[![Demo: Prove Me Wrong on the image cropping idea](case_study/demo.gif)](https://github.com/KevinDhyanesh/prove-me-wrong/raw/main/case_study/demo.mp4)
+
+*41-second silent demo using a **saved sample** (shown on screen as "Saved sample, not a live run"), not a live AI call. Click the preview for the [full video (MP4)](https://github.com/KevinDhyanesh/prove-me-wrong/raw/main/case_study/demo.mp4).*
+
 ## Start here
 
 - **Case study:** [case_study/CASE_STUDY.md](case_study/CASE_STUDY.md)
