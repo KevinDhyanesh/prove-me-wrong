@@ -10,20 +10,23 @@ Next.js app. One screen: choose an Excalidraw feature (or paste feedback), descr
 ## Run it on your own computer
 
 You need [Node.js 22 or newer](https://nodejs.org) and an [Anthropic API key](https://console.anthropic.com/settings/keys).
+On Windows PowerShell, type `npm.cmd` wherever this says `npm`.
 
 ```
 git clone https://github.com/KevinDhyanesh/prove-me-wrong.git
-cd prove-me-wrong/app
-npm install
-copy .env.example .env.local      (on Mac or Linux: cp .env.example .env.local)
+cd prove-me-wrong
+npm run setup
+copy app\.env.example app\.env.local      (Mac or Linux: cp app/.env.example app/.env.local)
 ```
 
-Open `.env.local` in a text editor and paste your key after `ANTHROPIC_API_KEY=`. Then:
+Open `app/.env.local` in a text editor and paste your key after `ANTHROPIC_API_KEY=`. Then, from the `prove-me-wrong` folder:
 
 ```
 npm run dev
 ```
 
-Open http://localhost:3000. The key stays in `.env.local`, which git ignores, and is only used by the server.
+Open the address it prints, usually http://localhost:3000. If port 3000 is busy it picks 3001: use the address it prints. Before starting, it checks your Node version, the installed packages and the key, and says what to fix.
+
+Already cloned? Run `git pull` in the `prove-me-wrong` folder first.
 
 On Vercel without `ANTHROPIC_API_KEY`, the app uses Vercel AI Gateway instead, which needs no stored key.

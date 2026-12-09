@@ -1,0 +1,10 @@
+{
+  "name": "prove-me-wrong",
+  "private": true,
+  "description": "Shortcuts so the app can be run from the repo root.",
+  "scripts": {
+    "setup": "npm --prefix app install",
+    "dev": "npm --prefix app run dev",
+    "test": "npm --prefix app test"
+  }
+}
