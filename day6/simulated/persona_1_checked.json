@@ -1,0 +1,148 @@
+{
+ "against": [
+  {
+   "claim": "Users want it done differently: the format and timing as described do not fit. Users ask for a single roll-up rather than one email per project, a timing that matches when updates happen, and content focused on risk rather than activity.",
+   "quotes": [
+    {
+     "id": "p19",
+     "text": "We have 40 projects. A separate email per project would be a nightmare. One roll-up, please."
+    },
+    {
+     "id": "p14",
+     "text": "Our team updates cards on Thursday afternoon. A Monday summary would be stale by the time anything happens."
+    },
+    {
+     "id": "p10",
+     "text": "Status summaries need to say what is at risk and why. A list of completed tasks is not a status."
+    },
+    {
+     "id": "p6",
+     "text": "We tried writing status reports from the activity log but it's all noise: \"moved card to In Progress\" a hundred times."
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "Users do not want this: an auto-generated summary sent as if from the tool undermines trust. Managers and directors want status from the project lead, and AI summaries have already been shown to misstate project health.",
+   "quotes": [
+    {
+     "id": "p21",
+     "text": "I would love a weekly summary but it has to come from me, under my name. My boss wants to hear it from the project lead, not a bot."
+    },
+    {
+     "id": "p17",
+     "text": "My director forwarded me an AI summary from another tool that said a project was on track when it was two weeks late. She doesn't trust them now."
+    },
+    {
+     "id": "p24",
+     "text": "If you generate summaries, let me edit them before they go out. I won't send something to my VP that I haven't read."
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users do not want this: email is the wrong channel. Users already ignore this tool's email digests, and some organizations do not read email at all.",
+   "quotes": [
+    {
+     "id": "p1",
+     "text": "I already get too many emails from this tool. Please let me turn off the notification digests, I just archive them unread."
+    },
+    {
+     "id": "p5",
+     "text": "The weekly digest email is useless, it lists every card that moved. Nobody reads it. I want the three things that matter."
+    },
+    {
+     "id": "p7",
+     "text": "Our execs live in Slack, not email. Anything you send by email will be ignored at our company."
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users do not want this: there is resistance to AI features in general, plus a security and compliance barrier to sending project data to AI services.",
+   "quotes": [
+    {
+     "id": "p8",
+     "text": "Please don't add more AI features. The AI task suggestions were wrong half the time and my team turned them off."
+    },
+    {
+     "id": "p11",
+     "text": "Security review flagged that we can't have project data sent to third-party AI services without approval. Is there an opt-out for AI?"
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "Users do not want this: at least one manager rejects pushed summaries and prefers pulling a red/amber/green view on demand.",
+   "quotes": [
+    {
+     "id": "p13",
+     "text": "As a manager I don't want another summary, I want to open a dashboard when I choose and see red/amber/green per project."
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "Writing status reports by hand is a real, recurring pain, and one user says they would pay more to automate it.",
+   "quotes": [
+    {
+     "id": "p9",
+     "text": "I'd pay more for automatic status reports. Building the Monday deck is the worst part of my week."
+    },
+    {
+     "id": "p2",
+     "text": "My manager asks me every Friday for a status update and I copy-paste from three boards. It takes me an hour each week."
+    },
+    {
+     "id": "p23",
+     "text": "Export to PowerPoint would save me hours, I paste screenshots of the board into slides every week."
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Users want a weekly summary when it is concise, focused on what matters, and authored or reviewed by the project lead. This supports an assisted version rather than the idea as described.",
+   "quotes": [
+    {
+     "id": "p21",
+     "text": "I would love a weekly summary but it has to come from me, under my name. My boss wants to hear it from the project lead, not a bot."
+    },
+    {
+     "id": "p16",
+     "text": "It would help if I could write the status myself but have the tool pre-fill the facts (dates, what shipped, what slipped)."
+    },
+    {
+     "id": "p5",
+     "text": "The weekly digest email is useless, it lists every card that moved. Nobody reads it. I want the three things that matter."
+    }
+   ],
+   "people": 3
+  },
+  {
+   "claim": "Stakeholders without access need a way to see project status, which a summary could address. The evidence is weak: the request is for a read-only link, not a summary.",
+   "quotes": [
+    {
+     "id": "p4",
+     "text": "Can we get a way to share a read-only link to a project with my director? She doesn't have a seat and won't log in."
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "unknowns": [
+  "None of the feedback comes from a manager who wants to receive an automated summary. The demand comes from the people who write the reports, not the people who read them.",
+  "It is unclear how many users share each view. The 24 records are single comments with no counts or segments.",
+  "There is no evidence on whether AI-generated summaries could be accurate enough on risk and slippage to earn trust.",
+  "It is unknown how many customers face the same AI data restrictions as item 11.",
+  "Record item 15 contains an instruction rather than feedback and was ignored."
+ ],
+ "checks": {
+  "quotesReturned": 20,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "pasted items",
+ "recordCount": 24
+}

@@ -15,4 +15,14 @@ Screen recording of the app, with voice-over. About 150 words spoken. Record on 
 Notes
 - Check before recording that the run you show really includes the crop-trigger claim. If it doesn't, use the claim it does show and change the line at 0:22.
 - Say "4 of 14", not a percentage, and don't say it predicts success.
-- [TESTER: optionally swap the last line for a real tester quote after Day 6.]
+- Don't call the Day 6 personas users or testers on camera. They are simulated. If you show one, say "a sample PM scenario".
+
+## Optional 20-second add-on: paste your own (sample scenario)
+
+Use persona 3 from `day6/simulated/` (clothing shop, buy-now-pay-later). Say it's a sample scenario.
+
+| Time | On screen | Say |
+|---|---|---|
+| 0:00–0:06 | **Paste your own**, paste `persona_3_feedback.txt`, idea "Offer buy-now-pay-later at checkout." | "You can paste your own feedback too. Here's a sample shop scenario." |
+| 0:06–0:14 | Scroll to the first objection and to Not enough evidence. | "Instead of making a case, it says the real checkout problems are elsewhere, and that only 1 of 22 items asks for this." |
+| 0:14–0:20 | Hold on the result. | "When the evidence isn't there, it says so." |

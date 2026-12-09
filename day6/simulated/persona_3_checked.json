@@ -1,0 +1,86 @@
+{
+ "against": [
+  {
+   "claim": "Users want it done differently: most checkout complaints are about friction and transparency (hidden costs, forced account creation, the page freezing, no delivery date), not about being unable to afford the order. BNPL does not address the checkout problems users actually report.",
+   "quotes": [
+    {
+     "id": "p1",
+     "text": "Shipping costs were shown only at the last step. I abandoned my cart."
+    },
+    {
+     "id": "p5",
+     "text": "Checkout asked me to create an account. I just wanted to buy one thing."
+    },
+    {
+     "id": "p12",
+     "text": "The checkout page froze on my phone after entering my address."
+    },
+    {
+     "id": "p13",
+     "text": "Please show estimated delivery date before I pay."
+    }
+   ],
+   "people": 4
+  },
+  {
+   "claim": "Users want it done differently: when users ask for new payment options, they ask for specific payment methods (PayPal, Apple Pay), not instalments. This is a request for different payment options, not a rejection of BNPL.",
+   "quotes": [
+    {
+     "id": "p4",
+     "text": "I couldn't use PayPal, only card. Please add PayPal."
+    },
+    {
+     "id": "p9",
+     "text": "Apple Pay would make checkout so much faster on my phone."
+    }
+   ],
+   "people": 2
+  },
+  {
+   "claim": "Weak evidence that users do not need this: at least one user found the current card payment satisfactory and fast.",
+   "quotes": [
+    {
+     "id": "p20",
+     "text": "I paid with card, it was fine. Fast checkout."
+    }
+   ],
+   "people": 1
+  },
+  {
+   "claim": "Weak and ambiguous: the one price complaint is framed as poor value for a low-cost item, not as trouble paying a large amount at once, so splitting a t-shirt price into 4 payments may not address it.",
+   "quotes": [
+    {
+     "id": "p11",
+     "text": "Too expensive for a t-shirt, honestly, though the quality is good."
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "for": [
+  {
+   "claim": "One user explicitly says they would buy a higher-priced item if they could split the payment, which directly supports instalments for expensive items. This is a single record out of 22, so the demand signal is weak.",
+   "quotes": [
+    {
+     "id": "p14",
+     "text": "I'd buy the jacket if I could split the payment. It's a lot at once."
+    }
+   ],
+   "people": 1
+  }
+ ],
+ "unknowns": [
+  "No record says users do not want BNPL; the evidence against is about other priorities and other payment methods, not rejection of the idea.",
+  "Only one of 22 records (item 14) asks for split payment, so how many customers want it is unknown.",
+  "Whether 'pay in 4 instalments' specifically matches what item 14 wants, as opposed to some other way to split the payment, is unknown.",
+  "Whether BNPL would improve conversion compared with fixing reported checkout issues (shipping costs, forced accounts, mobile freezes, PayPal/Apple Pay) is not addressed by the feedback.",
+  "Whether high-priced items such as the jacket make up enough of sales to justify BNPL is unknown."
+ ],
+ "checks": {
+  "quotesReturned": 9,
+  "quotesFailed": 0,
+  "claimsDropped": 0
+ },
+ "peopleLabel": "pasted items",
+ "recordCount": 22
+}

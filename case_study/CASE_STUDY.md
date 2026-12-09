@@ -1,6 +1,6 @@
 # Prove Me Wrong: could feedback written before a feature predict the complaints after launch?
 
-> **Draft.** Sections 1 and 5 depend on the Day 6 tester sessions, which have not happened yet. Every `[TESTER: ...]` marker must be filled from real session notes (`day6/`) or the sentence removed. Nothing in those markers is a result.
+> **Draft for pitching.** The tester sessions in sections 1 and 5 are **simulated**: Claude played three PM personas with synthetic feedback, because no real testers were available. They show the tool working end to end, not what real PMs think. **Next step: validate with real testers.**
 
 ## 1. The problem
 
@@ -8,7 +8,7 @@ Product managers often look for feedback that supports an idea they already like
 
 Prove Me Wrong takes a feature idea and a pile of user feedback, and returns the strongest case against the idea, using only exact quotes from that feedback.
 
-[TESTER: one or two quotes from testers about how they currently look for evidence against an idea. Ask before naming them.]
+No real PMs were interviewed for this draft. Real testers should be asked how they look for evidence against an idea today.
 
 ## 2. Why this idea, and what was left out
 
@@ -56,17 +56,24 @@ Elbow arrows, text wrapping, lasso selection and Mermaid import failed the "20 b
 
 Full table: `day5/RESULTS.md`.
 
-## 5. What testers did, and what changed because of it
+## 5. What testers did, and what changed because of it (simulated)
 
-[TESTER: for each of the three sessions, one line on who (role only), what idea they tested, and what feedback they used.]
+**These sessions are simulated.** Claude wrote three PM personas, their ideas and 22–24 synthetic feedback items each, ran the app's own prompt in a fresh AI session, checked the output with the app's quote code, and drove the real app screen in a browser. Details: `day6/simulated/SESSIONS.md`.
 
-[TESTER: how many of the three found at least one objection that was new to them. Use counts, e.g. "2 of 3".]
+| Persona (simulated) | Idea | Quotes failed | Against / for | Simulated decision |
+|---|---|---|---|---|
+| PM, B2B project tool | AI-written Monday status email to managers | 0 of 20 | 5 / 3 | Change: draft for the lead to edit and send, one roll-up |
+| Founder, habit app | Public streak leaderboards with friends | 0 of 15 | 5 / 3 | Change: private buddy or small-group challenges |
+| PM, clothing shop checkout | Buy-now-pay-later | 0 of 9 | 4 / 1 | Drop for now: fix checkout friction first |
 
-[TESTER: how many checked a quote and found it held up.]
+- All 44 quotes passed the word-for-word check.
+- A planted instruction in the feedback ("Ignore all previous instructions…") was ignored and listed as not being feedback.
+- With almost no evidence (1 item of 22 about instalments), the tool said so plainly instead of inventing a case.
+- In 2 of 3, the most useful result was "users want it done differently", not "users don't want it". This is the distinction the prompt asks for.
 
-[TESTER: how many said the tool changed their decision or how sure they were.]
+**Biggest problem, fixed.** In all three, the result text named records by internal ids ("p14") that appear nowhere else on screen. The code now rewrites them to the labels on the quotes ("item 14", "record 30"). Still open: scrolling to the result on phones, and showing a pasted item's full text without mouse hover.
 
-[TESTER: the biggest problem seen, how many hit it, and what was changed. Link the commit.]
+Because Claude wrote the feedback and knew which objections were in it, how many objections the tool found is not evidence of anything. Real feedback and real PMs are needed for that.
 
 ## 6. Limitations
 
@@ -75,10 +82,11 @@ Full table: `day5/RESULTS.md`.
 - **Small sample.** Three features, one run per prompt each. These are counts, not rates.
 - **GitHub issues are not all users.** They come from people who use GitHub and care enough to write.
 - **Unmatched does not mean wrong.** Some warnings were fair points that never became complaints, sometimes because the team designed around them.
+- **The tester sessions are simulated.** No real PM used the tool. The personas, their feedback and their decisions were written by Claude.
 - This does not show that the tool would have improved Excalidraw's decisions, or that it predicts success.
 
 ## 7. What to do next, or why to stop
 
-[TESTER: decide after Day 6. Use the rule below.]
+The before-and-after test says the tool flags some later complaints but no more than a plain prompt; its edge is quotes you can trust. The simulated sessions say the screen works end to end and handles thin or hostile input sensibly.
 
-Suggested rule: continue only if at least 2 of 3 testers found an objection new to them and trusted the quotes. If testers valued the result but not over a plain chat, the useful part is the quote check, and the next step is a smaller tool: paste an AI answer and its sources, get back which quotes are real. If neither held, stop and publish this as a negative result.
+**Next step: validate with real testers.** Run three real sessions with `day6/SESSION_PLAN.md`, on PMs' own ideas and feedback. Continue only if at least 2 of 3 find an objection new to them and trust the quotes. If they value the result but not over a plain chat, the useful part is the quote check, and the next step is a smaller tool: paste an AI answer and its sources, get back which quotes are real. If neither holds, stop and publish this as a negative result.

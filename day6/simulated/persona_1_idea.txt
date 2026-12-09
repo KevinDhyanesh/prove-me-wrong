@@ -1,0 +1,1 @@
+Send managers an AI-written weekly status summary of each project by email every Monday morning.

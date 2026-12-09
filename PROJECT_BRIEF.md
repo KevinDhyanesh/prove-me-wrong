@@ -206,3 +206,5 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-08 | Day 5 result: tool and plain prompt each warned about 4 of 14 later complaints (plus 5 and 6 partly); tool had 0 failed quotes, plain 1 | See day5/RESULTS.md; matching done by Claude |
 | 2026-12-09 | Day 6 session plan and notes sheet written (day6/) | Testers bring their own idea and feedback; app runs from the owner's laptop until the AI Gateway card is added |
 | 2026-12-09 | Case study draft and 60-second demo script written before Day 6, with marked placeholders for tester results | Owner asked to push ahead; tester results need real sessions and are not invented |
+| 2026-12-09 | Day 6 sessions simulated by Claude (three PM personas, synthetic feedback), labelled as simulated everywhere | Owner has no testers; this is a working model for pitching. Next step: real testers |
+| 2026-12-09 | Fixed: result text showed internal record ids (p14, r30); now shows the labels on the quotes | Seen in 3 of 3 simulated sessions |

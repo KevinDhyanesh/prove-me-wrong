@@ -1,0 +1,67 @@
+{
+  "against": [
+    {
+      "claim": "Users do not want this: privacy is a core reason some people use the app, and public visibility would break that promise.",
+      "quotes": [
+        {"id": "p1", "text": "I use this app because it's private. I don't want anyone seeing that I'm trying to drink less."},
+        {"id": "p15", "text": "My therapist recommended this app because nobody else sees it. Please keep it that way."}
+      ]
+    },
+    {
+      "claim": "Users do not want this: leaderboards and comparison can make people feel worse and drive them away.",
+      "quotes": [
+        {"id": "p10", "text": "I tried a habit app with leaderboards and it made me feel terrible when I was at the bottom. I deleted it."},
+        {"id": "p7", "text": "Please no social features. Every app turns into a social network and I end up comparing myself to people."}
+      ]
+    },
+    {
+      "claim": "Users want it done differently: those asking for social accountability want it with one known person or a chosen habit, not a public ranking.",
+      "quotes": [
+        {"id": "p12", "text": "Accountability works for me only with one person who knows me, not with strangers."},
+        {"id": "p8", "text": "I'd love to share one habit with my partner, not all of them."},
+        {"id": "p4", "text": "My friend and I want to check in on each other's gym habit. Some kind of buddy system would be amazing."}
+      ]
+    },
+    {
+      "claim": "Streaks themselves are fragile and stressful for some users, so competing on streak length would magnify an existing pain point.",
+      "quotes": [
+        {"id": "p3", "text": "Losing a 90-day streak because I forgot to tick the box at midnight made me quit for a month. Please add a grace day."},
+        {"id": "p17", "text": "Streaks are stressful. Sometimes I'd rather see a percentage over the month."}
+      ]
+    },
+    {
+      "claim": "A leaderboard based on self-reported ticks may not be trusted.",
+      "quotes": [
+        {"id": "p19", "text": "Friends would cheat by ticking boxes they didn't do. A leaderboard would be meaningless."}
+      ]
+    }
+  ],
+  "for": [
+    {
+      "claim": "Some users are motivated by streaks and competition.",
+      "quotes": [
+        {"id": "p6", "text": "Competition is what motivates me. In Strava the leaderboards are the only reason I run."},
+        {"id": "p2", "text": "Streaks keep me going! I'm on day 212 of reading."}
+      ]
+    },
+    {
+      "claim": "Users want it done differently: group challenges with chosen people appeal and could bring in new users.",
+      "quotes": [
+        {"id": "p20", "text": "I'd invite my sister if we could do a challenge together. She'd join just for that."},
+        {"id": "p14", "text": "A group challenge with my team at work for 30 days of walking would be fun."}
+      ]
+    },
+    {
+      "claim": "Users want it done differently: competitive users may be satisfied by anonymous comparison rather than a public leaderboard.",
+      "quotes": [
+        {"id": "p16", "text": "I'm competitive. Show me how I compare to the average user, anonymously."}
+      ]
+    }
+  ],
+  "unknowns": [
+    "Only one record (p6) directly asks for leaderboards, and it refers to another app; there is no direct request for public leaderboards in this app.",
+    "How many users share the privacy concern versus the competitive motivation is unknown; 22 records cannot show proportions.",
+    "Whether an opt-in, friends-only, or per-habit leaderboard would avoid the privacy objections is not tested by this feedback.",
+    "Whether the people asking for challenges (p14, p20) would want streak-based ranking specifically, rather than shared goals, is unclear."
+  ]
+}

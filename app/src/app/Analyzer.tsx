@@ -120,7 +120,7 @@ function Results({ result, ranFor, pastedText }: { result: Result; ranFor: { ide
     <blockquote key={i}>
       “{q.text}”
       {q.url ? (
-        <a href={q.url} target="_blank" rel="noreferrer">Source on GitHub ↗</a>
+        <a href={q.url} target="_blank" rel="noreferrer">Record {q.id.slice(1)} on GitHub ↗</a>
       ) : (
         <span className="src" title={pastedItems[Number(q.id.slice(1)) - 1] ?? ""}>From pasted item {q.id.slice(1)}</span>
       )}

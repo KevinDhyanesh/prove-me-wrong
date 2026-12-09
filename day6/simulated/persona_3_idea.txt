@@ -1,0 +1,1 @@
+Offer buy-now-pay-later (pay in 4 instalments) at checkout.

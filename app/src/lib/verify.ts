@@ -42,6 +42,12 @@ export function quoteAppearsIn(quote: string, source: string): boolean {
   return normaliseWhitespace(source).includes(q);
 }
 
+// The AI refers to records by internal ids (r30, p15). People see "record 30" or "item 15",
+// matching the labels on the quotes, so rewrite ids that name a real record.
+export function readableIds(text: string, byId: Map<string, SourceRecord>, pasted: boolean): string {
+  return text.replace(/\b([rp])(\d+)\b/g, (m, _p, n) => (byId.has(m) ? `${pasted ? "item" : "record"} ${n}` : m));
+}
+
 function checkClaims(
   claims: RawClaim[],
   byId: Map<string, SourceRecord>,
@@ -76,7 +82,7 @@ function checkClaims(
         return pasted || !rec.author ? `item:${rec.id}` : `author:${rec.author.toLowerCase()}`;
       }),
     ).size;
-    out.push({ claim: c.claim.trim(), quotes: kept, people });
+    out.push({ claim: readableIds(c.claim.trim(), byId, pasted), quotes: kept, people });
   }
   // Strongest first: the AI is asked to order them; ties broken by how many people raised it.
   return out
@@ -92,7 +98,7 @@ export function verifyResult(raw: RawResult, records: SourceRecord[], pasted: bo
   return {
     against: checkClaims(raw.against ?? [], byId, MAX_AGAINST, checks, pasted),
     for: checkClaims(raw.for ?? [], byId, MAX_FOR, checks, pasted),
-    unknowns: (raw.unknowns ?? []).map((u) => u.trim()).filter(Boolean).slice(0, 5),
+    unknowns: (raw.unknowns ?? []).map((u) => readableIds(u.trim(), byId, pasted)).filter(Boolean).slice(0, 5),
     checks,
     peopleLabel: pasted ? "pasted items" : "people",
   };

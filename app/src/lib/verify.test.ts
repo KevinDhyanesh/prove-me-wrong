@@ -62,3 +62,16 @@ test("pasted feedback splits on blank lines and counts items", () => {
   assert.equal(out.against[0].people, 2);
   assert.equal(out.peopleLabel, "pasted items");
 });
+
+test("record ids in claims and unknowns become the labels people see", () => {
+  const items = splitPasted("first item here\n\nsecond item here");
+  const out = verifyResult(
+    { against: [{ claim: "Only p2 says so", quotes: [{ id: "p2", text: "second item here" }] }], for: [], unknowns: ["Record p1 was ignored; p9 is not a record"] },
+    items,
+    true,
+  );
+  assert.equal(out.against[0].claim, "Only item 2 says so");
+  assert.equal(out.unknowns[0], "Record item 1 was ignored; p9 is not a record");
+  const gh = verifyResult({ against: [], for: [], unknowns: ["r3 suggests"] }, records, false);
+  assert.equal(gh.unknowns[0], "record 3 suggests");
+});
