@@ -2,6 +2,8 @@
 
 > **Draft for pitching.** The tester sessions in sections 1 and 5 are **simulated**: Claude played three PM personas with synthetic feedback, because no real testers were available. They show the tool working end to end, not what real PMs think. **Next step: validate with real testers.**
 
+**Demo:** [demo.mp4](demo.mp4) (41 seconds, no sound). It shows the app's saved sample for image cropping, the Day 5 tool result re-checked by the quote code, with an on-screen "Saved sample, not a live run" badge. It is not a live AI call.
+
 ## 1. The problem
 
 Product managers often look for feedback that supports an idea they already like. The evidence against it is spread across tickets, threads and interviews, so it tends to surface after launch, when changing course is expensive.

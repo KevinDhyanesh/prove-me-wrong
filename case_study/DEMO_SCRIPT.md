@@ -1,5 +1,7 @@
 # 60-second demo script
 
+**Recorded:** [demo.mp4](demo.mp4), 41 seconds, screen only with no voice-over, using **Show saved sample**. When presenting it live, say the lines below over it, or use them as captions.
+
 Screen recording of the app, with voice-over. About 150 words spoken. Record on the laptop build.
 
 **No API credit needed:** the script uses **Show saved sample**, which shows a saved result from an earlier run of the same prompt, with no AI call. The page shows a "Saved sample, not a live run" badge. Keep the badge in frame and say it's a saved run. Don't present it as live.
