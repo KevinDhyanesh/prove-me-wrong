@@ -73,5 +73,5 @@ test("record ids in claims and unknowns become the labels people see", () => {
   assert.equal(out.against[0].claim, "Only item 2 says so");
   assert.equal(out.unknowns[0], "Record item 1 was ignored; p9 is not a record");
   const gh = verifyResult({ against: [], for: [], unknowns: ["r3 suggests"] }, records, false);
-  assert.equal(gh.unknowns[0], "record 3 suggests");
+  assert.equal(gh.unknowns[0], "Record 3 suggests");
 });

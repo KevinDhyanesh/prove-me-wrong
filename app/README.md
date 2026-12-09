@@ -27,6 +27,8 @@ npm run dev
 
 Open the address it prints, usually http://localhost:3000. If port 3000 is busy it picks 3001: use the address it prints. Before starting, it checks your Node version, the installed packages and the key, and says what to fix.
 
+No API credit? Choose a feature and press **Show saved sample**. It shows a saved earlier result with a "Saved sample, not a live run" badge, and needs no key or network.
+
 Already cloned? Run `git pull` in the `prove-me-wrong` folder first.
 
 On Vercel without `ANTHROPIC_API_KEY`, the app uses Vercel AI Gateway instead, which needs no stored key.

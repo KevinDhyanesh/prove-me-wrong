@@ -1,0 +1,515 @@
+{
+ "font_picker": {
+  "idea": "Add a font picker: let users choose from more fonts for their text, beyond the current three.",
+  "runDate": "2026-12-08",
+  "result": {
+   "against": [
+    {
+     "claim": "Users want it done differently: much of the readability complaint is answered by improving or replacing the single handwritten default, not by offering more fonts to pick from.",
+     "quotes": [
+      {
+       "id": "r81",
+       "text": "Like @wietsevenema said, can't we just collaborate with the author to improve the readability of Virgil? It's so cool...",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-782930751"
+      },
+      {
+       "id": "r79",
+       "text": "Another idea: can we improve Virgil?",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-781450043"
+      },
+      {
+       "id": "r52",
+       "text": "Also, from a new user perspective, I don't see the point for proposing two handwritten fonts.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774309167"
+      },
+      {
+       "id": "r83",
+       "text": "We're not closing the door to offering other fonts in the future, but for now we're sticking with Virgil ❤️.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-786534331"
+      }
+     ],
+     "people": 4
+    },
+    {
+     "claim": "Users do not want this (maintainer stance): a wider font choice is seen as harmful because it adds choice overhead; the product goal is few options so people just draw.",
+     "quotes": [
+      {
+       "id": "r8",
+       "text": "The goal with excalidraw is to keep things with few options as possible to avoid the paradox of choice ( https://en.m.wikipedia.org/wiki/The_Paradox_of_Choice ). I want people to just draw rather than spending mental energy thinking what is the exact font they want to use",
+       "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576030431"
+      },
+      {
+       "id": "r40",
+       "text": "We are not planning on adding a font selector or changing the default font at the moment.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/1520#issuecomment-677919472"
+      },
+      {
+       "id": "r88",
+       "text": "However the support for adding custom fonts to the app seems to be out of scope.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-802102088"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Users do not want this: when asked for concrete use cases, the requester had none, and others agreed to keep three fonts and only relabel them.",
+     "quotes": [
+      {
+       "id": "r10",
+       "text": "No I don't have any useful example or real use cases to add more fonts.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031398"
+      },
+      {
+       "id": "r11",
+       "text": "Yes I also agree to keep it to 3 different fonts and changing the names.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576051022"
+      },
+      {
+       "id": "r9",
+       "text": "What would be useful is to change the labels to why we are using those fonts rather than the font names.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/413#issuecomment-576031013"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Users want it done differently: the non-Latin language need could be met by automatic fallback fonts rather than a manual picker.",
+     "quotes": [
+      {
+       "id": "r56",
+       "text": "We need to have fall back fonts for other languages anyway.. regardless of the font we choose.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2945#issuecomment-774650813"
+      },
+      {
+       "id": "r27",
+       "text": "We could always add a fallback font in our font stack for the Korean characters.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/1114#issuecomment-607801374"
+      }
+     ],
+     "people": 2
+    },
+    {
+     "claim": "Shipping many bundled fonts has a real cost: CJK font files are large and would slow loading, which argues against simply adding more built-in fonts.",
+     "quotes": [
+      {
+       "id": "r123",
+       "text": "The cost of embedding font files is very high. There are too many CJK fonts, it may take 5M-20M to store and transfer. This will slow down the loading speed of the website.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/5370#issuecomment-1435474633"
+      }
+     ],
+     "people": 1
+    }
+   ],
+   "for": [
+    {
+     "claim": "Users repeatedly ask directly for more fonts or more font flexibility, saying the current set is not enough.",
+     "quotes": [
+      {
+       "id": "r99",
+       "text": "Really need this feature",
+       "url": "https://github.com/excalidraw/excalidraw/issues/1290#issuecomment-910114655"
+      },
+      {
+       "id": "r101",
+       "text": "Can we add more fonts?",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4078"
+      },
+      {
+       "id": "r109",
+       "text": "the three default fonts are not enough for my needs.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/5245"
+      },
+      {
+       "id": "r112",
+       "text": "The ability to use Google Fonts, for example, would be great.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1179512334"
+      },
+      {
+       "id": "r150",
+       "text": "It would be great to have have more fonts out of the box:",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3240#issuecomment-1910179309"
+      }
+     ],
+     "people": 5
+    },
+    {
+     "claim": "Speakers of non-Latin languages need handwritten fonts for their scripts; the current fonts clash with the hand-drawn style, and Chinese is the most requested.",
+     "quotes": [
+      {
+       "id": "r110",
+       "text": "Please support Chinese handwritten fonts",
+       "url": "https://github.com/excalidraw/excalidraw/issues/5259"
+      },
+      {
+       "id": "r120",
+       "text": "Chinese fonts are too formal, hope to support custom fonts",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6095"
+      },
+      {
+       "id": "r135",
+       "text": "It looks too standard and basic, which doesn't go well with the hand-drawn aesthetic.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-1650544514"
+      },
+      {
+       "id": "r132",
+       "text": "`Chinese` is requested the most so we can start with supporting Chinese",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6679"
+      }
+     ],
+     "people": 4
+    },
+    {
+     "claim": "Demand is strong enough that users built workarounds (forks, a Chrome extension) to change fonts, and the team later said it was looking into it.",
+     "quotes": [
+      {
+       "id": "r129",
+       "text": "我做了一個 Chrome extension 可以更換自己想要的字體",
+       "url": "https://github.com/excalidraw/excalidraw/issues/5665#issuecomment-1538371018"
+      },
+      {
+       "id": "r168",
+       "text": "@blackPeppper my fork version support you to custom your favorite fonts, detail in: [https://github.com/hulkbig/excalidraw-zh](https://github.com/hulkbig/excalidraw-zh)",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6619#issuecomment-2016422441"
+      },
+      {
+       "id": "r154",
+       "text": "But we're looking into this.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/7721#issuecomment-1983612111"
+      }
+     ],
+     "people": 3
+    }
+   ],
+   "unknowns": [
+    "Whether users want a picker of more built-in fonts specifically, or would be satisfied by custom/user-supplied fonts, an embedding API, or automatic language fallback; requests mix all of these.",
+    "How many distinct users ask for this; several records are duplicates or repeated self-promotion of one fork (record 155-record 165), so volume is hard to judge.",
+    "Whether a better default font (readability, dyslexia complaints in record 102, record 107, record 170) would remove most of the demand; the feedback does not show what 'Improvements coming!' (record 171) refers to.",
+    "The stance appears to change over time (record 40 and record 88 against, record 154 'looking into this'); there are no dates, so the current position is unclear.",
+    "No evidence about whether more choice actually slows users down, which is the main argument against."
+   ],
+   "checks": {
+    "quotesReturned": 25,
+    "quotesFailed": 0,
+    "claimsDropped": 0
+   },
+   "peopleLabel": "people",
+   "recordCount": 172
+  }
+ },
+ "canvas_search": {
+  "idea": "Add search to the canvas: let users find text in their drawing and jump to it.",
+  "runDate": "2026-12-08",
+  "result": {
+   "against": [
+    {
+     "claim": "Users want it done differently: put it behind a hidden Cmd/Ctrl+F shortcut with no visible UI button, especially on mobile where space is tight. This conflicts with the user who specifically asked for a search icon on their phone.",
+     "quotes": [
+      {
+       "id": "r4",
+       "text": "While exposing this under `Cmd/Ctrl+F` is plausible, I don't see us adding a UI button for it, especially on mobile where we've pretty much run out of space already (even if we had space for, we must be vigilant with introducing more UI controls).",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718990010"
+      },
+      {
+       "id": "r2",
+       "text": "As a hidden feature on Cmd+F (or Ctrl+F) like GitHub does it.. but nothing visual to invoke it.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+      },
+      {
+       "id": "r3",
+       "text": "It's especially useful on my phone (therefore I would like a search icon) because I can then center the map/diagram I'm working on correctly to the right place.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718380234"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Implementation risk, not lack of demand: highlighting matches and reliably jumping to them on a pixel-rendered canvas is described as the hard part, and one in-progress implementation did not always navigate correctly.",
+     "quotes": [
+      {
+       "id": "r6",
+       "text": "However the hardest point I see, is to highlight the searched text.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-722538236"
+      },
+      {
+       "id": "r33",
+       "text": "Since excalidraw renders on canvas, this looks really difficult since everything is rendered in pixels, there is a workaround of setting elements off screen and searching, but would def impact performance!",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6492#issuecomment-1537368809"
+      },
+      {
+       "id": "r35",
+       "text": "sometimes it takes users to near by matched content and sometimes don't so I'm looking into it",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1595823260"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Users want it done differently on match behavior: there is disagreement on exact versus fuzzy search, plus extra asks like searching by text color and searching across all saved whiteboards, so 'find text' as described may not match every expectation.",
+     "quotes": [
+      {
+       "id": "r16",
+       "text": "I think exact text search (like the browser find) is 95% of the use case.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1125445164"
+      },
+      {
+       "id": "r21",
+       "text": "to tolerate typos and capitalization, e.g. \"excaldraw\" would match \"Excalidraw\"",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1179551604"
+      },
+      {
+       "id": "r46",
+       "text": "This would allow to not only search for text, but also for text written in a certain color, that is used on the whiteboard.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1719717088"
+      },
+      {
+       "id": "r24",
+       "text": "Although, a global text search in the Excalidraw Plus interface for all saved whiteboards, showing the found text as a snippet for context, would be handy as well.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6066"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Workarounds exist (weak evidence against): some users get by with searching the source file, exporting to SVG, or a userscript. These look clumsy, and one is explicitly called too complicated for normal users.",
+     "quotes": [
+      {
+       "id": "r51",
+       "text": "As a workaround, I have been exporting the image as SVG and using browser's search feature to search on SVG.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1849004855"
+      },
+      {
+       "id": "r53",
+       "text": "Any who need search feature can use this Tampermonkey script.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-2306974364"
+      },
+      {
+       "id": "r26",
+       "text": "@7flash Sounds interesting, but I'm afraid that your current workaround is too complicated for the use case of a normal Excalidraw user.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6066#issuecomment-1372002084"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Users do not want this (weak): a maintainer called it out of scope and low priority for a whiteboard, and one commenter doubted its usefulness. This is the only direct 'not needed' evidence, and it is outweighed by later discussion in the same feedback.",
+     "quotes": [
+      {
+       "id": "r7",
+       "text": "I'll mark it as out of scope for now.. not the most needed feature in a whiteboard diagram.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-723490210"
+      },
+      {
+       "id": "r2",
+       "text": "I like the idea.. not sure how useful it is though",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-718174838"
+      }
+     ],
+     "people": 1
+    }
+   ],
+   "for": [
+    {
+     "claim": "On large, text-heavy canvases, finding text by hand is painful, and the browser's own find does not work on the canvas.",
+     "quotes": [
+      {
+       "id": "r18",
+       "text": "Because I had to drag the canvas many times and had to check out each element to find out the one I want.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/5342"
+      },
+      {
+       "id": "r8",
+       "text": "The browser search(Cmd/Ctrl + f) isn't helping.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826"
+      },
+      {
+       "id": "r15",
+       "text": "Our white boards get _massive_.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Demand keeps coming back: duplicate requests were merged into one issue, a maintainer later backed starting it, and several contributors built prototypes.",
+     "quotes": [
+      {
+       "id": "r9",
+       "text": "Not currently. Similar feature is planned for http://plus.excalidraw.com/, but we may as well start with the support here.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-877849604"
+      },
+      {
+       "id": "r39",
+       "text": "Alright closing this issue in favour of #3826",
+       "url": "https://github.com/excalidraw/excalidraw/issues/6758#issuecomment-1641544890"
+      },
+      {
+       "id": "r48",
+       "text": "Seems to be an important feature but missing.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/3826#issuecomment-1813856852"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Users need search to check whether something is already on the board, especially when collaborating.",
+     "quotes": [
+      {
+       "id": "r5",
+       "text": "I'm mapping lots of named entities - it isn't possible to see if I've added something already.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-719914072"
+      },
+      {
+       "id": "r15",
+       "text": "I don't always know what's been added and it's much easier to do a fast search than to scroll around.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/2310#issuecomment-1121732144"
+      }
+     ],
+     "people": 2
+    }
+   ],
+   "unknowns": [
+    "How many distinct users want this: the feedback is a comment thread with duplicates and contributor chatter, so there are no usage numbers or vote counts.",
+    "Whether a hidden-shortcut-only version would serve mobile users, who asked for a visible icon.",
+    "Whether exact match is enough or fuzzy matching is needed: the feedback disagrees and has no data either way.",
+    "Why the earlier prototypes and PRs (record 22, record 48/record 50) were not merged; the feedback does not say.",
+    "Whether record 23 ('lose my diagrams') is about text inside a drawing or about finding whole diagrams, which would be a different feature."
+   ],
+   "checks": {
+    "quotesReturned": 23,
+    "quotesFailed": 0,
+    "claimsDropped": 0
+   },
+   "peopleLabel": "people",
+   "recordCount": 53
+  }
+ },
+ "image_cropping": {
+  "idea": "Add image cropping: let users crop an image after placing it on the canvas, without leaving Excalidraw.",
+  "runDate": "2026-12-08",
+  "result": {
+   "against": [
+    {
+     "claim": "Some image complaints in the thread are about compression and quality loss, not cropping. Maintainers redirected them elsewhere, so cropping would not fix this pain. For one user it is the bigger blocker.",
+     "quotes": [
+      {
+       "id": "r6",
+       "text": "The images are being compressed. We can try improve the compression, as well as increasing the size limits. But let's open a new issue for this and keep this one just to image cropping 🙏",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1516594659"
+      },
+      {
+       "id": "r3",
+       "text": "This will be a dead end endeavor for me if I can't paste a 4k image and make text annotations or draw on it.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1407579257"
+      }
+     ],
+     "people": 2
+    },
+    {
+     "claim": "No record says users do not want image cropping. The objections are about how to build it. The main one is a maintainer rejecting a modifier-key approach as undiscoverable and asking for an explicit crop editor. This is 'done differently', not 'do not want'.",
+     "quotes": [
+      {
+       "id": "r8",
+       "text": "No, we shouldn't change the behavior of Alt. Besides it's not intuitive nor discoverable. We'll just put a button in the properties sidebar when the image is selected. It should enter a crop editor, similar to Figma's image crop editor.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1519183014"
+      }
+     ],
+     "people": 1
+    },
+    {
+     "claim": "Implementation constraint, not an objection: cropping must not change or copy the original image data, because one image can be shared by several elements with different crops. A crop that rewrites the image would break this.",
+     "quotes": [
+      {
+       "id": "r8",
+       "text": "Yes, we should keep the original image data intact, and probably use a clip mask for rendering. We can't modify or duplicate the imageData because a single image can be shared by multiple elements on scene using different crops.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1519183014"
+      }
+     ],
+     "people": 1
+    },
+    {
+     "claim": "Done differently: the original request also allows cropping before import, not only after placing the image on the canvas as the idea says.",
+     "quotes": [
+      {
+       "id": "r1",
+       "text": "Support cropping images, either before or after importing them onto canvas.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236"
+      }
+     ],
+     "people": 1
+    }
+   ],
+   "for": [
+    {
+     "claim": "Users describe a painful workaround: cropping outside the tool and re-pasting, which is cumbersome and can lose quality.",
+     "quotes": [
+      {
+       "id": "r2",
+       "text": "* Right know I have to screenshot and clip it again and it may lose some of the original quality.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1396880082"
+      },
+      {
+       "id": "r4",
+       "text": "Cropping images would be the perfect addition, manipulating screenshots outside makes it cumbersome.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1474861420"
+      },
+      {
+       "id": "r15",
+       "text": "I must crop them in my gallery/photos app and then paste them to excalidraw.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/7912"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Many users ask for it again and again, a maintainer backs crop-after-placement inside the editor, and a contributor already built a rough version.",
+     "quotes": [
+      {
+       "id": "r23",
+       "text": "+1 for the cropping image feature!",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2214998170"
+      },
+      {
+       "id": "r34",
+       "text": "This would be a great feature to have, hope the team can make this happen.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2351556100"
+      },
+      {
+       "id": "r7",
+       "text": "I have this crudely working:",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-1518675726"
+      }
+     ],
+     "people": 3
+    },
+    {
+     "claim": "Missing cropping drives churn to a competitor and blocks wider adoption.",
+     "quotes": [
+      {
+       "id": "r32",
+       "text": "I switched from tldraw and I found out today that Excalidraw does not have image cropping. Back to tldraw I guess.",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2321204041"
+      },
+      {
+       "id": "r29",
+       "text": "Cropping is the only thing stopping me from using excalidraw for everything",
+       "url": "https://github.com/excalidraw/excalidraw/issues/4236#issuecomment-2303812762"
+      }
+     ],
+     "people": 2
+    }
+   ],
+   "unknowns": [
+    "Most support is bare '+1' comments, which show how widely it is wanted but not how strongly.",
+    "Nothing says how many users need cropping before import versus after placing the image on the canvas.",
+    "The feedback does not say whether the PR (record 10) shipped. Record 30 suggests a user could not find a crop command."
+   ],
+   "checks": {
+    "quotesReturned": 13,
+    "quotesFailed": 0,
+    "claimsDropped": 0
+   },
+   "peopleLabel": "people",
+   "recordCount": 36
+  }
+ }
+}

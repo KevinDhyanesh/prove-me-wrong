@@ -45,7 +45,12 @@ export function quoteAppearsIn(quote: string, source: string): boolean {
 // The AI refers to records by internal ids (r30, p15). People see "record 30" or "item 15",
 // matching the labels on the quotes, so rewrite ids that name a real record.
 export function readableIds(text: string, byId: Map<string, SourceRecord>, pasted: boolean): string {
-  return text.replace(/\b([rp])(\d+)\b/g, (m, _p, n) => (byId.has(m) ? `${pasted ? "item" : "record"} ${n}` : m));
+  return text.replace(/\b([rp])(\d+)\b/g, (m, _p, n, at: number) => {
+    if (!byId.has(m)) return m;
+    const word = pasted ? "item" : "record";
+    const startsSentence = at === 0 || /[.!?]\s+$/.test(text.slice(0, at));
+    return `${startsSentence ? word[0].toUpperCase() + word.slice(1) : word} ${n}`;
+  });
 }
 
 function checkClaims(

@@ -14,9 +14,11 @@ type Result = {
   recordCount: number;
 };
 
+type Sample = { idea: string; runDate: string; result: Result };
+
 const MAX_IDEA = 1000;
 
-export default function Analyzer({ features }: { features: Feature[] }) {
+export default function Analyzer({ features, samples }: { features: Feature[]; samples: Record<string, Sample> }) {
   const [source, setSource] = useState<string>(features[0]?.key ?? "paste");
   const [pasted, setPasted] = useState("");
   const [idea, setIdea] = useState("");
@@ -24,8 +26,20 @@ export default function Analyzer({ features }: { features: Feature[] }) {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<Result | null>(null);
   const [ranFor, setRanFor] = useState<{ idea: string; source: string } | null>(null);
+  const [sampleDate, setSampleDate] = useState<string | null>(null);
 
   const isPaste = source === "paste";
+  const sample = isPaste ? undefined : samples[source];
+
+  // A saved result from an earlier run. No AI call, no network. Always shown with a "Saved sample" badge.
+  function showSample() {
+    if (!sample) return;
+    setError(null);
+    setIdea(sample.idea);
+    setResult(sample.result);
+    setSampleDate(sample.runDate);
+    setRanFor({ idea: sample.idea, source: features.find((f) => f.key === source)?.label ?? source });
+  }
 
   async function run() {
     setError(null);
@@ -34,6 +48,7 @@ export default function Analyzer({ features }: { features: Feature[] }) {
     if (isPaste && !pasted.trim()) return setError("Paste some feedback, or choose one of the Excalidraw features.");
     setLoading(true);
     setResult(null);
+    setSampleDate(null);
     try {
       const res = await fetch("/api/analyze", {
         method: "POST",
@@ -100,6 +115,11 @@ export default function Analyzer({ features }: { features: Feature[] }) {
           <button className="primary" onClick={run} disabled={loading}>
             {loading ? "Reading the feedback…" : "Make the case against it"}
           </button>
+          {sample && (
+            <button className="secondary" onClick={showSample} disabled={loading} title="Shows a saved result from an earlier run. No AI call is made.">
+              Show saved sample
+            </button>
+          )}
           <span className="hint" style={{ marginTop: 0 }}>
             {idea.length > MAX_IDEA ? `${idea.length}/${MAX_IDEA} characters, too long` : loading ? "This can take up to a minute." : ""}
           </span>
@@ -107,12 +127,12 @@ export default function Analyzer({ features }: { features: Feature[] }) {
         {error && <div className="error" role="alert">{error}</div>}
       </section>
 
-      {result && ranFor && <Results result={result} ranFor={ranFor} pastedText={isPaste ? pasted : ""} />}
+      {result && ranFor && <Results result={result} ranFor={ranFor} pastedText={isPaste ? pasted : ""} sampleDate={sampleDate} />}
     </>
   );
 }
 
-function Results({ result, ranFor, pastedText }: { result: Result; ranFor: { idea: string; source: string }; pastedText: string }) {
+function Results({ result, ranFor, pastedText, sampleDate }: { result: Result; ranFor: { idea: string; source: string }; pastedText: string; sampleDate: string | null }) {
   const pastedItems = pastedText ? pastedText.trim().split(/\n\s*\n/).map((t) => t.trim()).filter(Boolean) : [];
   const label = (n: number) => (result.peopleLabel === "people" ? `${n} ${n === 1 ? "person" : "different people"}` : `${n} pasted ${n === 1 ? "item" : "items"}`);
 
@@ -129,6 +149,11 @@ function Results({ result, ranFor, pastedText }: { result: Result; ranFor: { ide
 
   return (
     <section aria-live="polite">
+      {sampleDate && (
+        <p className="sample-badge" role="note">
+          <strong>Saved sample, not a live run.</strong> Result of this idea from an earlier run of the same prompt ({sampleDate}), with quotes re-checked by the same code. No AI call was made.
+        </p>
+      )}
       <h2>Case against</h2>
       {result.against.length === 0 ? (
         <p className="empty">Not enough evidence against this idea in the feedback. Nothing was invented to fill the space.</p>

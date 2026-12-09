@@ -209,3 +209,4 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-09 | Day 6 sessions simulated by Claude (three PM personas, synthetic feedback), labelled as simulated everywhere | Owner has no testers; this is a working model for pitching. Next step: real testers |
 | 2026-12-09 | Fixed: result text showed internal record ids (p14, r30); now shows the labels on the quotes | Seen in 3 of 3 simulated sessions |
 | 2026-12-09 | Added a setup check before `npm run dev` and repo-root shortcuts (`npm run setup`, `npm run dev`) | Owner couldn't start the app locally on Windows |
+| 2026-12-09 | Added "Show saved sample": the Day 5 tool results, re-checked by the quote code, shown with a "Saved sample, not a live run" badge | Owner has no API credit for recording the demo; live mode unchanged |
