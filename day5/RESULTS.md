@@ -4,7 +4,7 @@ Question: using only feedback written before each decision date, did the tool wa
 
 ## How it was run
 
-- Six runs: tool prompt and plain prompt for each of the three features (`prompts/`). Each run was a fresh Claude session with no tools, given only the prompt text.
+- Six runs: tool prompt and plain prompt for each of the three features (`prompts/`). Each run was a fresh AI assistant session with no tools, given only the prompt text.
 - The tool prompt is the app's own prompt (`app/src/lib/analyze.ts`). The plain prompt just asks for the case against and for, with quotes.
 - Both outputs went through the app's code-level quote check (`app/scripts-score.ts`, which calls `verifyResult` in `app/src/lib/verify.ts`). Every quote must appear word for word in the record it cites, or it is removed. The plain outputs were held to the same limits as the tool (5 against, 3 for).
 - Each "against" warning was matched by hand to the post-launch complaints in `day2/complaints.md`, which were written and committed before any run. Matched = the same problem. Partly = it points at the problem but not the part users complained about. Not matched = no later complaint.
@@ -77,6 +77,6 @@ Verdict for the Day 2 stop point: useful, not obvious, so the approach stands.
 
 ## Limitations
 
-- Claude wrote the complaints, ran the sessions and did the matching. The matching is a judgment call, and Claude already knows Excalidraw's public history, which may have helped both prompts equally.
-- The runs were fresh Claude sessions given the prompt text, not calls through the app's API (no API key in this environment). The prompt and the quote check are the same code the app uses.
+- An AI assistant wrote the complaints, ran the sessions and did the matching. The matching is a judgment call, and the AI assistant already knows Excalidraw's public history, which may have helped both prompts equally.
+- The runs were fresh AI assistant sessions given the prompt text, not calls through the app's API (no API key in this environment). The prompt and the quote check are the same code the app uses.
 - One run per prompt per feature. Three features. These are counts from a small sample, not rates.

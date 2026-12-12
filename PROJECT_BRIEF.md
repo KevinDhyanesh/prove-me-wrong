@@ -200,13 +200,13 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-08 | Comments fetched through a browser on the user's laptop (unauthenticated GitHub API) | The cloud session can't reach the comments endpoint; issue bodies come from saved search responses |
 | 2026-12-08 | Skipped the Day 2 manual test for now and started building | User asked to start development |
 | 2026-12-08 | App uses only before-decision records; comments edited after the decision date are excluded | Stops later information leaking in |
-| 2026-12-08 | Post-launch complaints (Day 2 step 1) were written by Claude, not the owner, before any test output | Owner asked Claude to do the reading; limitation: the same assistant runs and scores the test and knows Excalidraw's history |
-| 2026-12-08 | Day 5 run as six fresh Claude sessions (tool and plain prompt per feature), outputs checked by the app's quote code | No API key in the cloud environment; same prompt and check as the app |
+| 2026-12-08 | Post-launch complaints (Day 2 step 1) were written by an AI assistant, not the owner, before any test output | Owner asked an AI assistant to do the reading; limitation: the same assistant runs and scores the test and knows Excalidraw's history |
+| 2026-12-08 | Day 5 run as six fresh AI assistant sessions (tool and plain prompt per feature), outputs checked by the app's quote code | No API key in the cloud environment; same prompt and check as the app |
 | 2026-12-08 | Day 2 by-hand test covered by the Day 5 image cropping tool run | Same before-decision records in a fresh session; it raised points not in the complaints list |
-| 2026-12-08 | Day 5 result: tool and plain prompt each warned about 4 of 14 later complaints (plus 5 and 6 partly); tool had 0 failed quotes, plain 1 | See day5/RESULTS.md; matching done by Claude |
+| 2026-12-08 | Day 5 result: tool and plain prompt each warned about 4 of 14 later complaints (plus 5 and 6 partly); tool had 0 failed quotes, plain 1 | See day5/RESULTS.md; matching done by an AI assistant |
 | 2026-12-09 | Day 6 session plan and notes sheet written (day6/) | Testers bring their own idea and feedback; app runs from the owner's laptop until the AI Gateway card is added |
 | 2026-12-09 | Case study draft and 60-second demo script written before Day 6, with marked placeholders for tester results | Owner asked to push ahead; tester results need real sessions and are not invented |
-| 2026-12-09 | Day 6 sessions simulated by Claude (three PM personas, synthetic feedback), labelled as simulated everywhere | Owner has no testers; this is a working model for pitching. Next step: real testers |
+| 2026-12-09 | Day 6 sessions simulated by an AI assistant (three PM personas, synthetic feedback), labelled as simulated everywhere | Owner has no testers; this is a working model for pitching. Next step: real testers |
 | 2026-12-09 | Fixed: result text showed internal record ids (p14, r30); now shows the labels on the quotes | Seen in 3 of 3 simulated sessions |
 | 2026-12-09 | Added a setup check before `npm run dev` and repo-root shortcuts (`npm run setup`, `npm run dev`) | Owner couldn't start the app locally on Windows |
 | 2026-12-09 | Added "Show saved sample": the Day 5 tool results, re-checked by the quote code, shown with a "Saved sample, not a live run" badge | Owner has no API credit for recording the demo; live mode unchanged |

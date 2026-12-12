@@ -1,5 +1,5 @@
 // Builds src/data/samples.json: saved results for the "Show saved sample" button.
-// Source: the Day 5 tool runs (the app's prompt, run 2026-12-08 in a fresh Claude session),
+// Source: the Day 5 tool runs (the app's prompt, run 2026-12-08 in a fresh AI assistant session),
 // re-checked here with the app's own quote code. Usage (from app/): node scripts-samples.ts
 import { readFileSync, writeFileSync } from "node:fs";
 import { verifyResult, type RawResult, type SourceRecord } from "./src/lib/verify.ts";

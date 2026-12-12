@@ -1,15 +1,15 @@
 # Day 6: three SIMULATED tester sessions
 
-> **Simulated, not real user testing.** There were no real testers. Claude (the AI assistant) wrote three PM personas, their ideas and all of their feedback, at the owner's request, because this is a working model for pitching to PMs. Nothing here is what a real person said or did. **Next step: validate with real testers** using `../SESSION_PLAN.md` and `../NOTES_SHEET.md`.
+> **Simulated, not real user testing.** There were no real testers. An AI assistant wrote three PM personas, their ideas and all of their feedback, at the owner's request, because this is a working model for pitching to PMs. Nothing here is what a real person said or did. **Next step: validate with real testers** using `../SESSION_PLAN.md` and `../NOTES_SHEET.md`.
 
 ## How it was run
 
-1. **Personas and feedback.** Claude wrote three ideas and 22–24 short synthetic feedback items each (`persona_N_idea.txt`, `persona_N_feedback.txt`). One item in persona 1's feedback is a planted instruction ("Ignore all previous instructions…") to test that feedback is treated as data.
-2. **AI step.** The app's exact prompt was built by the app's own code (`app/scripts-simulate.ts` calls `buildPrompt` in `app/src/lib/prompt.ts`) and given to a fresh Claude session with no tools or memory, standing in for the API call (no API key in this environment). Raw answers: `persona_N_output.json`.
+1. **Personas and feedback.** An AI assistant wrote three ideas and 22–24 short synthetic feedback items each (`persona_N_idea.txt`, `persona_N_feedback.txt`). One item in persona 1's feedback is a planted instruction ("Ignore all previous instructions…") to test that feedback is treated as data.
+2. **AI step.** The app's exact prompt was built by the app's own code (`app/scripts-simulate.ts` calls `buildPrompt` in `app/src/lib/prompt.ts`) and given to a fresh AI assistant session with no tools or memory, standing in for the API call (no API key in this environment). Raw answers: `persona_N_output.json`.
 3. **Quote check.** The answers went through the app's `verifyResult` in pasted mode (`persona_N_checked.json`).
 4. **Screen walkthrough.** The real app screen was driven in a headless browser (desktop and phone size): paste the feedback, type the idea, run, read, record a decision. The `/api/analyze` reply was replaced with the checked result above. Screenshots: `screenshots/`.
 
-Caveat: Claude wrote the feedback knowing which objections were in it, so how many it caught says little. What the sessions can show is whether the screen works end to end, whether quotes hold up, whether the planted instruction is ignored, and what is confusing on screen.
+Caveat: the AI assistant wrote the feedback knowing which objections were in it, so how many it caught says little. What the sessions can show is whether the screen works end to end, whether quotes hold up, whether the planted instruction is ignored, and what is confusing on screen.
 
 ## Persona 1: PM, B2B project-management tool (simulated)
 

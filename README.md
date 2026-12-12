@@ -19,10 +19,10 @@ Case study: could feedback that existed before an Excalidraw feature was built h
 | Step | Result | Where |
 |---|---|---|
 | Day 1: choose features | Font picker, canvas search, image cropping (9 screened) | [data/day1/DAY1_REPORT.md](data/day1/DAY1_REPORT.md) |
-| Day 2: complaints after launch | 14 complaints, written by Claude before any test run | [day2/complaints.md](day2/complaints.md) |
+| Day 2: complaints after launch | 14 complaints, written by an AI assistant before any test run | [day2/complaints.md](day2/complaints.md) |
 | Day 3–4: app | One screen, AI step, code-level quote check | [app/](app/) |
 | Day 5: before-and-after test | Tool and plain prompt each warned about 4 of 14 later complaints; tool had 0 failed quotes | [day5/RESULTS.md](day5/RESULTS.md) |
-| Day 6: tester sessions | **Simulated** by Claude (three PM personas, synthetic feedback). Not real user testing | [day6/simulated/SESSIONS.md](day6/simulated/SESSIONS.md) |
+| Day 6: tester sessions | **Simulated** by an AI assistant (three PM personas, synthetic feedback). Not real user testing | [day6/simulated/SESSIONS.md](day6/simulated/SESSIONS.md) |
 | Day 7: case study and demo | Done | [case_study/](case_study/) |
 
 **Next step: validate with real testers** using [day6/SESSION_PLAN.md](day6/SESSION_PLAN.md).

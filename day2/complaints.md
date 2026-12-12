@@ -1,6 +1,6 @@
 # Post-launch complaints (Day 2, step 1)
 
-**Written by Claude (the AI assistant), not by the project owner**, on 2026-12-08 at about 16:05 UTC, at the owner's request.
+**Written by an AI assistant, not by the project owner**, on 2026-12-08 at about 16:05 UTC, at the owner's request.
 Written from `after_launch/*.md` only, before any tool or plain-prompt output existed for these features. Committed before the runs (see git history).
 Limitation for the case study: the same assistant later runs and scores the test, and it already knows Excalidraw's public history.
 

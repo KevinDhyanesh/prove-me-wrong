@@ -1,6 +1,6 @@
 # Prove Me Wrong: could feedback written before a feature predict the complaints after launch?
 
-> **Draft for pitching.** The tester sessions in sections 1 and 5 are **simulated**: Claude played three PM personas with synthetic feedback, because no real testers were available. They show the tool working end to end, not what real PMs think. **Next step: validate with real testers.**
+> **Draft for pitching.** The tester sessions in sections 1 and 5 are **simulated**: An AI assistant played three PM personas with synthetic feedback, because no real testers were available. They show the tool working end to end, not what real PMs think. **Next step: validate with real testers.**
 
 **Demo:** [demo.mp4](demo.mp4) (41 seconds, no sound). It shows the app's saved sample for image cropping, the Day 5 tool result re-checked by the quote code, with an on-screen "Saved sample, not a live run" badge. It is not a live AI call.
 
@@ -60,7 +60,7 @@ Full table: `day5/RESULTS.md`.
 
 ## 5. What testers did, and what changed because of it (simulated)
 
-**These sessions are simulated.** Claude wrote three PM personas, their ideas and 22–24 synthetic feedback items each, ran the app's own prompt in a fresh AI session, checked the output with the app's quote code, and drove the real app screen in a browser. Details: `day6/simulated/SESSIONS.md`.
+**These sessions are simulated.** An AI assistant wrote three PM personas, their ideas and 22–24 synthetic feedback items each, ran the app's own prompt in a fresh AI session, checked the output with the app's quote code, and drove the real app screen in a browser. Details: `day6/simulated/SESSIONS.md`.
 
 | Persona (simulated) | Idea | Quotes failed | Against / for | Simulated decision |
 |---|---|---|---|---|
@@ -75,16 +75,16 @@ Full table: `day5/RESULTS.md`.
 
 **Biggest problem, fixed.** In all three, the result text named records by internal ids ("p14") that appear nowhere else on screen. The code now rewrites them to the labels on the quotes ("item 14", "record 30"). Still open: scrolling to the result on phones, and showing a pasted item's full text without mouse hover.
 
-Because Claude wrote the feedback and knew which objections were in it, how many objections the tool found is not evidence of anything. Real feedback and real PMs are needed for that.
+Because the AI assistant wrote the feedback and knew which objections were in it, how many objections the tool found is not evidence of anything. Real feedback and real PMs are needed for that.
 
 ## 6. Limitations
 
-- **One person did the reading and scoring.** The later complaints, the runs and the matching were all done by Claude (the AI assistant), at the owner's request. Matching is a judgment call, and Claude already knows Excalidraw's public history, which may have helped both prompts equally.
-- **Not run through the app's API.** The six runs were fresh Claude sessions given the prompt text, because no API key was available in the build environment. The prompt and the quote check are the same code the app uses.
+- **One person did the reading and scoring.** The later complaints, the runs and the matching were all done by an AI assistant, at the owner's request. Matching is a judgment call, and the AI assistant already knows Excalidraw's public history, which may have helped both prompts equally.
+- **Not run through the app's API.** The six runs were fresh AI assistant sessions given the prompt text, because no API key was available in the build environment. The prompt and the quote check are the same code the app uses.
 - **Small sample.** Three features, one run per prompt each. These are counts, not rates.
 - **GitHub issues are not all users.** They come from people who use GitHub and care enough to write.
 - **Unmatched does not mean wrong.** Some warnings were fair points that never became complaints, sometimes because the team designed around them.
-- **The tester sessions are simulated.** No real PM used the tool. The personas, their feedback and their decisions were written by Claude.
+- **The tester sessions are simulated.** No real PM used the tool. The personas, their feedback and their decisions were written by an AI assistant.
 - This does not show that the tool would have improved Excalidraw's decisions, or that it predicts success.
 
 ## 7. What to do next, or why to stop
