@@ -40,4 +40,17 @@ Case study: could feedback that existed before an Excalidraw feature was built h
 | `day5/`, `day6/` | Test prompts, raw AI outputs and checked outputs |
 | `case_study/` | Case study, demo script and demo video |
 
+## Scripts
+
+Run them from the repository root with Python 3, in this order. Only the first two use the network (GitHub API); the rest rebuild files from data already saved in the repository.
+
+| Script | What it does | Writes |
+|---|---|---|
+| `python3 scripts/day1_check.py data/day1` | Day 1: counts each candidate feature's issues before the decision and after launch (needs the `gh` CLI) | `data/day1/raw/` |
+| `python3 scripts/collect.py` | Collects issue bodies and comments for the chosen features (uses `$GITHUB_TOKEN` or `gh auth token` if available) | `data/feedback/` |
+| `python3 scripts/build_records.py` | Builds one record per issue body or comment from the saved raw data (no network) | `data/feedback/records.jsonl` |
+| `python3 scripts/build_app_data.py` | Builds the app's feedback files from records written before each decision date | `app/src/data/` |
+| `python3 scripts/build_day2_pack.py` | Builds the Day 2 after-launch reading pack and by-hand prompt | `day2/` |
+| `python3 scripts/build_day5_prompts.py` | Builds the Day 5 tool and plain prompts per feature | `day5/` |
+
 API keys never go in this repository.
