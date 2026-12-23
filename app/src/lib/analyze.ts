@@ -1,13 +1,18 @@
 import "server-only";
 import { generateText, Output } from "ai";
 import { anthropic } from "@ai-sdk/anthropic";
+import { createGoogle } from "@ai-sdk/google";
 import { z } from "zod";
 import { verifyResult, type RawResult, type SourceRecord } from "./verify";
 import { buildPrompt } from "./prompt";
 
-// Local: set ANTHROPIC_API_KEY in .env.local and the Anthropic API is called directly.
-// On Vercel without that key, the request goes through Vercel AI Gateway (no stored key).
+// The first of these that is set decides the provider:
+// 1. GEMINI_API_KEY: Google Gemini API. 2. ANTHROPIC_API_KEY: Anthropic API.
+// 3. Neither: Vercel AI Gateway (works on Vercel only, no stored key).
+// AI_MODEL overrides the default model and must be a model id of the provider in use.
 function model() {
+  const geminiKey = process.env.GEMINI_API_KEY;
+  if (geminiKey) return createGoogle({ apiKey: geminiKey })(process.env.AI_MODEL || "gemini-3.8-flash");
   if (process.env.ANTHROPIC_API_KEY) return anthropic(process.env.AI_MODEL || "claude-sonnet-5-5");
   return process.env.AI_MODEL || "anthropic/claude-sonnet-5.5";
 }

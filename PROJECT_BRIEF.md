@@ -211,3 +211,4 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-09 | Added a setup check before `npm run dev` and repo-root shortcuts (`npm run setup`, `npm run dev`) | Owner couldn't start the app locally on Windows |
 | 2026-12-09 | Added "Show saved sample": the Day 5 tool results, re-checked by the quote code, shown with a "Saved sample, not a live run" badge | Owner has no API credit for recording the demo; live mode unchanged |
 | 2026-12-09 | Demo recorded by the owner (41 s, no sound, saved sample mode) and added as case_study/demo.mp4, compressed to 720p | Original 41 MB file kept in project files |
+| 2026-12-23 | Live AI step now uses the Google Gemini API (`GEMINI_API_KEY`, default `gemini-3.8-flash`); Anthropic key and AI Gateway kept as fallbacks | Owner's choice. The Day 5 results and saved samples came from an earlier AI assistant run, not Gemini |

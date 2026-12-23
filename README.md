@@ -12,7 +12,7 @@ Case study: could feedback that existed before an Excalidraw feature was built h
 
 - **Case study:** [case_study/CASE_STUDY.md](case_study/CASE_STUDY.md)
 - **Demo video (41 s, no sound):** [case_study/demo.mp4](case_study/demo.mp4). It shows the app's **saved sample** for image cropping, labelled on screen "Saved sample, not a live run". Script: [case_study/DEMO_SCRIPT.md](case_study/DEMO_SCRIPT.md)
-- **Run the app:** [app/README.md](app/README.md). Live mode needs an Anthropic API key; **Show saved sample** needs no key.
+- **Run the app:** [app/README.md](app/README.md). Live mode needs a Google Gemini API key; **Show saved sample** needs no key.
 
 ## What was done
 
