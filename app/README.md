@@ -1,6 +1,6 @@
 # Prove Me Wrong: app
 
-Next.js app. One screen: choose an Excalidraw feature (or paste feedback), describe an idea, get the case against it.
+Next.js app. Describe an idea, choose an Excalidraw feature (or paste feedback), and get the case against it.
 
 - `src/lib/verify.ts`: the word-for-word quote check and people count. Code, not the AI, removes failed quotes and empty claims.
 - `src/lib/analyze.ts`: the AI step (AI SDK, server only). Uses the Google Gemini API: `gemini-3.8-flash`, then `gemini-3.5-flash-lite` if that is overloaded, over its limit or slower than 60 seconds. `AI_MODEL` replaces both with one model.
