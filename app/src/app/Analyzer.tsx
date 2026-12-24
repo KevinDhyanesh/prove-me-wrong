@@ -126,7 +126,7 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
             </button>
           )}
           <span className="hint" style={{ marginTop: 0 }}>
-            {idea.length > MAX_IDEA ? `${idea.length}/${MAX_IDEA} characters, too long` : loading ? "This can take up to a minute." : ""}
+            {idea.length > MAX_IDEA ? `${idea.length}/${MAX_IDEA} characters, too long` : loading ? "This can take up to two minutes." : ""}
           </span>
         </div>
         <p className="hint">

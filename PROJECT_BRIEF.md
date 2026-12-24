@@ -216,3 +216,4 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-24 | Pasted feedback with no blank lines counts each line as one comment; results list the comments not quoted | A run left out one pasted comment without saying so |
 | 2026-12-24 | The idea box now comes first and the feedback second; results can be copied and past decisions are listed | The owner pasted the idea into the feedback box because it came first |
 | 2026-12-24 | Live AI on the public site is open to everyone, with no invite link | Owner's choice: little traffic is expected, and the site has its own Gemini key |
+| 2026-12-24 | Real Gemini checked on a private Vercel preview: one run each of the three built-in sets and a pasted set. 48 quotes returned, 0 failed the check, 6 to 81 seconds per run | First runs of the built-in sets with Gemini. These runs were not scored against later complaints, so the Day 5 results still come from the earlier AI assistant runs |
