@@ -2,6 +2,8 @@
 
 Enter a feature idea. Get the strongest case against building it, using only real user quotes.
 
+**Try it:** https://prove-me-wrong-one.vercel.app
+
 Case study: could feedback that existed before an Excalidraw feature was built have predicted the complaints that came after launch? See [PROJECT_BRIEF.md](PROJECT_BRIEF.md) for the full brief, plan and decision log.
 
 [![Demo: Prove Me Wrong on the image cropping idea](case_study/demo.gif)](https://github.com/KevinDhyanesh/prove-me-wrong/raw/main/case_study/demo.mp4)

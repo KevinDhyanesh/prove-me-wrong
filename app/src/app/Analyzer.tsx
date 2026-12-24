@@ -126,9 +126,12 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
             </button>
           )}
           <span className="hint" style={{ marginTop: 0 }}>
-            {idea.length > MAX_IDEA ? `${idea.length}/${MAX_IDEA} characters, too long` : loading ? "This can take up to a minute." : ""}
+            {idea.length > MAX_IDEA ? `${idea.length}/${MAX_IDEA} characters, too long` : loading ? "This can take up to two minutes." : ""}
           </span>
         </div>
+        <p className="hint">
+          A live run sends your idea and any pasted comments to Google&apos;s Gemini AI, and Google may use them to improve its products. Leave out names, emails and anything private. This app doesn&apos;t store them.
+        </p>
         {error && <div className="error" role="alert">{error}</div>}
       </section>
 

@@ -4,7 +4,7 @@
 
 1. **Results you can trust** (below).
 2. **Easier screen:** boxes that are hard to mix up, jump to the result, no sideways scrolling on phones, full comment on tap, copy the result, see past decisions.
-3. **Safe to be public:** invite link for live AI, privacy note, visitor-friendly errors, automatic tests, a Gemini key in its own Google project.
+3. **Safe to be public:** live AI open to everyone, privacy note, visitor-friendly errors, automatic tests, a Gemini key in its own Google project.
 4. **Go live:** run the three built-in sets with real Gemini, merge, publish, check the public site.
 
 **Not goals:** accounts, integrations, confidence scores, or anything else the brief leaves out.
@@ -13,8 +13,8 @@
 
 | Option | Trade-off |
 |---|---|
-| **Invite link (chosen by the owner)** | Invited people can run it; everyone else sees saved samples. Strangers can't use up the daily quota |
-| Everyone, limited per visitor | Easiest to try, but strangers could drain the quota before a pitch |
+| **Invite link (first choice, dropped the same day)** | Invited people can run it; everyone else sees saved samples. Strangers can't use up the daily quota |
+| **Everyone (chosen by the owner)** | Easiest to try. Strangers could drain the daily quota, but the owner expects little traffic and uses a key only for this app |
 | Saved samples only | No quota risk, but nobody can try their own idea |
 
 ## Batch 1 design
@@ -37,3 +37,12 @@ Builder's calls: order of objections and the AI prompt are unchanged, so the Day
 - **Past decisions.** Listed at the bottom of the page, newest first, each removable. They stay in the browser only.
 
 Approach for past decisions: browser storage as today, instead of accounts or a database, which the brief leaves out.
+
+## Batch 3 design
+
+- **Live AI open to everyone.** No invite link and no per-visitor limit. When the quota runs out, the message says so and points to the saved samples.
+- **Privacy note** by the run button: what goes to Google, and what to leave out.
+- **Server log.** A failed AI call logs only the error type, status and provider message. Before, the logged error could include the whole prompt with the pasted comments.
+- **Two sets of error messages.** On Vercel, visitors get messages without setup steps or key names. On a laptop, the owner still sees what to fix.
+- **Browser security headers,** including a content security policy.
+- **Automatic checks on GitHub:** lint, tests and build on every pull request and on main.

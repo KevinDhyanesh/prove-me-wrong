@@ -4,12 +4,38 @@ export class MissingKeyError extends Error {}
 
 const NO_RESULT = "so there is no result.";
 
-// Turns a failed AI call into a message that says what to fix. The provider's own text stays in the server log.
-export function explainFailure(err: unknown): { message: string; status: number } {
+const SAMPLES = "The saved samples still work.";
+
+const lastError = (err: unknown) => (RetryError.isInstance(err) ? err.lastError : err);
+
+// AI SDK errors carry the whole request, including pasted comments. Log only these fields.
+export function failureForLog(err: unknown): { name: string; status: number | undefined; message: string } {
+  const cause = lastError(err);
+  return {
+    name: cause instanceof Error ? cause.name : "unknown",
+    status: APICallError.isInstance(cause) ? cause.statusCode : undefined,
+    message: cause instanceof Error ? cause.message : String(cause),
+  };
+}
+
+// Visitors to the public site can't fix a key or a setting, so they get what to do next instead.
+function publicMessage(status: number): string {
+  if (status === 429) return `The live AI has reached its usage limit, ${NO_RESULT} Try again in a minute. If it still fails, try tomorrow. ${SAMPLES}`;
+  if (status === 504) return `The live AI took too long to answer, ${NO_RESULT} Try again, or use less feedback. ${SAMPLES}`;
+  return `The live AI isn't available right now, ${NO_RESULT} Try again in a few minutes. ${SAMPLES}`;
+}
+
+export function explainFailure(err: unknown, publicSite: boolean): { message: string; status: number } {
+  const failure = ownerMessage(err);
+  return publicSite ? { status: failure.status, message: publicMessage(failure.status) } : failure;
+}
+
+// Says what to fix, for the person running the app. The provider's own text stays in the server log.
+function ownerMessage(err: unknown): { message: string; status: number } {
   if (err instanceof MissingKeyError) {
     return { status: 500, message: `No AI key is set, ${NO_RESULT} Add GEMINI_API_KEY to app/.env.local, then stop and restart the app.` };
   }
-  const cause = RetryError.isInstance(err) ? err.lastError : err;
+  const cause = lastError(err);
   if (cause instanceof Error && cause.name === "TimeoutError") {
     return { status: 504, message: `The AI provider took too long to answer, ${NO_RESULT} Try again, or use less feedback.` };
   }

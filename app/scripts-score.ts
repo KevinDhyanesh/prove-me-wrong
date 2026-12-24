@@ -7,7 +7,7 @@ const FEATURES = ["font_picker", "canvas_search", "image_cropping"];
 const summary: Record<string, unknown> = {};
 for (const f of FEATURES) {
   const data = JSON.parse(readFileSync(`src/data/${f}.json`, "utf8"));
-  const records: SourceRecord[] = data.records.map((r: any, i: number) => ({ id: `r${i + 1}`, text: r.text, url: r.url, author: r.author }));
+  const records: SourceRecord[] = data.records.map((r: SourceRecord, i: number) => ({ id: `r${i + 1}`, text: r.text, url: r.url, author: r.author }));
   for (const kind of ["tool", "plain"]) {
     const p = `../day5/outputs/${f}_${kind}.json`;
     if (!existsSync(p)) { summary[`${f}_${kind}`] = "missing"; continue; }
