@@ -109,11 +109,28 @@ export function verifyResult(raw: RawResult, records: SourceRecord[], pasted: bo
   };
 }
 
-// Pasted feedback: one item per blank-line-separated block.
+// Pasted feedback: blank lines separate comments. With no blank line, each line is its own comment.
+export function pasteMode(text: string): "blank" | "line" {
+  return /\n\s*\n/.test(text.trim()) ? "blank" : "line";
+}
+
 export function splitPasted(text: string): SourceRecord[] {
   return text
-    .split(/\n\s*\n/)
+    .trim()
+    .split(pasteMode(text) === "blank" ? /\n\s*\n/ : /\n/)
     .map((t) => t.trim())
     .filter(Boolean)
     .map((t, i) => ({ id: `p${i + 1}`, text: t }));
+}
+
+// Records that at least one shown quote came from. The page uses it to say what was left out.
+export function quotedIds(r: Pick<CheckedResult, "against" | "for">): Set<string> {
+  return new Set([...r.against, ...r.for].flatMap((c) => c.quotes.map((q) => q.id)));
+}
+
+export function checksSentence({ quotesReturned, quotesFailed, claimsDropped }: CheckedResult["checks"]): string {
+  const claims = `${claimsDropped} claim${claimsDropped === 1 ? "" : "s"} left with no quotes`;
+  if (quotesFailed === 0) return claimsDropped === 0 ? "" : `Removed ${claims}.`;
+  const failed = `${quotesFailed} of ${quotesReturned} quotes failed that check and ${quotesFailed === 1 ? "was" : "were"} removed`;
+  return claimsDropped === 0 ? `${failed}.` : `${failed}, along with ${claims}.`;
 }

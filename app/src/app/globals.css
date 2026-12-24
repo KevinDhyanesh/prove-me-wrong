@@ -55,3 +55,8 @@ fieldset { border: 0; padding: 0; margin: 0; }
 button.secondary { font: inherit; background: transparent; color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); padding: 9px 16px; cursor: pointer; }
 button.secondary:disabled { opacity: 0.5; cursor: default; }
 .sample-badge { margin: 24px 0 0; padding: 10px 14px; border: 2px dashed #b7791f; background: #fffaf0; color: #744210; border-radius: var(--radius); font-size: 0.9rem; }
+.ran-for { margin: 24px 0 0; color: var(--muted); font-size: 0.95rem; overflow-wrap: anywhere; }
+summary { cursor: pointer; }
+ul.unquoted { margin: 12px 0 0; padding: 0; list-style: none; }
+ul.unquoted li { padding: 8px 12px; margin-bottom: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; font-size: 0.95rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+ul.unquoted .src { display: block; font-size: 0.8rem; color: var(--muted); }

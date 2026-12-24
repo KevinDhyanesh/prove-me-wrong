@@ -21,7 +21,7 @@ export function listFeatures() {
 
 // Short ids (r1, r2, ...) for the AI; authors stay on the server.
 export function featureRecords(key: string): SourceRecord[] | null {
+  if (!Object.hasOwn(FILES, key)) return null; // plain lookup would accept "constructor"
   const f = FILES[key];
-  if (!f) return null;
   return f.records.map((r, i) => ({ id: `r${i + 1}`, text: r.text, url: r.url, author: r.author }));
 }
