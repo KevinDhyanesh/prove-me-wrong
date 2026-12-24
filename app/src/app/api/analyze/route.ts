@@ -1,5 +1,5 @@
 import { analyze } from "@/lib/analyze";
-import { explainFailure } from "@/lib/failure";
+import { explainFailure, failureForLog } from "@/lib/failure";
 import { featureRecords } from "@/lib/features";
 import { parseRequest } from "@/lib/request";
 
@@ -19,8 +19,8 @@ export async function POST(req: Request) {
     const result = await analyze(idea, records, pasted);
     return Response.json({ ...result, recordCount: records.length });
   } catch (err) {
-    console.error("analyze failed", err);
-    const { message, status } = explainFailure(err);
+    console.error("analyze failed", failureForLog(err));
+    const { message, status } = explainFailure(err, Boolean(process.env.VERCEL));
     return bad(message, status);
   }
 }
