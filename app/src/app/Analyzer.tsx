@@ -1,7 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { checksSentence, pasteMode, quotedIds, splitPasted, type CheckedQuote, type CheckedResult, type SourceRecord } from "@/lib/verify";
+import { useEffect, useRef, useState } from "react";
+import { checksSentence, normaliseWhitespace, pasteMode, quotedIds, splitPasted, type CheckedQuote, type CheckedResult, type SourceRecord } from "@/lib/verify";
+import { raisedBy, resultAsText } from "@/lib/share";
+import { addDecision, removeDecision, useDecisions } from "./decisions";
 
 type Feature = { key: string; label: string; main_pr: number; decision_date: string; records: number; people: number };
 type Result = CheckedResult & { recordCount: number };
@@ -64,9 +66,19 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
 
   return (
     <>
-      <section className="card" aria-labelledby="s1">
-        <span className="step" id="s1">1. Choose the feedback</span>
-        <div className="choices" role="group" aria-labelledby="s1">
+      <section className="card">
+        <label className="step" htmlFor="idea">1. Describe your feature idea</label>
+        <textarea
+          id="idea"
+          value={idea}
+          onChange={(e) => setIdea(e.target.value)}
+          placeholder="Let users pick from several fonts, including a normal non-handwritten one, from a font picker in the properties panel."
+        />
+      </section>
+
+      <section className="card" aria-labelledby="s2">
+        <span className="step" id="s2">2. Choose what users said</span>
+        <div className="choices" role="group" aria-labelledby="s2">
           {features.map((f) => (
             <button key={f.key} className="choice" aria-pressed={source === f.key} onClick={() => setSource(f.key)}>
               {f.label}
@@ -87,9 +99,10 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
         )}
         {isPaste && (
           <>
+            <label className="field" htmlFor="pasted">Comments from your users</label>
             <textarea
-              aria-label="Pasted feedback"
-              style={{ marginTop: 12, minHeight: 180 }}
+              id="pasted"
+              style={{ minHeight: 180 }}
               value={pasted}
               onChange={(e) => setPasted(e.target.value)}
               placeholder={"I can never find the export button.\nExport keeps cropping my diagram."}
@@ -97,20 +110,12 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
             <p className="hint">
               {items.length === 0
                 ? "One comment per line. If a comment runs over several lines, put a blank line between comments. Up to 150,000 characters."
-                : `${items.length} ${items.length === 1 ? "comment" : "comments"}, separated by ${pasteMode(pasted) === "line" ? "line. If one runs over several lines, put a blank line between comments" : "blank lines"}. ${pasted.length.toLocaleString("en-US")} characters.`}
+                : items.length === 1
+                  ? "1 comment. If that is your feature idea, put it in step 1 instead."
+                  : `${items.length} comments, separated by ${pasteMode(pasted) === "line" ? "line. If one runs over several lines, put a blank line between comments" : "blank lines"}. ${pasted.length.toLocaleString("en-US")} characters.`}
             </p>
           </>
         )}
-      </section>
-
-      <section className="card">
-        <label className="step" htmlFor="idea">2. Describe the feature idea</label>
-        <textarea
-          id="idea"
-          value={idea}
-          onChange={(e) => setIdea(e.target.value)}
-          placeholder="Let users pick from several fonts, including a normal non-handwritten one, from a font picker in the properties panel."
-        />
         <div className="row">
           <button className="primary" onClick={run} disabled={loading}>
             {loading ? "Reading the feedback…" : "Make the case against it"}
@@ -128,14 +133,31 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
       </section>
 
       {result && ranFor && <Results key={ranFor.id} result={result} ranFor={ranFor} sampleDate={sampleDate} />}
+      <PastDecisions />
     </>
   );
 }
 
 function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; sampleDate: string | null }) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  const [copied, setCopied] = useState<"yes" | "failed" | null>(null);
+  // Results are remounted for each run, so this moves to the new result once.
+  useEffect(() => {
+    heading.current?.focus({ preventScroll: true });
+    heading.current?.scrollIntoView();
+  }, []);
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(resultAsText(result, ranFor, sampleDate));
+      setCopied("yes");
+    } catch {
+      setCopied("failed");
+    }
+  }
+
   const quoted = quotedIds(result);
   const unquoted = ranFor.items.filter((r) => !quoted.has(r.id));
-  const label = (n: number) => (result.peopleLabel === "people" ? `${n} ${n === 1 ? "person" : "different people"}` : `${n} pasted ${n === 1 ? "item" : "items"}`);
 
   const quote = (q: CheckedQuote, i: number) => (
     <blockquote key={i}>
@@ -143,13 +165,14 @@ function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; 
       {q.url ? (
         <a href={q.url} target="_blank" rel="noreferrer">Record {q.id.slice(1)} on GitHub ↗</a>
       ) : (
-        <span className="src" title={ranFor.items.find((r) => r.id === q.id)?.text}>From pasted item {q.id.slice(1)}</span>
+        <PastedSource quote={q} full={ranFor.items.find((r) => r.id === q.id)?.text ?? ""} />
       )}
     </blockquote>
   );
 
   return (
-    <section aria-live="polite">
+    <section aria-labelledby="result">
+      <h2 id="result" className="result-title" ref={heading} tabIndex={-1}>Result</h2>
       {sampleDate && (
         <p className="sample-badge" role="note">
           <strong>Saved sample, not a live run.</strong> Result of this idea from an earlier run of the same prompt ({sampleDate}), with quotes re-checked by the same code. No AI call was made.
@@ -160,33 +183,39 @@ function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; 
         <br />
         <strong>Feedback:</strong> {ranFor.source}
       </p>
-      <h2>Case against</h2>
+      <div className="row">
+        <button className="secondary" onClick={copy}>Copy result</button>
+        <span className="hint" style={{ marginTop: 0 }} role="status">
+          {copied === "yes" ? "Copied." : copied === "failed" ? "The browser blocked copying. Select the text and copy it yourself." : ""}
+        </span>
+      </div>
+      <h3 className="part">Case against</h3>
       {result.against.length === 0 ? (
         <p className="empty">Not enough evidence against this idea in the feedback. Nothing was invented to fill the space.</p>
       ) : (
         result.against.map((c, i) => (
           <div className="claim" key={i}>
-            <h3>{i + 1}. {c.claim}</h3>
-            <div className="people">Raised by {label(c.people)}</div>
+            <h4>{i + 1}. {c.claim}</h4>
+            <div className="people">Raised by {raisedBy(c.people, result.peopleLabel)}</div>
             {c.quotes.map(quote)}
           </div>
         ))
       )}
 
-      <h2>Case for</h2>
+      <h3 className="part">Case for</h3>
       {result.for.length === 0 ? (
         <p className="empty">No supporting evidence found in the feedback.</p>
       ) : (
         result.for.map((c, i) => (
           <div className="claim for" key={i}>
-            <h3>{c.claim}</h3>
-            <div className="people">Raised by {label(c.people)}</div>
+            <h4>{c.claim}</h4>
+            <div className="people">Raised by {raisedBy(c.people, result.peopleLabel)}</div>
             {c.quotes.map(quote)}
           </div>
         ))
       )}
 
-      <h2>Not enough evidence</h2>
+      <h3 className="part">Not enough evidence</h3>
       {result.unknowns.length === 0 ? (
         <p className="empty">Nothing listed.</p>
       ) : (
@@ -195,7 +224,7 @@ function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; 
 
       {unquoted.length > 0 && (
         <>
-          <h2>Comments not quoted</h2>
+          <h3 className="part">Comments not quoted</h3>
           <details open={unquoted.length <= 10}>
             <summary>
               {unquoted.length} of {result.recordCount} pasted comments {unquoted.length === 1 ? "is" : "are"} not quoted above. Check {unquoted.length === 1 ? "it" : "them"} in case the AI missed something.
@@ -216,17 +245,50 @@ function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; 
   );
 }
 
-function Decision({ ranFor }: { ranFor: { idea: string; source: string } }) {
+// A quote is often part of a longer comment. Tapping its label shows the whole comment.
+function PastedSource({ quote, full }: { quote: CheckedQuote; full: string }) {
+  const label = `From pasted item ${quote.id.slice(1)}`;
+  if (!full || normaliseWhitespace(full) === normaliseWhitespace(quote.text)) return <span className="src">{label}</span>;
+  return (
+    <details className="src">
+      <summary>{label}: show the full comment</summary>
+      <p>{full}</p>
+    </details>
+  );
+}
+
+function PastDecisions() {
+  const decisions = useDecisions();
+  if (decisions.length === 0) return null;
+  return (
+    <details className="card past">
+      <summary>Past decisions ({decisions.length})</summary>
+      <p className="hint">Saved in this browser only.</p>
+      <ul>
+        {decisions.map((d) => (
+          <li key={d.at}>
+            <div>
+              <strong>{d.decision}:</strong> {d.idea}
+              <small>{d.reason}</small>
+              <small>{d.source}, {new Date(d.at).toLocaleDateString()}</small>
+            </div>
+            <button className="secondary" aria-label={`Remove decision: ${d.idea}`} onClick={() => removeDecision(d.at)}>Remove</button>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+function Decision({ ranFor }: { ranFor: Run }) {
   const [choice, setChoice] = useState<string | null>(null);
   const [reason, setReason] = useState("");
-  const [saved, setSaved] = useState(false);
+  const [saved, setSaved] = useState<"yes" | "failed" | null>(null);
 
   function save() {
     if (!choice || !reason.trim()) return;
-    const entry = { at: new Date().toISOString(), idea: ranFor.idea, source: ranFor.source, decision: choice, reason: reason.trim() };
-    const log = JSON.parse(localStorage.getItem("pmw-decisions") ?? "[]");
-    localStorage.setItem("pmw-decisions", JSON.stringify([entry, ...log]));
-    setSaved(true);
+    const ok = addDecision({ at: new Date().toISOString(), idea: ranFor.idea, source: ranFor.source, decision: choice, reason: reason.trim() });
+    setSaved(ok ? "yes" : "failed");
   }
 
   return (
@@ -235,15 +297,16 @@ function Decision({ ranFor }: { ranFor: { idea: string; source: string } }) {
         <legend className="step">3. Record your decision</legend>
         <div className="decisions">
           {["Build", "Change", "Drop"].map((d) => (
-            <button key={d} className="choice" aria-pressed={choice === d} onClick={() => { setChoice(d); setSaved(false); }}>
+            <button key={d} className="choice" aria-pressed={choice === d} onClick={() => { setChoice(d); setSaved(null); }}>
               {d}
             </button>
           ))}
         </div>
-        <input type="text" aria-label="One-line reason" placeholder="One-line reason" value={reason} onChange={(e) => { setReason(e.target.value); setSaved(false); }} maxLength={200} />
+        <input type="text" aria-label="One-line reason" placeholder="One-line reason" value={reason} onChange={(e) => { setReason(e.target.value); setSaved(null); }} maxLength={200} />
         <div className="row">
-          <button className="primary" onClick={save} disabled={!choice || !reason.trim()}>Save decision</button>
-          {saved && <span className="saved">Saved in this browser.</span>}
+          <button className="primary" onClick={save} disabled={!choice || !reason.trim() || saved === "yes"}>Save decision</button>
+          {saved === "yes" && <span className="saved" role="status">Saved. See Past decisions below.</span>}
+          {saved === "failed" && <span role="alert">The browser blocked saving, so this decision is not stored.</span>}
         </div>
       </fieldset>
     </div>

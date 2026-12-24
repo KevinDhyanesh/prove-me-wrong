@@ -214,3 +214,4 @@ Add a line whenever you make a decision. It becomes material for the case study.
 | 2026-12-23 | Live AI step now uses the Google Gemini API (`GEMINI_API_KEY`, default `gemini-3.8-flash`); Anthropic key and AI Gateway kept as fallbacks | Owner's choice. The Day 5 results and saved samples came from an earlier AI assistant run, not Gemini |
 | 2026-12-24 | Ship-ready work split into four batches; on the public site, live AI will need an invite link and everyone else sees saved samples | Owner's choice. Strangers could otherwise use up the daily Gemini quota |
 | 2026-12-24 | Pasted feedback with no blank lines counts each line as one comment; results list the comments not quoted | A run left out one pasted comment without saying so |
+| 2026-12-24 | The idea box now comes first and the feedback second; results can be copied and past decisions are listed | The owner pasted the idea into the feedback box because it came first |
