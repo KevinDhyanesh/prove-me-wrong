@@ -1,18 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import { checksSentence, pasteMode, quotedIds, splitPasted, type CheckedQuote, type CheckedResult, type SourceRecord } from "@/lib/verify";
 
 type Feature = { key: string; label: string; main_pr: number; decision_date: string; records: number; people: number };
-type Quote = { id: string; text: string; url?: string };
-type Claim = { claim: string; quotes: Quote[]; people: number };
-type Result = {
-  against: Claim[];
-  for: Claim[];
-  unknowns: string[];
-  checks: { quotesReturned: number; quotesFailed: number; claimsDropped: number };
-  peopleLabel: "people" | "pasted items";
-  recordCount: number;
-};
+type Result = CheckedResult & { recordCount: number };
+// What a result was run on, copied at that moment so later edits to the boxes can't change it.
+type Run = { id: number; idea: string; source: string; items: SourceRecord[] };
 
 type Sample = { idea: string; runDate: string; result: Result };
 
@@ -25,10 +19,12 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<Result | null>(null);
-  const [ranFor, setRanFor] = useState<{ idea: string; source: string } | null>(null);
+  const [ranFor, setRanFor] = useState<Run | null>(null);
   const [sampleDate, setSampleDate] = useState<string | null>(null);
 
   const isPaste = source === "paste";
+  const items = splitPasted(pasted);
+  const sourceName = isPaste ? "Pasted feedback" : features.find((f) => f.key === source)?.label ?? source;
   const sample = isPaste ? undefined : samples[source];
 
   // A saved result from an earlier run. No AI call, no network. Always shown with a "Saved sample" badge.
@@ -38,7 +34,7 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
     setIdea(sample.idea);
     setResult(sample.result);
     setSampleDate(sample.runDate);
-    setRanFor({ idea: sample.idea, source: features.find((f) => f.key === source)?.label ?? source });
+    setRanFor({ id: Date.now(), idea: sample.idea, source: sourceName, items: [] });
   }
 
   async function run() {
@@ -58,7 +54,7 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
       const data = await res.json().catch(() => null);
       if (!res.ok || !data) throw new Error(data?.error ?? "The AI step failed, so there is no result. Try again in a minute.");
       setResult(data);
-      setRanFor({ idea: idea.trim(), source: isPaste ? "Pasted feedback" : features.find((f) => f.key === source)?.label ?? source });
+      setRanFor({ id: Date.now(), idea: idea.trim(), source: sourceName, items: isPaste ? items : [] });
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     } finally {
@@ -81,7 +77,7 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
           ))}
           <button className="choice" aria-pressed={isPaste} onClick={() => setSource("paste")}>
             Paste your own
-            <small>Separate items with a blank line</small>
+            <small>One comment per line</small>
           </button>
         </div>
         {!isPaste && (
@@ -96,9 +92,13 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
               style={{ marginTop: 12, minHeight: 180 }}
               value={pasted}
               onChange={(e) => setPasted(e.target.value)}
-              placeholder={"I can never find the export button.\n\nExport keeps cropping my diagram."}
+              placeholder={"I can never find the export button.\nExport keeps cropping my diagram."}
             />
-            <p className="hint">{pasted.trim() ? `${pasted.trim().split(/\n\s*\n/).length} items, ${pasted.length.toLocaleString()} characters` : "Up to 150,000 characters."}</p>
+            <p className="hint">
+              {items.length === 0
+                ? "One comment per line. If a comment runs over several lines, put a blank line between comments. Up to 150,000 characters."
+                : `${items.length} ${items.length === 1 ? "comment" : "comments"}, separated by ${pasteMode(pasted) === "line" ? "line. If one runs over several lines, put a blank line between comments" : "blank lines"}. ${pasted.length.toLocaleString("en-US")} characters.`}
+            </p>
           </>
         )}
       </section>
@@ -127,22 +127,23 @@ export default function Analyzer({ features, samples }: { features: Feature[]; s
         {error && <div className="error" role="alert">{error}</div>}
       </section>
 
-      {result && ranFor && <Results result={result} ranFor={ranFor} pastedText={isPaste ? pasted : ""} sampleDate={sampleDate} />}
+      {result && ranFor && <Results key={ranFor.id} result={result} ranFor={ranFor} sampleDate={sampleDate} />}
     </>
   );
 }
 
-function Results({ result, ranFor, pastedText, sampleDate }: { result: Result; ranFor: { idea: string; source: string }; pastedText: string; sampleDate: string | null }) {
-  const pastedItems = pastedText ? pastedText.trim().split(/\n\s*\n/).map((t) => t.trim()).filter(Boolean) : [];
+function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; sampleDate: string | null }) {
+  const quoted = quotedIds(result);
+  const unquoted = ranFor.items.filter((r) => !quoted.has(r.id));
   const label = (n: number) => (result.peopleLabel === "people" ? `${n} ${n === 1 ? "person" : "different people"}` : `${n} pasted ${n === 1 ? "item" : "items"}`);
 
-  const quote = (q: Quote, i: number) => (
+  const quote = (q: CheckedQuote, i: number) => (
     <blockquote key={i}>
       “{q.text}”
       {q.url ? (
         <a href={q.url} target="_blank" rel="noreferrer">Record {q.id.slice(1)} on GitHub ↗</a>
       ) : (
-        <span className="src" title={pastedItems[Number(q.id.slice(1)) - 1] ?? ""}>From pasted item {q.id.slice(1)}</span>
+        <span className="src" title={ranFor.items.find((r) => r.id === q.id)?.text}>From pasted item {q.id.slice(1)}</span>
       )}
     </blockquote>
   );
@@ -154,6 +155,11 @@ function Results({ result, ranFor, pastedText, sampleDate }: { result: Result; r
           <strong>Saved sample, not a live run.</strong> Result of this idea from an earlier run of the same prompt ({sampleDate}), with quotes re-checked by the same code. No AI call was made.
         </p>
       )}
+      <p className="ran-for">
+        <strong>Idea:</strong> {ranFor.idea}
+        <br />
+        <strong>Feedback:</strong> {ranFor.source}
+      </p>
       <h2>Case against</h2>
       {result.against.length === 0 ? (
         <p className="empty">Not enough evidence against this idea in the feedback. Nothing was invented to fill the space.</p>
@@ -187,11 +193,22 @@ function Results({ result, ranFor, pastedText, sampleDate }: { result: Result; r
         <ul className="unknowns">{result.unknowns.map((u, i) => <li key={i}>{u}</li>)}</ul>
       )}
 
+      {unquoted.length > 0 && (
+        <>
+          <h2>Comments not quoted</h2>
+          <details open={unquoted.length <= 10}>
+            <summary>
+              {unquoted.length} of {result.recordCount} pasted comments {unquoted.length === 1 ? "is" : "are"} not quoted above. Check {unquoted.length === 1 ? "it" : "them"} in case the AI missed something.
+            </summary>
+            <ul className="unquoted">
+              {unquoted.map((r) => <li key={r.id}><span className="src">Item {r.id.slice(1)}</span>{r.text}</li>)}
+            </ul>
+          </details>
+        </>
+      )}
+
       <p className="checks" style={{ marginTop: 20 }}>
-        Read {result.recordCount} items. Every quote shown was checked word for word against its source by code, not the AI.
-        {result.checks.quotesFailed > 0 && ` ${result.checks.quotesFailed} of ${result.checks.quotesReturned} quotes failed that check and were removed`}
-        {result.checks.claimsDropped > 0 && `, along with ${result.checks.claimsDropped} claim${result.checks.claimsDropped === 1 ? "" : "s"} left with no quotes`}
-        {result.checks.quotesFailed > 0 && "."}
+        Read {result.recordCount} {result.recordCount === 1 ? "item" : "items"} and quoted {quoted.size} of them. Every quote shown was checked word for word against its source by code, not the AI. {checksSentence(result.checks)}
       </p>
 
       <Decision ranFor={ranFor} />
@@ -206,7 +223,7 @@ function Decision({ ranFor }: { ranFor: { idea: string; source: string } }) {
 
   function save() {
     if (!choice || !reason.trim()) return;
-    const entry = { at: new Date().toISOString(), ...ranFor, decision: choice, reason: reason.trim() };
+    const entry = { at: new Date().toISOString(), idea: ranFor.idea, source: ranFor.source, decision: choice, reason: reason.trim() };
     const log = JSON.parse(localStorage.getItem("pmw-decisions") ?? "[]");
     localStorage.setItem("pmw-decisions", JSON.stringify([entry, ...log]));
     setSaved(true);

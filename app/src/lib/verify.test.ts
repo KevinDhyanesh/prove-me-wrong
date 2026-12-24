@@ -1,7 +1,7 @@
 // Run with: npm test  (node's built-in test runner, TypeScript via type stripping)
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { quoteAppearsIn, verifyResult, splitPasted, type SourceRecord } from "./verify.ts";
+import { checksSentence, pasteMode, quotedIds, quoteAppearsIn, verifyResult, splitPasted, type SourceRecord } from "./verify.ts";
 
 const records: SourceRecord[] = [
   { id: "r1", text: "I really need more fonts.\nThe hand-drawn one is hard to read in diagrams.", author: "alice", url: "https://x/1" },
@@ -74,4 +74,26 @@ test("record ids in claims and unknowns become the labels people see", () => {
   assert.equal(out.unknowns[0], "Record item 1 was ignored; p9 is not a record");
   const gh = verifyResult({ against: [], for: [], unknowns: ["r3 suggests"] }, records, false);
   assert.equal(gh.unknowns[0], "Record 3 suggests");
+});
+
+test("with no blank line, each pasted line is its own comment", () => {
+  const items = splitPasted("Search is too slow\r\nI lost my notes\r\n");
+  assert.deepEqual(items, [{ id: "p1", text: "Search is too slow" }, { id: "p2", text: "I lost my notes" }]);
+  assert.equal(pasteMode("one\ntwo\n\n"), "line"); // trailing blank lines don't count
+  assert.equal(pasteMode("one\r\ntwo\r\n\r\nthree"), "blank");
+  assert.equal(splitPasted("one\r\ntwo\r\n\r\nthree").length, 2);
+  assert.deepEqual(splitPasted(" \n \n"), []);
+});
+
+test("quotedIds covers both sides and counts a record once", () => {
+  const c = (...ids: string[]) => ({ claim: "c", people: 1, quotes: ids.map((id) => ({ id, text: "t" })) });
+  assert.deepEqual([...quotedIds({ against: [c("p1", "p2")], for: [c("p2", "p4")] })], ["p1", "p2", "p4"]);
+});
+
+test("the check sentence reads correctly in every case", () => {
+  const s = (quotesReturned: number, quotesFailed: number, claimsDropped: number) => checksSentence({ quotesReturned, quotesFailed, claimsDropped });
+  assert.equal(s(5, 0, 0), "");
+  assert.equal(s(5, 0, 1), "Removed 1 claim left with no quotes.");
+  assert.equal(s(5, 1, 0), "1 of 5 quotes failed that check and was removed.");
+  assert.equal(s(5, 2, 2), "2 of 5 quotes failed that check and were removed, along with 2 claims left with no quotes.");
 });
