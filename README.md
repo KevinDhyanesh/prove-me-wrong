@@ -1,4 +1,4 @@
-# Prove Me Wrong
+<h1><img src="docs/images/logo-wide.svg" alt="Prove Me Wrong" width="100%"></h1>
 
 **Enter a feature idea. Get the strongest case against building it, using only real user quotes.**
 
