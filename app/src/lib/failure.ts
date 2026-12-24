@@ -6,7 +6,7 @@ const NO_RESULT = "so there is no result.";
 
 const SAMPLES = "The saved samples still work.";
 
-const lastError = (err: unknown) => (RetryError.isInstance(err) ? err.lastError : err);
+export const lastError = (err: unknown) => (RetryError.isInstance(err) ? err.lastError : err);
 
 // AI SDK errors carry the whole request, including pasted comments. Log only these fields.
 export function failureForLog(err: unknown): { name: string; status: number | undefined; message: string } {

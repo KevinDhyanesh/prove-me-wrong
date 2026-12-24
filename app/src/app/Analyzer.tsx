@@ -6,7 +6,7 @@ import { raisedBy, resultAsText } from "@/lib/share";
 import { addDecision, removeDecision, useDecisions } from "./decisions";
 
 type Feature = { key: string; label: string; main_pr: number; decision_date: string; records: number; people: number };
-type Result = CheckedResult & { recordCount: number };
+type Result = CheckedResult & { recordCount: number; model?: string }; // saved samples have no model
 // What a result was run on, copied at that moment so later edits to the boxes can't change it.
 type Run = { id: number; idea: string; source: string; items: SourceRecord[] };
 
@@ -241,6 +241,7 @@ function Results({ result, ranFor, sampleDate }: { result: Result; ranFor: Run; 
 
       <p className="checks" style={{ marginTop: 20 }}>
         Read {result.recordCount} {result.recordCount === 1 ? "item" : "items"} and quoted {quoted.size} of them. Every quote shown was checked word for word against its source by code, not the AI. {checksSentence(result.checks)}
+        {result.model && ` AI model: ${result.model}.`}
       </p>
 
       <Decision ranFor={ranFor} />
