@@ -30,7 +30,7 @@ if (present.length) {
   }
 }
 const env = existsSync(".env.local") ? readFileSync(".env.local", "utf8") : "";
-if (!/^\s*ANTHROPIC_API_KEY\s*=\s*\S+/m.test(env)) {
-  console.warn("\n[setup] No ANTHROPIC_API_KEY in .env.local. The page will open, but 'Make the case against it' will fail.");
-  console.warn("        Fix: copy .env.example to .env.local and paste your key after ANTHROPIC_API_KEY=\n");
+if (!/^[ \t]*(GEMINI|ANTHROPIC)_API_KEY[ \t]*=[ \t]*\S+/m.test(env)) {
+  console.warn("\n[setup] No GEMINI_API_KEY in .env.local. The page will open, but 'Make the case against it' will fail.");
+  console.warn("        Fix: copy .env.example to .env.local and paste your key after GEMINI_API_KEY=\n");
 }

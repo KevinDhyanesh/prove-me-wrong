@@ -1,4 +1,5 @@
 import { analyze } from "@/lib/analyze";
+import { explainFailure } from "@/lib/failure";
 import { featureRecords } from "@/lib/features";
 import { splitPasted } from "@/lib/verify";
 
@@ -42,6 +43,7 @@ export async function POST(req: Request) {
     return Response.json({ ...result, recordCount: records.length });
   } catch (err) {
     console.error("analyze failed", err);
-    return bad("The AI step failed, so there is no result. Nothing was invented to fill the gap. Try again in a minute.", 502);
+    const { message, status } = explainFailure(err);
+    return bad(message, status);
   }
 }
