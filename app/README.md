@@ -3,7 +3,7 @@
 Next.js app. One screen: choose an Excalidraw feature (or paste feedback), describe an idea, get the case against it.
 
 - `src/lib/verify.ts`: the word-for-word quote check and people count. Code, not the AI, removes failed quotes and empty claims.
-- `src/lib/analyze.ts`: the AI step (AI SDK, server only). Uses the Google Gemini API, `gemini-3.8-flash` by default; `AI_MODEL` overrides the model.
+- `src/lib/analyze.ts`: the AI step (AI SDK, server only). Uses the Google Gemini API: `gemini-3.8-flash`, then `gemini-3.5-flash-lite` if that is overloaded, over its limit or slower than 60 seconds. `AI_MODEL` replaces both with one model.
 - `src/data/*.json`: feedback written before each decision date, built by `../scripts/build_app_data.py`. Authors stay on the server.
 - `npm test`: tests for the quote check, the request checks and the failure messages.
 
