@@ -1,5 +1,5 @@
-import { APICallError, RetryError } from "ai";
 import { analyze } from "@/lib/analyze";
+import { explainFailure } from "@/lib/failure";
 import { featureRecords } from "@/lib/features";
 import { splitPasted } from "@/lib/verify";
 
@@ -43,10 +43,7 @@ export async function POST(req: Request) {
     return Response.json({ ...result, recordCount: records.length });
   } catch (err) {
     console.error("analyze failed", err);
-    const cause = RetryError.isInstance(err) ? err.lastError : err;
-    if (APICallError.isInstance(cause) && cause.statusCode === 429) {
-      return bad("The AI provider's usage limit was reached, so there is no result. Wait a minute and try again. If it keeps failing, the daily limit may be used up.", 429);
-    }
-    return bad("The AI step failed, so there is no result. Nothing was invented to fill the gap. Try again in a minute.", 502);
+    const { message, status } = explainFailure(err);
+    return bad(message, status);
   }
 }
