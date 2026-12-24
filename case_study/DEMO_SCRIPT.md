@@ -1,6 +1,6 @@
 # 60-second demo script
 
-**Recorded:** [demo.mp4](demo.mp4), 41 seconds, screen only with no voice-over, using **Show saved sample**. When presenting it live, say the lines below over it, or use them as captions.
+**Recorded:** [demo.mp4](demo.mp4), 41 seconds, screen only with no voice-over, using **Show saved sample**. The video shows the layout before 2026-12-24, with the feedback above the idea box. When presenting it live, say the lines below over it, or use them as captions.
 
 Screen recording of the app, with voice-over. About 150 words spoken. Record on the laptop build.
 

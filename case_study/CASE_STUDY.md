@@ -73,7 +73,7 @@ Full table: `day5/RESULTS.md`.
 - With almost no evidence (1 item of 22 about instalments), the tool said so plainly instead of inventing a case.
 - In 2 of 3, the most useful result was "users want it done differently", not "users don't want it". This is the distinction the prompt asks for.
 
-**Biggest problem, fixed.** In all three, the result text named records by internal ids ("p14") that appear nowhere else on screen. The code now rewrites them to the labels on the quotes ("item 14", "record 30"). Still open: scrolling to the result on phones, and showing a pasted item's full text without mouse hover.
+**Biggest problem, fixed.** In all three, the result text named records by internal ids ("p14") that appear nowhere else on screen. The code now rewrites them to the labels on the quotes ("item 14", "record 30"). Fixed later (2026-12-24): the page jumps to the result, and a tap shows a pasted item's full text.
 
 Because the AI assistant wrote the feedback and knew which objections were in it, how many objections the tool found is not evidence of anything. Real feedback and real PMs are needed for that.
 

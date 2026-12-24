@@ -26,3 +26,14 @@
 - **Quote-check sentence** reads correctly when a claim was removed but no quote failed.
 
 Builder's calls: order of objections and the AI prompt are unchanged, so the Day 5 results still describe this app.
+
+## Batch 2 design
+
+- **Idea first, feedback second.** The owner pasted their idea into the feedback box because that box came first. Each box has its own heading. If the pasted feedback is a single comment, a note asks whether it is the idea; it doesn't block the run.
+- **Jump to the result.** The page moves to a "Result" heading and focuses it, so screen readers announce it too.
+- **No sideways scrolling.** Long links inside quotes wrap.
+- **Full comment on tap.** When a quote is only part of a pasted comment, its label opens the whole comment. Before, this needed a mouse.
+- **Copy result.** Plain text with claims, quotes and sources. A saved sample keeps its "not a live run" label in the copy.
+- **Past decisions.** Listed at the bottom of the page, newest first, each removable. They stay in the browser only.
+
+Approach for past decisions: browser storage as today, instead of accounts or a database, which the brief leaves out.
