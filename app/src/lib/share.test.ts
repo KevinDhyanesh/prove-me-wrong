@@ -12,7 +12,7 @@ const result = {
 
 test("copied result has the idea, claims, quotes and sources", () => {
   assert.equal(
-    resultAsText(result, { idea: "AI chatbot", source: "Pasted feedback" }, null),
+    resultAsText(result, { idea: "AI chatbot", source: "Pasted feedback" }),
     `Prove Me Wrong
 Idea: AI chatbot
 Feedback: Pasted feedback
@@ -30,12 +30,8 @@ NOT ENOUGH EVIDENCE
   );
 });
 
-test("a copied sample says it is not a live run", () => {
-  assert.match(resultAsText(result, { idea: "a", source: "b" }, "2026-12-08"), /Saved sample from 2026-12-08, not a live run/);
-});
-
 test("empty sections say so; people are named as people", () => {
-  const text = resultAsText({ ...result, against: [], unknowns: [], peopleLabel: "people" }, { idea: "a", source: "b" }, null);
+  const text = resultAsText({ ...result, against: [], unknowns: [], peopleLabel: "people" }, { idea: "a", source: "b" });
   assert.match(text, /CASE AGAINST\nNot enough evidence against this idea in the feedback\./);
   assert.match(text, /NOT ENOUGH EVIDENCE\nNothing listed\./);
   assert.match(text, /\(2 different people\)/);

@@ -24,7 +24,7 @@ for (const [name, err] of cases)
   test(`public message has no setup steps: ${name}`, () => {
     const { message } = explainFailure(err, true);
     assert.doesNotMatch(message, /key|AI_MODEL|\.env|restart|window|error \d|secret/i);
-    assert.match(message, /saved samples/);
+    assert.match(message, /Try again/);
   });
 test("public limit message says the limit was reached", () => assert.match(explainFailure(call(429), true).message, /limit/));
 

@@ -10,7 +10,7 @@ const cases: [string, unknown, RegExp][] = [
   ["an idea that isn't text", { source: "paste", pasted: "x", idea: 5 }, /Describe the feature idea/],
   ["blank idea", { source: "paste", pasted: "x", idea: "  " }, /Describe the feature idea/],
   ["long idea", { source: "paste", pasted: "x", idea: "a".repeat(1001) }, /too long \(1,001 characters\)/],
-  ["feedback that isn't text", { source: "paste", pasted: {}, idea: "a" }, /Paste some feedback/],
+  ["feedback that isn't text", { source: "paste", pasted: {}, idea: "a" }, /Paste at least one comment/],
   ["long feedback", { source: "paste", pasted: "a".repeat(150_001), idea: "a" }, /limit is 150,000/],
   ["too many lines", { source: "paste", pasted: "a\n".repeat(501), idea: "a" }, /501 items.*each line counts as one/],
   ["too many blocks", { source: "paste", pasted: "a\n\n".repeat(501), idea: "a" }, /501 items\. The limit is 500\.$/],

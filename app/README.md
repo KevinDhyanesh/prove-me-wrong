@@ -1,10 +1,10 @@
 # Prove Me Wrong: app
 
-Next.js app. Describe an idea, choose an Excalidraw feature (or paste feedback), and get the case against it.
+Next.js app. Describe a feature idea, paste your users' comments, and get the case against it.
 
 - `src/lib/verify.ts`: the word-for-word quote check and people count. Code, not the AI, removes failed quotes and empty claims.
 - `src/lib/analyze.ts`: the AI step (AI SDK, server only). Uses the Google Gemini API: `gemini-3.8-flash`, then `gemini-3.5-flash-lite` if that is overloaded, over its limit or slower than 60 seconds. `AI_MODEL` replaces both with one model.
-- `src/data/*.json`: feedback written before each decision date, built by `../scripts/build_app_data.py`. Authors stay on the server.
+- `src/data/*.json`: feedback written before each decision date, built by `../scripts/build_app_data.py`. Used by the Day 5 test; not offered on the page. Authors stay on the server.
 - `npm test`: tests for the quote check, the request checks and the failure messages.
 
 ## Run it on your own computer
@@ -26,8 +26,6 @@ npm run dev
 ```
 
 Open the address it prints, usually http://localhost:3000. If port 3000 is busy it picks 3001: use the address it prints. Before starting, it checks your Node version, the installed packages and the key, and says what to fix.
-
-No API credit? Choose a feature and press **Show saved sample**. It shows a saved earlier result with a "Saved sample, not a live run" badge, and needs no key or network.
 
 Already cloned? Run `git pull` in the `prove-me-wrong` folder first.
 

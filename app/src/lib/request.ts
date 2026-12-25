@@ -24,7 +24,7 @@ export function parseRequest(body: unknown, lookup: (key: string) => SourceRecor
   }
 
   const text = field("pasted");
-  if (!text) return { error: "Paste some feedback, or choose one of the Excalidraw features." };
+  if (!text) return { error: "Paste at least one comment from your users." };
   if (text.length > MAX_PASTE) return { error: `The pasted feedback is too long (${text.length.toLocaleString("en-US")} characters). The limit is ${MAX_PASTE.toLocaleString("en-US")}.` };
   const records = splitPasted(text);
   if (records.length > MAX_ITEMS) {
