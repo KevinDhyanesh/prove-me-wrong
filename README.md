@@ -4,9 +4,9 @@
 
 ### [Try it live](https://prove-me-wrong-one.vercel.app)
 
-[![An idea goes on the board, evidence is picked, and a quote comes off its pin to be read](docs/images/demo.webp)](https://prove-me-wrong-one.vercel.app)
+[![An idea and user comments go on the board, the case against appears, a quote comes off its pin to be read, and the idea is stamped Change](docs/images/demo.webp)](https://prove-me-wrong-one.vercel.app)
 
-*Recorded before the first screen changed: it starts from a built-in example and shows a **saved sample**, not a live AI call. The site now asks for your own idea and comments.*
+*The idea and comments here are made up for the demo. The result is what the live AI returned for them, with the one-minute wait cut to a few seconds.*
 
 Product managers often look for feedback that supports an idea they already like. The evidence against it is spread across tickets and threads, so it tends to surface after launch. This tool puts it on the board first.
 
@@ -32,9 +32,9 @@ String links each claim to the quotes behind it and shows how many people raised
 
 ### 4. Take a quote off its pin and check it
 
-Every quote is checked word for word against its source **by code, not by the AI**. A quote that fails is removed, and so is a claim left with none. Each quote says which pasted comment it came from. The pictures here use public Excalidraw feedback, where quotes link to GitHub.
+Every quote is checked word for word against its source **by code, not by the AI**. A quote that fails is removed, and so is a claim left with none. Each quote says which pasted comment it came from.
 
-![A quote held up close, with a link to the original comment](docs/images/reading.webp)
+![A quote held up close, with the number of the comment it came from](docs/images/reading.webp)
 
 ### 5. Close the case
 
