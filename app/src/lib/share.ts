@@ -5,8 +5,8 @@ export function raisedBy(n: number, label: CheckedResult["peopleLabel"]): string
   return `${n} pasted ${n === 1 ? "item" : "items"}`;
 }
 
-// The "Copy result" text. A saved sample must stay labelled as one wherever it is pasted.
-export function resultAsText(result: CheckedResult, run: { idea: string; source: string }, sampleDate: string | null): string {
+// The "Copy result" text.
+export function resultAsText(result: CheckedResult, run: { idea: string; source: string }): string {
   const claims = (list: CheckedClaim[], empty: string) =>
     list.length === 0
       ? empty
@@ -17,7 +17,6 @@ export function resultAsText(result: CheckedResult, run: { idea: string; source:
           })
           .join("\n");
   const head = ["Prove Me Wrong", `Idea: ${run.idea}`, `Feedback: ${run.source}`];
-  if (sampleDate) head.push(`Saved sample from ${sampleDate}, not a live run`);
   return [
     head.join("\n"),
     `CASE AGAINST\n${claims(result.against, "Not enough evidence against this idea in the feedback.")}`,

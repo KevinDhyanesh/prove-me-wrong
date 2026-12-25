@@ -15,20 +15,6 @@ const FILES: Record<string, FeatureFile> = {
   image_cropping: imageCropping as FeatureFile,
 };
 
-// Short comments picked by hand (record numbers) to show while a live run reads all of them.
-const PEEK: Record<string, number[]> = {
-  font_picker: [103, 47, 117, 68, 120, 40, 89, 65],
-  canvas_search: [32, 7, 15, 5, 36, 33, 40, 23],
-  image_cropping: [29, 32, 34, 33, 6],
-};
-
-export function listFeatures() {
-  return Object.entries(FILES).map(([key, f]) => ({
-    ...f.meta,
-    peek: PEEK[key].map((n) => ({ id: `r${n}`, text: f.records[n - 1].text })), // no authors
-  }));
-}
-
 // Short ids (r1, r2, ...) for the AI; authors stay on the server.
 export function featureRecords(key: string): SourceRecord[] | null {
   if (!Object.hasOwn(FILES, key)) return null; // plain lookup would accept "constructor"

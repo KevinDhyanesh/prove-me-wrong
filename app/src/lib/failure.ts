@@ -4,8 +4,6 @@ export class MissingKeyError extends Error {}
 
 const NO_RESULT = "so there is no result.";
 
-const SAMPLES = "The saved samples still work.";
-
 export const lastError = (err: unknown) => (RetryError.isInstance(err) ? err.lastError : err);
 
 // AI SDK errors carry the whole request, including pasted comments. Log only these fields.
@@ -20,9 +18,9 @@ export function failureForLog(err: unknown): { name: string; status: number | un
 
 // Visitors to the public site can't fix a key or a setting, so they get what to do next instead.
 function publicMessage(status: number): string {
-  if (status === 429) return `The live AI has reached its usage limit, ${NO_RESULT} Try again in a minute. If it still fails, try tomorrow. ${SAMPLES}`;
-  if (status === 504) return `The live AI took too long to answer, ${NO_RESULT} Try again, or use less feedback. ${SAMPLES}`;
-  return `The live AI isn't available right now, ${NO_RESULT} Try again in a few minutes. ${SAMPLES}`;
+  if (status === 429) return `The live AI has reached its usage limit, ${NO_RESULT} Try again in a minute. If it still fails, try tomorrow.`;
+  if (status === 504) return `The live AI took too long to answer, ${NO_RESULT} Try again, or use less feedback.`;
+  return `The live AI isn't available right now, ${NO_RESULT} Try again in a few minutes.`;
 }
 
 export function explainFailure(err: unknown, publicSite: boolean): { message: string; status: number } {

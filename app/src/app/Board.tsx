@@ -22,15 +22,13 @@ const group = (n: HTMLElement) =>
 
 /**
  * The chalkboard. It draws string from each pin with `data-from` to the element whose `data-node` matches,
- * and lifts a note off the board when it is opened to read. `picked` moves the string to the chosen evidence.
+ * and lifts a note off the board when it is opened to read.
  */
-export function Board({ picked, arrive = false, children }: { picked?: string; arrive?: boolean; children: ReactNode }) {
+export function Board({ arrive = false, children }: { arrive?: boolean; children: ReactNode }) {
   const root = useRef<HTMLElement>(null);
   const red = useRef<SVGPathElement>(null);
   const blue = useRef<SVGPathElement>(null);
   const shadow = useRef<SVGPathElement>(null);
-  const tween = useRef(0);
-  const pickedEnd = useRef<Point | null>(null);
 
   const centre = useCallback((el: HTMLElement, bottom = false): Point => {
     let x = el.offsetWidth / 2;
@@ -50,7 +48,7 @@ export function Board({ picked, arrive = false, children }: { picked?: string; a
 
   const measure = useCallback(() => {
     const el = root.current;
-    if (!el || tween.current) return;
+    if (!el) return;
     let r = "", b = "", s = "";
     const pins = [...el.querySelectorAll<HTMLElement>(".pin")].filter((p) => p.offsetParent);
     pins.forEach((pin, n) => {
@@ -70,7 +68,6 @@ export function Board({ picked, arrive = false, children }: { picked?: string; a
       if (isBlue) b += d(0);
       else r += d(0);
       s += d(5);
-      if (from === "evidence") pickedEnd.current = end;
     });
     paint(r, b, s);
   }, [centre, paint]);
@@ -80,41 +77,8 @@ export function Board({ picked, arrive = false, children }: { picked?: string; a
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     document.fonts.ready.then(measure);
-    return () => {
-      ro.disconnect();
-      cancelAnimationFrame(tween.current);
-      tween.current = 0;
-    };
+    return () => ro.disconnect();
   }, [measure]);
-
-  // The string springs from the last picked note to the new one.
-  useLayoutEffect(() => {
-    const el = root.current!;
-    cancelAnimationFrame(tween.current);
-    tween.current = 0;
-    const from = pickedEnd.current;
-    const pin = el.querySelector<HTMLElement>('.pin[data-from="evidence"]');
-    const idea = el.querySelector<HTMLElement>('[data-node="idea"]');
-    const hub = el.querySelector<HTMLElement>('.pin[data-node="evidence"]');
-    if (!from || !pin || !idea || !hub || calm()) return measure();
-    const began = performance.now();
-    const step = (now: number) => {
-      const u = Math.min(1, Math.max(0, now - began) / 650);
-      if (u === 1) {
-        tween.current = 0;
-        return measure();
-      }
-      const to = centre(pin);
-      const w = 1 - 2 ** (-9 * u) * Math.cos(u * 9);
-      const end: Point = [from[0] + (to[0] - from[0]) * w, from[1] + (to[1] - from[1]) * w];
-      const first = hang(centre(idea, true), centre(hub));
-      const second = hang(centre(hub), end);
-      paint(first(0) + second(0), "", first(5) + second(5));
-      pickedEnd.current = end;
-      tween.current = requestAnimationFrame(step);
-    };
-    tween.current = requestAnimationFrame(step);
-  }, [picked, measure, centre, paint]);
 
   // Notes land on the board as they scroll into view.
   useEffect(() => {

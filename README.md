@@ -6,17 +6,17 @@
 
 [![An idea goes on the board, evidence is picked, and a quote comes off its pin to be read](docs/images/demo.webp)](https://prove-me-wrong-one.vercel.app)
 
-*This recording uses a **saved sample**, labelled "Saved sample, not a live run" on screen. It is not a live AI call.*
+*Recorded before the first screen changed: it starts from a built-in example and shows a **saved sample**, not a live AI call. The site now asks for your own idea and comments.*
 
 Product managers often look for feedback that supports an idea they already like. The evidence against it is spread across tickets and threads, so it tends to surface after launch. This tool puts it on the board first.
 
 ## How it works
 
-### 1. Pin up your idea and pick the evidence
+### 1. Pin up your idea and what your users say
 
-Use one of three sets of real Excalidraw feedback, or paste comments from your own users.
+It works for any app or product. Paste reviews, support messages or survey answers, one comment per line.
 
-![The main screen: the idea on a ruled note, with string to the chosen evidence](docs/images/ask.webp)
+![The main screen: a note explaining how it works, with string to the idea and the users' comments](docs/images/ask.webp)
 
 ### 2. The AI reads every comment
 
@@ -32,7 +32,7 @@ String links each claim to the quotes behind it and shows how many people raised
 
 ### 4. Take a quote off its pin and check it
 
-Every quote is checked word for word against its source **by code, not by the AI**. A quote that fails is removed, and so is a claim left with none. The built-in sets link each quote to the original comment on GitHub.
+Every quote is checked word for word against its source **by code, not by the AI**. A quote that fails is removed, and so is a claim left with none. Each quote says which pasted comment it came from. The pictures here use public Excalidraw feedback, where quotes link to GitHub.
 
 ![A quote held up close, with a link to the original comment](docs/images/reading.webp)
 
@@ -65,7 +65,7 @@ npm run setup
 npm run dev
 ```
 
-**Show saved sample** works without a key. Live runs need a Google Gemini API key: [app/README.md](app/README.md) shows where to put it.
+You need a Google Gemini API key: [app/README.md](app/README.md) shows where to put it.
 
 Built with Next.js, React, TypeScript, the AI SDK and Google Gemini.
 
