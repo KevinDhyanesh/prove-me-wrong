@@ -4,9 +4,9 @@
 
 ### [Try it live](https://prove-me-wrong-one.vercel.app)
 
-[![An idea and user comments go on the board, the case against appears, a quote comes off its pin to be read, and the idea is stamped Change](docs/images/demo.webp)](https://github.com/KevinDhyanesh/prove-me-wrong/blob/main/docs/demo.mp4)
+[![An idea and user comments go on the board, the case against appears, a quote comes off its pin to be read, and the idea is stamped Change](docs/images/demo.webp)](https://prove-me-wrong-one.vercel.app/demo.mp4)
 
-**[Watch the demo video](https://github.com/KevinDhyanesh/prove-me-wrong/blob/main/docs/demo.mp4)** (49 seconds, captions, no sound)
+**[Watch the demo video](https://prove-me-wrong-one.vercel.app/demo.mp4)** (49 seconds, captions, no sound)
 
 *This is a simulated run. The idea and comments are made up, and the result is a saved reply from the live AI, replayed with the one-minute wait cut to a few seconds.*
 
@@ -75,7 +75,7 @@ Built with Next.js, React, TypeScript, the AI SDK and Google Gemini.
 
 - [Case study](case_study/CASE_STUDY.md)
 - [Brief, plan and decision log](PROJECT_BRIEF.md)
-- [Demo video](https://github.com/KevinDhyanesh/prove-me-wrong/blob/main/docs/demo.mp4)
+- [Demo video](https://prove-me-wrong-one.vercel.app/demo.mp4)
 
 <details>
 <summary>What was done, step by step</summary>
@@ -106,7 +106,7 @@ Next step: validate with real testers using [day6/SESSION_PLAN.md](day6/SESSION_
 | `data/feedback/raw_comments/` | Raw issue comments |
 | `data/feedback/records.jsonl` | One record per issue body or comment (built by `scripts/build_records.py`) |
 | `app/` | The Next.js app |
-| `docs/images/`, `docs/demo.mp4` | Pictures and demo video for this page |
+| `docs/images/`, `app/public/demo.mp4` | Pictures and demo video for this page |
 | `scripts/` | Screening, collection and record-building scripts |
 | `day5/`, `day6/` | Test prompts, raw AI outputs and checked outputs |
 | `case_study/` | Case study, demo script and the first demo video, which shows the old look |
